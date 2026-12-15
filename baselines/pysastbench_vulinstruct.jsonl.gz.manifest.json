@@ -1,0 +1,52 @@
+{
+  "schema": "vulinstruct-benchmark-v1",
+  "source_csv": "PySASTBench_RealworldDataset.csv",
+  "total_csv_cves": 108,
+  "paired_cves": 83,
+  "unpaired_cves_count": 25,
+  "unpaired_cves": [
+    "CVE-2024-3568",
+    "CVE-2024-22423",
+    "CVE-2022-34265",
+    "CVE-2021-26947",
+    "CVE-2024-3271",
+    "CVE-2024-3098",
+    "CVE-2022-23522",
+    "CVE-2024-37061",
+    "CVE-2024-37060",
+    "CVE-2024-37059",
+    "CVE-2024-37058",
+    "CVE-2024-3573",
+    "CVE-2024-27133",
+    "CVE-2024-27132",
+    "CVE-2024-5926",
+    "CVE-2022-35920",
+    "CVE-2024-5187",
+    "CVE-2021-3148",
+    "CVE-2024-5751",
+    "CVE-2024-4890",
+    "CVE-2024-27763",
+    "CVE-2023-30605",
+    "CVE-2024-11662",
+    "CVE-2024-6345",
+    "CVE-2025-27787"
+  ],
+  "samples": 166,
+  "pairs": 83,
+  "unique_cves": 83,
+  "labels": {
+    "1": 83,
+    "0": 83
+  },
+  "cwe_pair_breakdown": {
+    "code injection": 16,
+    "path traversal": 23,
+    "Deserialization": 6,
+    "OS Command Injection": 8,
+    "sql injection": 7,
+    "cross-site scripting": 19,
+    "Command Injection": 4
+  },
+  "benchmark_sha256": "eb5bf149338a03e03d6861e683cfc6a9d560c13f8bc0240d6f6d3d5961abf206",
+  "notes": "VulInstruct evaluate/preflight strictly requires complete before/after pairs. All 83 paired CVEs (166 samples) from PySASTBench are exported; the 25 CVEs without da_sua/fixed_excerpt.py are recorded in unpaired_cves."
+}

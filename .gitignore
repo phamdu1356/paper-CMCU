@@ -1,0 +1,40 @@
+# Whitelist: chỉ đưa lên hướng dẫn, script chạy benchmark, kết quả và notebook.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/PYSASTBENCH_REPRODUCTION_REPORT.md
+!/PYSASTBENCH_COLAB_REPRODUCTION.md
+!/GIAI_THICH_NHOM_LOI.md
+!/requirements.txt
+
+!/docs/
+/docs/LITERATURE_REVIEW.md
+/docs/oyente_dataset.md
+
+!/notebooks/
+!/scripts/
+!/llm_scanner/
+
+!/data/
+/data/*
+!/data/README.md
+!/data/PySASTBench_RealworldDataset.csv
+!/data/cve_records/
+
+!/phân loại/
+/phân loại/CVE_full.zip
+/phân loại/._dieu_phoi/
+
+!/baselines/
+/baselines/*
+!/baselines/*.py
+!/baselines/*.json
+!/baselines/pysastbench_vulinstruct.jsonl.gz
+!/baselines/pysastbench_vulinstruct.jsonl.gz.manifest.json
+!/baselines/pysastbench_runs/
+/baselines/pysastbench_runs/*
+!/baselines/pysastbench_runs/reproduction_summary.json
+
+__pycache__/
+*.pyc

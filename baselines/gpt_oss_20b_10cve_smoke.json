@@ -1,0 +1,23 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "hardware": "NVIDIA A100-SXM4-40GB (Google Colab)",
+  "reasoning": "medium",
+  "num_cves": 10,
+  "duration_seconds": 869.3,
+  "avg_seconds_per_cve": 86.93,
+  "recall": "6/10 (60.0%)",
+  "right_type_recall": "6/10 (60.0%)",
+  "fp_on_fix": "3/10 (30.0%)",
+  "results": [
+    {"cve": "CVE-2012-4406", "group": "Deserialization", "vul_pred": true, "vul_cat": "Deserialization", "fix_pred": true, "fix_cat": "code_injection", "seconds": 103.6},
+    {"cve": "CVE-2016-10516", "group": "cross-site_scripting", "vul_pred": true, "vul_cat": "cross-site_scripting", "fix_pred": true, "fix_cat": "cross-site_scripting", "seconds": 92.5},
+    {"cve": "CVE-2017-10803", "group": "Deserialization", "vul_pred": false, "vul_cat": "none", "fix_pred": false, "fix_cat": "none", "seconds": 127.8},
+    {"cve": "CVE-2017-16667", "group": "OS_Command_Injection", "vul_pred": true, "vul_cat": "OS_Command_Injection", "fix_pred": false, "fix_cat": "none", "seconds": 50.5},
+    {"cve": "CVE-2017-9416", "group": "path_traversal", "vul_pred": true, "vul_cat": "path_traversal", "fix_pred": false, "fix_cat": "none", "seconds": 112.5},
+    {"cve": "CVE-2018-1000070", "group": "code_injection", "vul_pred": true, "vul_cat": "code_injection", "fix_pred": true, "fix_cat": "code_injection", "seconds": 47.1},
+    {"cve": "CVE-2018-1000559", "group": "cross-site_scripting", "vul_pred": false, "vul_cat": "none", "fix_pred": false, "fix_cat": "none", "seconds": 50.2},
+    {"cve": "CVE-2018-15634", "group": "cross-site_scripting", "vul_pred": false, "vul_cat": "none", "fix_pred": false, "fix_cat": "none", "seconds": 106.8},
+    {"cve": "CVE-2018-15635", "group": "cross-site_scripting", "vul_pred": true, "vul_cat": "cross-site_scripting", "fix_pred": false, "fix_cat": "none", "seconds": 90.2},
+    {"cve": "CVE-2018-8097", "group": "code_injection", "vul_pred": false, "vul_cat": "none", "fix_pred": false, "fix_cat": "none", "seconds": 87.8}
+  ]
+}

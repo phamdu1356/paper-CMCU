@@ -1,0 +1,23 @@
+{
+ "bandit": {
+  "cases": 120,
+  "vul_detected": 111,
+  "fix_flagged": 79,
+  "recall": 0.925,
+  "fix_fpr": 0.6583
+ },
+ "semgrep": {
+  "cases": 120,
+  "vul_detected": 99,
+  "fix_flagged": 46,
+  "recall": 0.825,
+  "fix_fpr": 0.3833
+ },
+ "dlint": {
+  "cases": 120,
+  "vul_detected": 62,
+  "fix_flagged": 11,
+  "recall": 0.5167,
+  "fix_fpr": 0.0917
+ }
+}

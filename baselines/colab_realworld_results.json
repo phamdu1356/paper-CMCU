@@ -1,0 +1,284 @@
+{
+  "Bandit": {
+    "tp_cwe": 37,
+    "recall_cwe": 34.26,
+    "tp_any": 82,
+    "recall_any": 75.93,
+    "fp_cwe_on_fix": 29,
+    "fpr_on_fix": 29.59,
+    "time_s": 27.44,
+    "by_type": {
+      "code injection": {
+        "total": 20,
+        "tp_cwe": 6,
+        "fp_cwe": 4
+      },
+      "path traversal": {
+        "total": 29,
+        "tp_cwe": 3,
+        "fp_cwe": 2
+      },
+      "Deserialization": {
+        "total": 10,
+        "tp_cwe": 4,
+        "fp_cwe": 2
+      },
+      "OS Command Injection": {
+        "total": 9,
+        "tp_cwe": 8,
+        "fp_cwe": 8
+      },
+      "sql injection": {
+        "total": 10,
+        "tp_cwe": 5,
+        "fp_cwe": 5
+      },
+      "cross-site scripting": {
+        "total": 22,
+        "tp_cwe": 3,
+        "fp_cwe": 2
+      },
+      "Command Injection": {
+        "total": 8,
+        "tp_cwe": 8,
+        "fp_cwe": 6
+      }
+    }
+  },
+  "Dlint": {
+    "tp_cwe": 30,
+    "recall_cwe": 27.78,
+    "tp_any": 52,
+    "recall_any": 48.15,
+    "fp_cwe_on_fix": 13,
+    "fpr_on_fix": 13.27,
+    "time_s": 173.03,
+    "by_type": {
+      "code injection": {
+        "total": 20,
+        "tp_cwe": 13,
+        "fp_cwe": 5
+      },
+      "path traversal": {
+        "total": 29,
+        "tp_cwe": 2,
+        "fp_cwe": 2
+      },
+      "Deserialization": {
+        "total": 10,
+        "tp_cwe": 5,
+        "fp_cwe": 4
+      },
+      "OS Command Injection": {
+        "total": 9,
+        "tp_cwe": 6,
+        "fp_cwe": 2
+      },
+      "sql injection": {
+        "total": 10,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "cross-site scripting": {
+        "total": 22,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "Command Injection": {
+        "total": 8,
+        "tp_cwe": 4,
+        "fp_cwe": 0
+      }
+    }
+  },
+  "DevSkim": {
+    "tp_cwe": 15,
+    "recall_cwe": 13.89,
+    "tp_any": 59,
+    "recall_any": 54.63,
+    "fp_cwe_on_fix": 4,
+    "fpr_on_fix": 4.08,
+    "time_s": 12.54,
+    "by_type": {
+      "code injection": {
+        "total": 20,
+        "tp_cwe": 10,
+        "fp_cwe": 1
+      },
+      "path traversal": {
+        "total": 29,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "Deserialization": {
+        "total": 10,
+        "tp_cwe": 5,
+        "fp_cwe": 3
+      },
+      "OS Command Injection": {
+        "total": 9,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "sql injection": {
+        "total": 10,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "cross-site scripting": {
+        "total": 22,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "Command Injection": {
+        "total": 8,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      }
+    }
+  },
+  "Bearer": {
+    "tp_cwe": 46,
+    "recall_cwe": 42.59,
+    "tp_any": 65,
+    "recall_any": 60.19,
+    "fp_cwe_on_fix": 33,
+    "fpr_on_fix": 33.67,
+    "time_s": 457.18,
+    "by_type": {
+      "code injection": {
+        "total": 20,
+        "tp_cwe": 9,
+        "fp_cwe": 6
+      },
+      "path traversal": {
+        "total": 29,
+        "tp_cwe": 13,
+        "fp_cwe": 11
+      },
+      "Deserialization": {
+        "total": 10,
+        "tp_cwe": 6,
+        "fp_cwe": 4
+      },
+      "OS Command Injection": {
+        "total": 9,
+        "tp_cwe": 5,
+        "fp_cwe": 1
+      },
+      "sql injection": {
+        "total": 10,
+        "tp_cwe": 3,
+        "fp_cwe": 3
+      },
+      "cross-site scripting": {
+        "total": 22,
+        "tp_cwe": 3,
+        "fp_cwe": 2
+      },
+      "Command Injection": {
+        "total": 8,
+        "tp_cwe": 7,
+        "fp_cwe": 6
+      }
+    }
+  },
+  "Semgrep": {
+    "tp_cwe": 52,
+    "recall_cwe": 48.15,
+    "tp_any": 89,
+    "recall_any": 82.41,
+    "fp_cwe_on_fix": 34,
+    "fpr_on_fix": 34.69,
+    "time_s": 501.78,
+    "by_type": {
+      "code injection": {
+        "total": 20,
+        "tp_cwe": 17,
+        "fp_cwe": 6
+      },
+      "path traversal": {
+        "total": 29,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "Deserialization": {
+        "total": 10,
+        "tp_cwe": 8,
+        "fp_cwe": 7
+      },
+      "OS Command Injection": {
+        "total": 9,
+        "tp_cwe": 8,
+        "fp_cwe": 5
+      },
+      "sql injection": {
+        "total": 10,
+        "tp_cwe": 3,
+        "fp_cwe": 3
+      },
+      "cross-site scripting": {
+        "total": 22,
+        "tp_cwe": 8,
+        "fp_cwe": 7
+      },
+      "Command Injection": {
+        "total": 8,
+        "tp_cwe": 8,
+        "fp_cwe": 6
+      }
+    }
+  },
+  "Codeql": {
+    "tp_cwe": 29,
+    "recall_cwe": 26.85,
+    "tp_any": 53,
+    "recall_any": 49.07,
+    "fp_cwe_on_fix": 15,
+    "fpr_on_fix": 15.31,
+    "time_s": 504.71,
+    "by_type": {
+      "code injection": {
+        "total": 20,
+        "tp_cwe": 7,
+        "fp_cwe": 1
+      },
+      "path traversal": {
+        "total": 29,
+        "tp_cwe": 15,
+        "fp_cwe": 9
+      },
+      "Deserialization": {
+        "total": 10,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "OS Command Injection": {
+        "total": 9,
+        "tp_cwe": 1,
+        "fp_cwe": 1
+      },
+      "sql injection": {
+        "total": 10,
+        "tp_cwe": 0,
+        "fp_cwe": 0
+      },
+      "cross-site scripting": {
+        "total": 22,
+        "tp_cwe": 3,
+        "fp_cwe": 1
+      },
+      "Command Injection": {
+        "total": 8,
+        "tp_cwe": 3,
+        "fp_cwe": 3
+      }
+    }
+  },
+  "Union_6": {
+    "tp_cwe": 80,
+    "recall_cwe": 74.07,
+    "tp_any": 101,
+    "recall_any": 93.52
+  }
+}

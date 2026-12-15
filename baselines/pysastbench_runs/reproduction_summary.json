@@ -1,0 +1,423 @@
+{
+  "synthetic": {
+    "Bandit": {
+      "total_pairs": 120,
+      "tp": 48,
+      "fn": 72,
+      "fp": 20,
+      "tn": 100,
+      "precision_pct": 70.59,
+      "recall_pct": 40.0,
+      "f1_pct": 51.06,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_cwe": {
+        "22": {
+          "total": 20,
+          "tp": 3,
+          "fp": 1
+        },
+        "77": {
+          "total": 20,
+          "tp": 19,
+          "fp": 18
+        },
+        "79": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "89": {
+          "total": 20,
+          "tp": 17,
+          "fp": 1
+        },
+        "94": {
+          "total": 20,
+          "tp": 8,
+          "fp": 0
+        },
+        "502": {
+          "total": 20,
+          "tp": 1,
+          "fp": 0
+        }
+      }
+    },
+    "Dlint": {
+      "total_pairs": 120,
+      "tp": 59,
+      "fn": 61,
+      "fp": 2,
+      "tn": 118,
+      "precision_pct": 96.72,
+      "recall_pct": 49.17,
+      "f1_pct": 65.19,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_cwe": {
+        "22": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "77": {
+          "total": 20,
+          "tp": 19,
+          "fp": 0
+        },
+        "79": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "89": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "94": {
+          "total": 20,
+          "tp": 20,
+          "fp": 0
+        },
+        "502": {
+          "total": 20,
+          "tp": 20,
+          "fp": 2
+        }
+      }
+    },
+    "DevSkim": {
+      "total_pairs": 120,
+      "tp": 10,
+      "fn": 110,
+      "fp": 0,
+      "tn": 120,
+      "precision_pct": 100.0,
+      "recall_pct": 8.33,
+      "f1_pct": 15.38,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_cwe": {
+        "22": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "77": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "79": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "89": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "94": {
+          "total": 20,
+          "tp": 5,
+          "fp": 0
+        },
+        "502": {
+          "total": 20,
+          "tp": 5,
+          "fp": 0
+        }
+      }
+    },
+    "Bearer": {
+      "total_pairs": 120,
+      "tp": 71,
+      "fn": 49,
+      "fp": 28,
+      "tn": 92,
+      "precision_pct": 71.72,
+      "recall_pct": 59.17,
+      "f1_pct": 64.84,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_cwe": {
+        "22": {
+          "total": 20,
+          "tp": 14,
+          "fp": 11
+        },
+        "77": {
+          "total": 20,
+          "tp": 19,
+          "fp": 14
+        },
+        "79": {
+          "total": 20,
+          "tp": 1,
+          "fp": 1
+        },
+        "89": {
+          "total": 20,
+          "tp": 5,
+          "fp": 1
+        },
+        "94": {
+          "total": 20,
+          "tp": 13,
+          "fp": 0
+        },
+        "502": {
+          "total": 20,
+          "tp": 19,
+          "fp": 1
+        }
+      }
+    },
+    "Semgrep": {
+      "total_pairs": 120,
+      "tp": 74,
+      "fn": 46,
+      "fp": 3,
+      "tn": 117,
+      "precision_pct": 96.1,
+      "recall_pct": 61.67,
+      "f1_pct": 75.13,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_cwe": {
+        "22": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "77": {
+          "total": 20,
+          "tp": 19,
+          "fp": 0
+        },
+        "79": {
+          "total": 20,
+          "tp": 3,
+          "fp": 2
+        },
+        "89": {
+          "total": 20,
+          "tp": 12,
+          "fp": 0
+        },
+        "94": {
+          "total": 20,
+          "tp": 20,
+          "fp": 0
+        },
+        "502": {
+          "total": 20,
+          "tp": 20,
+          "fp": 1
+        }
+      }
+    },
+    "Codeql": {
+      "total_pairs": 120,
+      "tp": 49,
+      "fn": 71,
+      "fp": 9,
+      "tn": 111,
+      "precision_pct": 84.48,
+      "recall_pct": 40.83,
+      "f1_pct": 55.06,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_cwe": {
+        "22": {
+          "total": 20,
+          "tp": 18,
+          "fp": 8
+        },
+        "77": {
+          "total": 20,
+          "tp": 0,
+          "fp": 0
+        },
+        "79": {
+          "total": 20,
+          "tp": 3,
+          "fp": 0
+        },
+        "89": {
+          "total": 20,
+          "tp": 10,
+          "fp": 1
+        },
+        "94": {
+          "total": 20,
+          "tp": 14,
+          "fp": 0
+        },
+        "502": {
+          "total": 20,
+          "tp": 4,
+          "fp": 0
+        }
+      }
+    }
+  },
+  "realworld": {
+    "Bandit": {
+      "total_cves": 108,
+      "reproduced_strict": 27,
+      "reproduced_partial": 2,
+      "reproduced_total": 29,
+      "reproduced_recall_strict_pct": 25.0,
+      "reproduced_recall_total_pct": 26.85,
+      "paper_csv_strict": 30,
+      "paper_csv_partial": 0,
+      "fp_on_fix": 20,
+      "total_with_fix": 98,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_type": {
+        "code injection": {
+          "total": 20,
+          "detected": 4,
+          "partial": 0
+        },
+        "path traversal": {
+          "total": 29,
+          "detected": 3,
+          "partial": 0
+        },
+        "Deserialization": {
+          "total": 10,
+          "detected": 1,
+          "partial": 0
+        },
+        "OS Command Injection": {
+          "total": 9,
+          "detected": 7,
+          "partial": 0
+        },
+        "sql injection": {
+          "total": 10,
+          "detected": 2,
+          "partial": 1
+        },
+        "cross-site scripting": {
+          "total": 22,
+          "detected": 2,
+          "partial": 1
+        },
+        "Command Injection": {
+          "total": 8,
+          "detected": 8,
+          "partial": 0
+        }
+      }
+    },
+    "Dlint": {
+      "total_cves": 108,
+      "reproduced_strict": 28,
+      "reproduced_partial": 1,
+      "reproduced_total": 29,
+      "reproduced_recall_strict_pct": 25.93,
+      "reproduced_recall_total_pct": 26.85,
+      "paper_csv_strict": 29,
+      "paper_csv_partial": 0,
+      "fp_on_fix": 11,
+      "total_with_fix": 98,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_type": {
+        "code injection": {
+          "total": 20,
+          "detected": 13,
+          "partial": 0
+        },
+        "path traversal": {
+          "total": 29,
+          "detected": 0,
+          "partial": 1
+        },
+        "Deserialization": {
+          "total": 10,
+          "detected": 5,
+          "partial": 0
+        },
+        "OS Command Injection": {
+          "total": 9,
+          "detected": 6,
+          "partial": 0
+        },
+        "sql injection": {
+          "total": 10,
+          "detected": 0,
+          "partial": 0
+        },
+        "cross-site scripting": {
+          "total": 22,
+          "detected": 0,
+          "partial": 0
+        },
+        "Command Injection": {
+          "total": 8,
+          "detected": 4,
+          "partial": 0
+        }
+      }
+    },
+    "DevSkim": {
+      "total_cves": 108,
+      "reproduced_strict": 4,
+      "reproduced_partial": 0,
+      "reproduced_total": 4,
+      "reproduced_recall_strict_pct": 3.7,
+      "reproduced_recall_total_pct": 3.7,
+      "paper_csv_strict": 14,
+      "paper_csv_partial": 0,
+      "fp_on_fix": 2,
+      "total_with_fix": 98,
+      "timeouts": 0,
+      "total_time_s": 0.0,
+      "by_type": {
+        "code injection": {
+          "total": 20,
+          "detected": 1,
+          "partial": 0
+        },
+        "path traversal": {
+          "total": 29,
+          "detected": 0,
+          "partial": 0
+        },
+        "Deserialization": {
+          "total": 10,
+          "detected": 3,
+          "partial": 0
+        },
+        "OS Command Injection": {
+          "total": 9,
+          "detected": 0,
+          "partial": 0
+        },
+        "sql injection": {
+          "total": 10,
+          "detected": 0,
+          "partial": 0
+        },
+        "cross-site scripting": {
+          "total": 22,
+          "detected": 0,
+          "partial": 0
+        },
+        "Command Injection": {
+          "total": 8,
+          "detected": 0,
+          "partial": 0
+        }
+      }
+    }
+  }
+}

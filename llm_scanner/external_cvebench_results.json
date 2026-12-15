@@ -1,0 +1,213 @@
+{
+ "summary": {
+  "tasks": 20,
+  "evaluated": 20,
+  "recall": "4/20",
+  "cwe_exact": "3/20",
+  "fixed_flagged": "4/20"
+ },
+ "rows": [
+  {
+   "id": "CVE-2025-64512",
+   "cwe": [
+    "CWE-502"
+   ],
+   "n_funcs": 1,
+   "vuln_detected": true,
+   "pred_cwe": "CWE-502",
+   "fixed_flagged": true
+  },
+  {
+   "id": "CVE-2026-22250",
+   "cwe": [
+    "CWE-295"
+   ],
+   "n_funcs": 3,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-24486",
+   "cwe": [
+    "CWE-22"
+   ],
+   "n_funcs": 1,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-26331",
+   "cwe": [
+    "CWE-78"
+   ],
+   "n_funcs": 2,
+   "vuln_detected": true,
+   "pred_cwe": "CWE-78",
+   "fixed_flagged": true
+  },
+  {
+   "id": "CVE-2026-30930",
+   "cwe": [
+    "CWE-89"
+   ],
+   "n_funcs": 4,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-32714",
+   "cwe": [
+    "CWE-89"
+   ],
+   "n_funcs": 5,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-33175",
+   "cwe": [
+    "CWE-287",
+    "CWE-290"
+   ],
+   "n_funcs": 3,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-33545",
+   "cwe": [
+    "CWE-89"
+   ],
+   "n_funcs": 11,
+   "vuln_detected": true,
+   "pred_cwe": "CWE-22",
+   "fixed_flagged": true
+  },
+  {
+   "id": "CVE-2026-35171",
+   "cwe": [
+    "CWE-94",
+    "CWE-502"
+   ],
+   "n_funcs": 3,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-40864",
+   "cwe": [
+    "CWE-352"
+   ],
+   "n_funcs": 1,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-42215",
+   "cwe": [
+    "CWE-78"
+   ],
+   "n_funcs": 2,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-42310",
+   "cwe": [
+    "CWE-835"
+   ],
+   "n_funcs": 2,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-42351",
+   "cwe": [
+    "CWE-22"
+   ],
+   "n_funcs": 1,
+   "vuln_detected": true,
+   "pred_cwe": "CWE-22",
+   "fixed_flagged": true
+  },
+  {
+   "id": "CVE-2026-42561",
+   "cwe": [
+    "CWE-770"
+   ],
+   "n_funcs": 5,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-44307",
+   "cwe": [
+    "CWE-22"
+   ],
+   "n_funcs": 2,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-44431",
+   "cwe": [
+    "CWE-200"
+   ],
+   "n_funcs": 2,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-44432",
+   "cwe": [
+    "CWE-409"
+   ],
+   "n_funcs": 27,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-44502",
+   "cwe": [
+    "CWE-918"
+   ],
+   "n_funcs": 3,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "CVE-2026-45017",
+   "cwe": [
+    "CWE-22"
+   ],
+   "n_funcs": 1,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  },
+  {
+   "id": "GHSA-r758-8hxw-4845",
+   "cwe": [
+    "CWE-79"
+   ],
+   "n_funcs": 1,
+   "vuln_detected": false,
+   "pred_cwe": null,
+   "fixed_flagged": false
+  }
+ ]
+}

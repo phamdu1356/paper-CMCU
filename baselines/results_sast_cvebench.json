@@ -1,0 +1,72 @@
+{
+ "funcs/bandit": {
+  "tasks": 20,
+  "vuln_flagged": 7,
+  "fixed_flagged": 5,
+  "vuln_ids": [
+   "CVE-2025-64512",
+   "CVE-2026-26331",
+   "CVE-2026-30930",
+   "CVE-2026-32714",
+   "CVE-2026-33545",
+   "CVE-2026-42310",
+   "CVE-2026-42561"
+  ]
+ },
+ "funcs/semgrep": {
+  "tasks": 20,
+  "vuln_flagged": 1,
+  "fixed_flagged": 1,
+  "vuln_ids": [
+   "CVE-2025-64512"
+  ]
+ },
+ "funcs/dlint": {
+  "tasks": 20,
+  "vuln_flagged": 0,
+  "fixed_flagged": 0,
+  "vuln_ids": []
+ },
+ "files/bandit": {
+  "tasks": 20,
+  "vuln_flagged": 12,
+  "fixed_flagged": 10,
+  "vuln_ids": [
+   "CVE-2025-64512",
+   "CVE-2026-24486",
+   "CVE-2026-26331",
+   "CVE-2026-30930",
+   "CVE-2026-32714",
+   "CVE-2026-33545",
+   "CVE-2026-42215",
+   "CVE-2026-42310",
+   "CVE-2026-42561",
+   "CVE-2026-44307",
+   "CVE-2026-44431",
+   "CVE-2026-44432"
+  ]
+ },
+ "files/semgrep": {
+  "tasks": 20,
+  "vuln_flagged": 4,
+  "fixed_flagged": 4,
+  "vuln_ids": [
+   "CVE-2025-64512",
+   "CVE-2026-26331",
+   "CVE-2026-33545",
+   "CVE-2026-44307"
+  ]
+ },
+ "files/dlint": {
+  "tasks": 20,
+  "vuln_flagged": 5,
+  "fixed_flagged": 5,
+  "vuln_ids": [
+   "CVE-2025-64512",
+   "CVE-2026-26331",
+   "CVE-2026-33545",
+   "CVE-2026-42215",
+   "CVE-2026-44307"
+  ]
+ }
+}

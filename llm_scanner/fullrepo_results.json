@@ -1,0 +1,1356 @@
+{
+ "CVE-2012-4406": {
+  "files_vul": 128,
+  "files_fix": 128,
+  "flag_vul": 15,
+  "flag_fix": 14,
+  "changed": 4,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-502"
+  ]
+ },
+ "CVE-2016-10516": {
+  "files_vul": 129,
+  "files_fix": 129,
+  "flag_vul": 20,
+  "flag_fix": 20,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2017-10803": {
+  "files_vul": 2160,
+  "files_fix": 2160,
+  "flag_vul": 42,
+  "flag_fix": 41,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-502"
+  ]
+ },
+ "CVE-2017-16667": {
+  "files_vul": 43,
+  "files_fix": 43,
+  "flag_vul": 15,
+  "flag_fix": 14,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-78"
+  ]
+ },
+ "CVE-2017-9416": {
+  "files_vul": 2155,
+  "files_fix": 2155,
+  "flag_vul": 43,
+  "flag_fix": 42,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2018-1000070": {
+  "files_vul": 147,
+  "files_fix": 147,
+  "flag_vul": 9,
+  "flag_fix": 8,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2018-1000559": {
+  "files_vul": 347,
+  "files_fix": 347,
+  "flag_vul": 41,
+  "flag_fix": 40,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2018-15634": {
+  "files_vul": 3689,
+  "files_fix": 3689,
+  "flag_vul": 50,
+  "flag_fix": 50,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2018-15635": {
+  "files_vul": 2529,
+  "files_fix": 2529,
+  "flag_vul": 48,
+  "flag_fix": 47,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2018-8097": {
+  "files_vul": 66,
+  "files_fix": 66,
+  "flag_vul": 2,
+  "flag_fix": 1,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2019-1010259": {
+  "files_vul": 2533,
+  "files_fix": 2526,
+  "flag_vul": 175,
+  "flag_fix": 174,
+  "changed": 556,
+  "changed_flag_vul": 78,
+  "changed_flag_fix": 73,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-77",
+   "CWE-78",
+   "CWE-79",
+   "CWE-89",
+   "CWE-94"
+  ]
+ },
+ "CVE-2020-11001": {
+  "files_vul": 784,
+  "files_fix": 785,
+  "flag_vul": 39,
+  "flag_fix": 39,
+  "changed": 3,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2020-11010": {
+  "files_vul": 176,
+  "files_fix": 177,
+  "flag_vul": 3,
+  "flag_fix": 1,
+  "changed": 2,
+  "changed_flag_vul": 2,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-89"
+  ]
+ },
+ "CVE-2021-21386": {
+  "files_vul": 4,
+  "files_fix": 4,
+  "flag_vul": 1,
+  "flag_fix": 0,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-78"
+  ]
+ },
+ "CVE-2021-25283": {
+  "files_vul": 2995,
+  "files_fix": 2995,
+  "flag_vul": 205,
+  "flag_fix": 205,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2021-25963": {
+  "files_vul": 1589,
+  "files_fix": 1589,
+  "flag_vul": 43,
+  "flag_fix": 42,
+  "changed": 9,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2021-26947": {
+  "files_vul": 4384,
+  "files_fix": 4384,
+  "flag_vul": 69,
+  "flag_fix": 69,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2021-3148": {
+  "files_vul": 2995,
+  "files_fix": 2995,
+  "flag_vul": 205,
+  "flag_fix": 205,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2021-31607": {
+  "files_vul": 2997,
+  "files_fix": 2997,
+  "flag_vul": 204,
+  "flag_fix": 197,
+  "changed": 37,
+  "changed_flag_vul": 22,
+  "changed_flag_fix": 15,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-78",
+   "CWE-94"
+  ]
+ },
+ "CVE-2021-33203": {
+  "files_vul": 2694,
+  "files_fix": 2694,
+  "flag_vul": 161,
+  "flag_fix": 161,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2021-34363": {
+  "files_vul": 401,
+  "files_fix": 401,
+  "flag_vul": 12,
+  "flag_fix": 12,
+  "changed": 2,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2021-39207": {
+  "files_vul": 953,
+  "files_fix": 953,
+  "flag_vul": 175,
+  "flag_fix": 173,
+  "changed": 29,
+  "changed_flag_vul": 5,
+  "changed_flag_fix": 3,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502"
+  ]
+ },
+ "CVE-2021-41127": {
+  "files_vul": 491,
+  "files_fix": 491,
+  "flag_vul": 35,
+  "flag_fix": 33,
+  "changed": 3,
+  "changed_flag_vul": 3,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502"
+  ]
+ },
+ "CVE-2021-41185": {
+  "files_vul": 481,
+  "files_fix": 481,
+  "flag_vul": 41,
+  "flag_fix": 41,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-78"
+  ]
+ },
+ "CVE-2021-43775": {
+  "files_vul": 181,
+  "files_fix": 202,
+  "flag_vul": 9,
+  "flag_fix": 10,
+  "changed": 43,
+  "changed_flag_vul": 6,
+  "changed_flag_fix": 5,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-78",
+   "CWE-94"
+  ]
+ },
+ "CVE-2021-43857": {
+  "files_vul": 60,
+  "files_fix": 60,
+  "flag_vul": 5,
+  "flag_fix": 4,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-78"
+  ]
+ },
+ "CVE-2021-45452": {
+  "files_vul": 2713,
+  "files_fix": 2713,
+  "flag_vul": 162,
+  "flag_fix": 162,
+  "changed": 3,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2022-2054": {
+  "files_vul": 1460,
+  "files_fix": 1460,
+  "flag_vul": 131,
+  "flag_fix": 127,
+  "changed": 4,
+  "changed_flag_vul": 4,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2022-21797": {
+  "files_vul": 94,
+  "files_fix": 94,
+  "flag_vul": 18,
+  "flag_fix": 17,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2022-23522": {
+  "files_vul": 564,
+  "files_fix": 564,
+  "flag_vul": 32,
+  "flag_fix": 32,
+  "changed": 11,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2022-24065": {
+  "files_vul": 85,
+  "files_fix": 85,
+  "flag_vul": 16,
+  "flag_fix": 15,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-78"
+  ]
+ },
+ "CVE-2022-24710": {
+  "files_vul": 738,
+  "files_fix": 738,
+  "flag_vul": 58,
+  "flag_fix": 57,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2022-28347": {
+  "files_vul": 2714,
+  "files_fix": 2714,
+  "flag_vul": 162,
+  "flag_fix": 161,
+  "changed": 4,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-89"
+  ]
+ },
+ "CVE-2022-34265": {
+  "files_vul": 2714,
+  "files_fix": 2714,
+  "flag_vul": 161,
+  "flag_fix": 161,
+  "changed": 3,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2022-35918": {
+  "files_vul": 422,
+  "files_fix": 422,
+  "flag_vul": 19,
+  "flag_fix": 18,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2022-35920": {
+  "files_vul": 212,
+  "files_fix": 212,
+  "flag_vul": 11,
+  "flag_fix": 11,
+  "changed": 3,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2022-39348": {
+  "files_vul": 1091,
+  "files_fix": 1093,
+  "flag_vul": 56,
+  "flag_fix": 55,
+  "changed": 10,
+  "changed_flag_vul": 2,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-79",
+   "CWE-94"
+  ]
+ },
+ "CVE-2022-45907": {
+  "files_vul": 3243,
+  "files_fix": 3243,
+  "flag_vul": 230,
+  "flag_fix": 230,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-24816": {
+  "files_vul": 310,
+  "files_fix": 310,
+  "flag_vul": 56,
+  "flag_fix": 55,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-78"
+  ]
+ },
+ "CVE-2023-27494": {
+  "files_vul": 374,
+  "files_fix": 374,
+  "flag_vul": 15,
+  "flag_fix": 14,
+  "changed": 3,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2023-28836": {
+  "files_vul": 1155,
+  "files_fix": 1156,
+  "flag_vul": 49,
+  "flag_fix": 47,
+  "changed": 5,
+  "changed_flag_vul": 3,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2023-30557": {
+  "files_vul": 111,
+  "files_fix": 118,
+  "flag_vul": 4,
+  "flag_fix": 4,
+  "changed": 55,
+  "changed_flag_vul": 3,
+  "changed_flag_fix": 3,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-30558": {
+  "files_vul": 111,
+  "files_fix": 118,
+  "flag_vul": 4,
+  "flag_fix": 4,
+  "changed": 55,
+  "changed_flag_vul": 3,
+  "changed_flag_fix": 3,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-30605": {
+  "files_vul": 111,
+  "files_fix": 0,
+  "flag_vul": 4,
+  "flag_fix": 0,
+  "changed": 111,
+  "changed_flag_vul": 4,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-79",
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-30620": {
+  "files_vul": 593,
+  "files_fix": 593,
+  "flag_vul": 32,
+  "flag_fix": 32,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2023-37274": {
+  "files_vul": 159,
+  "files_fix": 156,
+  "flag_vul": 25,
+  "flag_fix": 25,
+  "changed": 88,
+  "changed_flag_vul": 17,
+  "changed_flag_fix": 17,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-38941": {
+  "files_vul": 91,
+  "files_fix": 119,
+  "flag_vul": 2,
+  "flag_fix": 2,
+  "changed": 56,
+  "changed_flag_vul": 2,
+  "changed_flag_fix": 2,
+  "cwes_changed_vul": [
+   "CWE-502",
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-38942": {
+  "files_vul": 51,
+  "files_fix": 51,
+  "flag_vul": 10,
+  "flag_fix": 7,
+  "changed": 9,
+  "changed_flag_vul": 5,
+  "changed_flag_fix": 2,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-4033": {
+  "files_vul": 913,
+  "files_fix": 914,
+  "flag_vul": 124,
+  "flag_fix": 124,
+  "changed": 3,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-40581": {
+  "files_vul": 1203,
+  "files_fix": 1203,
+  "flag_vul": 22,
+  "flag_fix": 23,
+  "changed": 5,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 2,
+  "cwes_changed_vul": [
+   "CWE-78"
+  ]
+ },
+ "CVE-2023-41040": {
+  "files_vul": 74,
+  "files_fix": 74,
+  "flag_vul": 15,
+  "flag_fix": 14,
+  "changed": 48,
+  "changed_flag_vul": 13,
+  "changed_flag_fix": 12,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-78"
+  ]
+ },
+ "CVE-2023-41334": {
+  "files_vul": 953,
+  "files_fix": 953,
+  "flag_vul": 62,
+  "flag_fix": 61,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-77"
+  ]
+ },
+ "CVE-2023-42819": {
+  "files_vul": 1483,
+  "files_fix": 1483,
+  "flag_vul": 21,
+  "flag_fix": 20,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2023-50264": {
+  "files_vul": 3228,
+  "files_fix": 3228,
+  "flag_vul": 155,
+  "flag_fix": 154,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2023-50265": {
+  "files_vul": 3228,
+  "files_fix": 3228,
+  "flag_vul": 155,
+  "flag_fix": 154,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2023-50943": {
+  "files_vul": 1917,
+  "files_fix": 1926,
+  "flag_vul": 50,
+  "flag_fix": 48,
+  "changed": 118,
+  "changed_flag_vul": 11,
+  "changed_flag_fix": 9,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-79",
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-6568": {
+  "files_vul": 1012,
+  "files_fix": 1013,
+  "flag_vul": 132,
+  "flag_fix": 131,
+  "changed": 3,
+  "changed_flag_vul": 2,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-79"
+  ]
+ },
+ "CVE-2023-6709": {
+  "files_vul": 1029,
+  "files_fix": 1029,
+  "flag_vul": 133,
+  "flag_fix": 133,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-502"
+  ]
+ },
+ "CVE-2023-6730": {
+  "files_vul": 2740,
+  "files_fix": 2740,
+  "flag_vul": 547,
+  "flag_fix": 545,
+  "changed": 3,
+  "changed_flag_vul": 3,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502"
+  ]
+ },
+ "CVE-2023-6940": {
+  "files_vul": 1029,
+  "files_fix": 1029,
+  "flag_vul": 131,
+  "flag_fix": 130,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2023-7018": {
+  "files_vul": 2740,
+  "files_fix": 2740,
+  "flag_vul": 547,
+  "flag_fix": 545,
+  "changed": 3,
+  "changed_flag_vul": 3,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502"
+  ]
+ },
+ "CVE-2024-11662": {
+  "files_vul": 203,
+  "files_fix": 0,
+  "flag_vul": 9,
+  "flag_fix": 0,
+  "changed": 203,
+  "changed_flag_vul": 9,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-77",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-1561": {
+  "files_vul": 432,
+  "files_fix": 432,
+  "flag_vul": 46,
+  "flag_fix": 46,
+  "changed": 3,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2024-21520": {
+  "files_vul": 159,
+  "files_fix": 159,
+  "flag_vul": 7,
+  "flag_fix": 7,
+  "changed": 1,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2024-22423": {
+  "files_vul": 1138,
+  "files_fix": 1138,
+  "flag_vul": 21,
+  "flag_fix": 21,
+  "changed": 4,
+  "changed_flag_vul": 2,
+  "changed_flag_fix": 2,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-78"
+  ]
+ },
+ "CVE-2024-23334": {
+  "files_vul": 132,
+  "files_fix": 132,
+  "flag_vul": 16,
+  "flag_fix": 16,
+  "changed": 2,
+  "changed_flag_vul": 2,
+  "changed_flag_fix": 2,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2024-25722": {
+  "files_vul": 51,
+  "files_fix": 51,
+  "flag_vul": 8,
+  "flag_fix": 7,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-89"
+  ]
+ },
+ "CVE-2024-27132": {
+  "files_vul": 1030,
+  "files_fix": 1043,
+  "flag_vul": 131,
+  "flag_fix": 130,
+  "changed": 225,
+  "changed_flag_vul": 49,
+  "changed_flag_fix": 47,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-78",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-27133": {
+  "files_vul": 1030,
+  "files_fix": 1043,
+  "flag_vul": 131,
+  "flag_fix": 130,
+  "changed": 225,
+  "changed_flag_vul": 49,
+  "changed_flag_fix": 47,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-78",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-27306": {
+  "files_vul": 133,
+  "files_fix": 133,
+  "flag_vul": 15,
+  "flag_fix": 13,
+  "changed": 2,
+  "changed_flag_vul": 2,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2024-27763": {
+  "files_vul": 139,
+  "files_fix": 0,
+  "flag_vul": 35,
+  "flag_fix": 0,
+  "changed": 139,
+  "changed_flag_vul": 35,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-78",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-3098": {
+  "files_vul": 3777,
+  "files_fix": 3777,
+  "flag_vul": 90,
+  "flag_fix": 90,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-31462": {
+  "files_vul": 208,
+  "files_fix": 208,
+  "flag_vul": 35,
+  "flag_fix": 35,
+  "changed": 1,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2024-32023": {
+  "files_vul": 77,
+  "files_fix": 77,
+  "flag_vul": 33,
+  "flag_fix": 32,
+  "changed": 8,
+  "changed_flag_vul": 2,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2024-32024": {
+  "files_vul": 77,
+  "files_fix": 77,
+  "flag_vul": 32,
+  "flag_fix": 32,
+  "changed": 1,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2024-32025": {
+  "files_vul": 77,
+  "files_fix": 77,
+  "flag_vul": 49,
+  "flag_fix": 33,
+  "changed": 16,
+  "changed_flag_vul": 16,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-77",
+   "CWE-78"
+  ]
+ },
+ "CVE-2024-32026": {
+  "files_vul": 77,
+  "files_fix": 77,
+  "flag_vul": 49,
+  "flag_fix": 33,
+  "changed": 16,
+  "changed_flag_vul": 16,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-77",
+   "CWE-78"
+  ]
+ },
+ "CVE-2024-32027": {
+  "files_vul": 77,
+  "files_fix": 77,
+  "flag_vul": 49,
+  "flag_fix": 33,
+  "changed": 16,
+  "changed_flag_vul": 16,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-77",
+   "CWE-78"
+  ]
+ },
+ "CVE-2024-32651": {
+  "files_vul": 115,
+  "files_fix": 117,
+  "flag_vul": 17,
+  "flag_fix": 13,
+  "changed": 12,
+  "changed_flag_vul": 8,
+  "changed_flag_fix": 3,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-3271": {
+  "files_vul": 3777,
+  "files_fix": 3777,
+  "flag_vul": 90,
+  "flag_fix": 90,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-3568": {
+  "files_vul": 2826,
+  "files_fix": 2826,
+  "flag_vul": 562,
+  "flag_fix": 562,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-502"
+  ]
+ },
+ "CVE-2024-3573": {
+  "files_vul": 1035,
+  "files_fix": 1035,
+  "flag_vul": 130,
+  "flag_fix": 130,
+  "changed": 9,
+  "changed_flag_vul": 5,
+  "changed_flag_fix": 5,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2024-37058": {
+  "files_vul": 1211,
+  "files_fix": 0,
+  "flag_vul": 139,
+  "flag_fix": 0,
+  "changed": 1211,
+  "changed_flag_vul": 139,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-78",
+   "CWE-79",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-37059": {
+  "files_vul": 1211,
+  "files_fix": 0,
+  "flag_vul": 139,
+  "flag_fix": 0,
+  "changed": 1211,
+  "changed_flag_vul": 139,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-78",
+   "CWE-79",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-37060": {
+  "files_vul": 667,
+  "files_fix": 0,
+  "flag_vul": 108,
+  "flag_fix": 0,
+  "changed": 667,
+  "changed_flag_vul": 108,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-78",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-37061": {
+  "files_vul": 420,
+  "files_fix": 0,
+  "flag_vul": 65,
+  "flag_fix": 0,
+  "changed": 420,
+  "changed_flag_vul": 65,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-77",
+   "CWE-78",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-39330": {
+  "files_vul": 2774,
+  "files_fix": 2775,
+  "flag_vul": 165,
+  "flag_fix": 165,
+  "changed": 4,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2024-39863": {
+  "files_vul": 2024,
+  "files_fix": 2024,
+  "flag_vul": 48,
+  "flag_fix": 47,
+  "changed": 31,
+  "changed_flag_vul": 4,
+  "changed_flag_fix": 3,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-77",
+   "CWE-79"
+  ]
+ },
+ "CVE-2024-39877": {
+  "files_vul": 2024,
+  "files_fix": 2024,
+  "flag_vul": 48,
+  "flag_fix": 47,
+  "changed": 31,
+  "changed_flag_vul": 4,
+  "changed_flag_fix": 3,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-77",
+   "CWE-79"
+  ]
+ },
+ "CVE-2024-41656": {
+  "files_vul": 5871,
+  "files_fix": 5871,
+  "flag_vul": 87,
+  "flag_fix": 83,
+  "changed": 7,
+  "changed_flag_vul": 4,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2024-41675": {
+  "files_vul": 694,
+  "files_fix": 695,
+  "flag_vul": 21,
+  "flag_fix": 20,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-79"
+  ]
+ },
+ "CVE-2024-4181": {
+  "files_vul": 3487,
+  "files_fix": 3487,
+  "flag_vul": 88,
+  "flag_fix": 87,
+  "changed": 3,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-41810": {
+  "files_vul": 1097,
+  "files_fix": 1097,
+  "flag_vul": 56,
+  "flag_fix": 56,
+  "changed": 2,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2024-41950": {
+  "files_vul": 343,
+  "files_fix": 343,
+  "flag_vul": 9,
+  "flag_fix": 6,
+  "changed": 6,
+  "changed_flag_vul": 3,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-4890": {
+  "files_vul": 242,
+  "files_fix": 243,
+  "flag_vul": 4,
+  "flag_fix": 4,
+  "changed": 30,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-89"
+  ]
+ },
+ "CVE-2024-5187": {
+  "files_vul": 519,
+  "files_fix": 0,
+  "flag_vul": 16,
+  "flag_fix": 0,
+  "changed": 519,
+  "changed_flag_vul": 16,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-79",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-5547": {
+  "files_vul": 69,
+  "files_fix": 69,
+  "flag_vul": 18,
+  "flag_fix": 15,
+  "changed": 4,
+  "changed_flag_vul": 4,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2024-5548": {
+  "files_vul": 69,
+  "files_fix": 69,
+  "flag_vul": 18,
+  "flag_fix": 15,
+  "changed": 4,
+  "changed_flag_vul": 4,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2024-5711": {
+  "files_vul": 69,
+  "files_fix": 69,
+  "flag_vul": 18,
+  "flag_fix": 15,
+  "changed": 4,
+  "changed_flag_vul": 4,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2024-5751": {
+  "files_vul": 298,
+  "files_fix": 301,
+  "flag_vul": 4,
+  "flag_fix": 4,
+  "changed": 22,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2024-5926": {
+  "files_vul": 69,
+  "files_fix": 0,
+  "flag_vul": 18,
+  "flag_fix": 0,
+  "changed": 69,
+  "changed_flag_vul": 18,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-94"
+  ]
+ },
+ "CVE-2024-6345": {
+  "files_vul": 394,
+  "files_fix": 394,
+  "flag_vul": 67,
+  "flag_fix": 67,
+  "changed": 2,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-77"
+  ]
+ },
+ "CVE-2024-6781": {
+  "files_vul": 1458,
+  "files_fix": 1458,
+  "flag_vul": 246,
+  "flag_fix": 246,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-89"
+  ]
+ },
+ "CVE-2024-7008": {
+  "files_vul": 1458,
+  "files_fix": 1458,
+  "flag_vul": 244,
+  "flag_fix": 244,
+  "changed": 1,
+  "changed_flag_vul": 0,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": []
+ },
+ "CVE-2024-7009": {
+  "files_vul": 1458,
+  "files_fix": 1458,
+  "flag_vul": 246,
+  "flag_fix": 244,
+  "changed": 3,
+  "changed_flag_vul": 3,
+  "changed_flag_fix": 1,
+  "cwes_changed_vul": [
+   "CWE-89"
+  ]
+ },
+ "CVE-2024-8374": {
+  "files_vul": 573,
+  "files_fix": 573,
+  "flag_vul": 38,
+  "flag_fix": 37,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-94"
+  ]
+ },
+ "CVE-2025-27519": {
+  "files_vul": 73,
+  "files_fix": 73,
+  "flag_vul": 7,
+  "flag_fix": 6,
+  "changed": 1,
+  "changed_flag_vul": 1,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22"
+  ]
+ },
+ "CVE-2025-27787": {
+  "files_vul": 75,
+  "files_fix": 0,
+  "flag_vul": 33,
+  "flag_fix": 0,
+  "changed": 75,
+  "changed_flag_vul": 33,
+  "changed_flag_fix": 0,
+  "cwes_changed_vul": [
+   "CWE-22",
+   "CWE-502",
+   "CWE-77",
+   "CWE-79"
+  ]
+ }
+}

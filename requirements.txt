@@ -1,0 +1,7 @@
+numpy
+scikit-learn
+# Chỉ cần cho notebook / run_gpt_oss_20b_full.py (chạy trên Colab GPU):
+# torch
+# transformers
+# huggingface_hub
+# hf_transfer
