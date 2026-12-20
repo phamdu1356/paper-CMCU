@@ -3,38 +3,48 @@
 !/.gitignore
 !/LICENSE
 !/README.md
-!/PYSASTBENCH_REPRODUCTION_REPORT.md
-!/PYSASTBENCH_COLAB_REPRODUCTION.md
-!/GIAI_THICH_NHOM_LOI.md
-!/requirements.txt
+!/colab_job.sh
 
-!/docs/
-/docs/LITERATURE_REVIEW.md
-/docs/oyente_dataset.md
+# ---------- Bài 1: PySASTBench / LLMScanner ----------
+!/PySASTBench/
+/PySASTBench/*
+!/PySASTBench/README.md
+!/PySASTBench/PYSASTBENCH_REPRODUCTION_REPORT.md
+!/PySASTBench/PYSASTBENCH_COLAB_REPRODUCTION.md
+!/PySASTBench/GIAI_THICH_NHOM_LOI.md
+!/PySASTBench/requirements.txt
+!/PySASTBench/docs/
+/PySASTBench/docs/LITERATURE_REVIEW.md
+/PySASTBench/docs/oyente_dataset.md
+!/PySASTBench/notebooks/
+!/PySASTBench/scripts/
+!/PySASTBench/llm_scanner/
+!/PySASTBench/data/
+/PySASTBench/data/*
+!/PySASTBench/data/README.md
+!/PySASTBench/data/PySASTBench_RealworldDataset.csv
+!/PySASTBench/data/cve_records/
+!/PySASTBench/phân loại/
+/PySASTBench/phân loại/CVE_full.zip
+/PySASTBench/phân loại/._dieu_phoi/
+!/PySASTBench/baselines/
+/PySASTBench/baselines/*
+!/PySASTBench/baselines/*.py
+!/PySASTBench/baselines/*.json
+!/PySASTBench/baselines/pysastbench_vulinstruct.jsonl.gz
+!/PySASTBench/baselines/pysastbench_vulinstruct.jsonl.gz.manifest.json
+!/PySASTBench/baselines/pysastbench_runs/
+/PySASTBench/baselines/pysastbench_runs/*
+!/PySASTBench/baselines/pysastbench_runs/reproduction_summary.json
 
-!/notebooks/
-!/scripts/
-!/llm_scanner/
-
-!/data/
-/data/*
-!/data/README.md
-!/data/PySASTBench_RealworldDataset.csv
-!/data/cve_records/
-
-!/phân loại/
-/phân loại/CVE_full.zip
-/phân loại/._dieu_phoi/
-
-!/baselines/
-/baselines/*
-!/baselines/*.py
-!/baselines/*.json
-!/baselines/pysastbench_vulinstruct.jsonl.gz
-!/baselines/pysastbench_vulinstruct.jsonl.gz.manifest.json
-!/baselines/pysastbench_runs/
-/baselines/pysastbench_runs/*
-!/baselines/pysastbench_runs/reproduction_summary.json
+# ---------- Bài 2: DetectVul ----------
+!/DetectVul/
+/DetectVul/checkpoints/
+/DetectVul/upstream/
 
 __pycache__/
 *.pyc
+*.safetensors
+*.bin
+*.pt
+*.pth
