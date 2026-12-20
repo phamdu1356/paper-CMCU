@@ -38,6 +38,19 @@ colab stop -s dv
 
 Chạy thử nhanh: thêm `--limit 200 --epochs 1`.
 
-## Kết quả
+## Kết quả (Google Colab, NVIDIA L4, 20/12/2026)
 
-*(đang chạy — sẽ cập nhật)*
+Chọn epoch tốt nhất theo validation (10% train), đo trên tập test của tác giả. File gốc: [results/](results/).
+
+| Chỉ số (tập test) | CVEFixes (20 epoch, chọn epoch 10) | Vudenc (10 epoch, chọn epoch 10) | Bài báo |
+| :--- | ---: | ---: | ---: |
+| **Macro-F1 mức câu lệnh** (giao thức gốc) | **72,05%** (P 72,4 / R 72,8) | **55,28%** (P 48,1 / R 72,2) | **74,47%** (tốt nhất) |
+| F1 nhị phân mức câu lệnh, mọi hàm | 61,24% | 43,44% | — |
+| F1 nhị phân mức hàm | 68,18% (Acc 95,1%) | 74,82% (Acc 90,3%) | — |
+| Thời gian huấn luyện | 104 phút | 146 phút | — |
+
+Nhận xét:
+- **CVEFixes tái hiện sát bài báo** (72,05% so với 74,47%, chênh 2,4 điểm), dù chỉ 20 epoch (gốc: tới 100) và chọn epoch bằng validation thay vì test.
+- **Vudenc thấp hơn** (55,28%): mới chạy 10 epoch và F1 validation vẫn đang tăng (0,46 → 0,57); cần chạy dài hơn.
+- Nếu chọn epoch theo test như code gốc, CVEFixes sẽ cao hơn — chênh lệch giữa "best" và "last" epoch (72,05% vs 65,95%) cho thấy kết quả dao động mạnh giữa các epoch, nên cách chọn epoch ảnh hưởng đáng kể tới con số báo cáo.
+- Bài báo chỉ công bố F1 tốt nhất 74,47%; không rõ con số này thuộc tập dữ liệu nào (README HuggingFace của tác giả không ghi).
