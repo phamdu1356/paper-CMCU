@@ -7,6 +7,13 @@ Repo gồm 2 bài, mỗi bài một thư mục độc lập (hướng dẫn, scr
 | 1 | [PySASTBench/](PySASTBench/) | *An Empirical Study on SAST Tools for Python* — Liu et al., **ICSE 2026** | Tái hiện benchmark 108 CVE thực tế với 6–8 công cụ SAST; LLMScanner; baseline cheetah, VulInstruct, GPT-OSS |
 | 2 | [DetectVul/](DetectVul/) | *DetectVul: A statement-level code vulnerability detection for Python* — Tran et al., **FGCS 163 (2025)**, Q1 | Tái hiện trên Google Colab (Colab CLI), dữ liệu Vudenc + CVEFixes của tác giả |
 
+## Kết quả chính
+
+| Bài | Kết quả tái hiện | Bài báo |
+| :--- | :--- | :--- |
+| PySASTBench | Semgrep 52/108 (48,1%), hợp 6 SAST 80/108 (74,1%) — khớp paper | Semgrep 52, Union 80 |
+| DetectVul | Macro-F1 mức câu lệnh: CVEFixes **72,05%**, Vudenc 55,28% (10 epoch) | 74,47% |
+
 ## Chạy trên Google Colab từ máy (Colab CLI)
 
 ```bash
