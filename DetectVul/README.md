@@ -7,6 +7,9 @@
 - **Phương pháp:** kiến trúc BERT dùng self-attention trực tiếp trên chuỗi câu lệnh của một hàm, gán nhãn lỗ hổng cho **từng câu lệnh**.
 - **Dữ liệu tác giả:** [DetectVul/Vudenc](https://huggingface.co/datasets/DetectVul/Vudenc) (12.672 / 3.169 hàm, 7 loại lỗ hổng) và [DetectVul/CVEFixes](https://huggingface.co/datasets/DetectVul/CVEFixes) (4.584 / 1.146 hàm, 5 loại).
 - **Kết quả bài báo:** F1 tốt nhất **74,47%**, cao hơn GCN tốt nhất 25,45% và GAT tốt nhất 18,05%.
+- **Mô hình tác giả đã train sẵn** (HuggingFace [DetectVul/DetectVul](https://huggingface.co/DetectVul/DetectVul)):
+  - CVEFixes: https://huggingface.co/DetectVul/DetectVul/tree/main/models/mpnet_cvefixes_w_masked
+  - Vudenc: https://huggingface.co/DetectVul/DetectVul/tree/main/models/mpnet_vudenc_w_masked
 - **Code gốc:** https://github.com/hchautran/DetectVul (tác giả ghi "still undergoing refactoring").
 
 ## Tái hiện
@@ -54,3 +57,38 @@ Nhận xét:
 - **Vudenc thấp hơn** (55,28%): mới chạy 10 epoch và F1 validation vẫn đang tăng (0,46 → 0,57); cần chạy dài hơn.
 - Nếu chọn epoch theo test như code gốc, CVEFixes sẽ cao hơn — chênh lệch giữa "best" và "last" epoch (72,05% vs 65,95%) cho thấy kết quả dao động mạnh giữa các epoch, nên cách chọn epoch ảnh hưởng đáng kể tới con số báo cáo.
 - Bài báo chỉ công bố F1 tốt nhất 74,47%; không rõ con số này thuộc tập dữ liệu nào (README HuggingFace của tác giả không ghi).
+
+## Chạy lại (22/12/2026)
+
+Chạy lại CVEFixes trên Colab L4 với cùng cấu hình (20 epoch, lr 1e-5, tích luỹ gradient 4, seed mặc định 42 của script). File gốc: [results_rerun_cvefixes.json](results/results_rerun_cvefixes.json), [log](results/log_rerun_cvefixes.txt).
+
+| Chỉ số (tập test) | Lần 1: chọn epoch 10 | Lần 1: epoch 20 | Chạy lại: chọn epoch 6 | Chạy lại: epoch 20 |
+| :--- | ---: | ---: | ---: | ---: |
+| **Macro-F1 mức câu lệnh** (giao thức gốc) | **72,05%** | 65,95% | **65,18%** | 69,09% |
+| F1 nhị phân mức câu lệnh, mọi hàm | 61,24% | 46,12% | 45,48% | 61,89% |
+| F1 nhị phân mức hàm | 68,18% | 61,00% | 59,70% | 71,25% |
+| Thời gian huấn luyện (20 epoch) | 104 phút | 104 phút | 109 phút | 109 phút |
+
+Nhận xét:
+- Lần chạy lại chọn epoch 6 theo validation (macro-F1 valid 73,55%), nhưng macro-F1 test chỉ 65,18%, thấp hơn lần 1 gần 7 điểm. Epoch 10 (epoch được chọn ở lần 1) đạt 73,42% trên validation của lần chạy lại, gần như hoà với epoch 6, nên validation không phân biệt được hai epoch này.
+- Cùng cấu hình nhưng kết quả không tái lập: epoch 1 gần như trùng nhau (valid 32,70%), từ epoch 2 hai lần chạy tách ra. Epoch 6 có valid 65,25% ở lần 1 và 73,55% ở lần chạy lại. Nguyên nhân chưa xác định (có thể do tính không xác định của GPU/bf16, chưa kiểm chứng).
+- Valid macro-F1 của lần chạy lại dao động từ 64% đến 74% sau epoch 4 (epoch 6: 73,55%; epoch 14: 64,51%; epoch 20: 68,65%), không có đỉnh ổn định. Vì vậy 72,05% của lần 1 nên hiểu là một lần chạy trong dải dao động, không phải kết quả ổn định.
+
+Kiểm tra ngoài miền (mô hình huấn luyện trên CVEFixes, không huấn luyện lại):
+- PySASTBench (108 CVE, 83 bản vá): phát hiện 18/108, báo nhầm 21/83 bản vá, F1 24,5%, AUC 0,456 (khoảng tin cậy 95% chứa 0,5).
+- PyCVE-2026 (118 CVE): phát hiện 17/118, báo nhầm 22/118, F1 21,7%, AUC 0,461 (khoảng tin cậy 95% nằm dưới 0,5).
+
+## Trọng số tác giả công bố (22/12/2026)
+
+Tác giả đã đưa lên HuggingFace hai mô hình train sẵn ([link ở đầu trang](https://huggingface.co/DetectVul/DetectVul), snapshot `1a3f7a6`). [eval_published.py](eval_published.py) chấm chúng bằng đúng hàm đánh giá ở trên (fp32, không train lại). File gốc: [results_published.json](results/results_published.json).
+
+| Chỉ số (tập test) | CVEFixes, trọng số tác giả | CVEFixes, tự train (2 lần) | Vudenc, trọng số tác giả | Vudenc, tự train (2 lần) | Bài báo |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| **Macro-F1 mức câu lệnh** (giao thức gốc) | **75,20%** (P 78,5 / R 72,6) | 72,05% / 65,18% | **62,83%** (P 56,5 / R 74,0) | 55,28% / 58,70% | 74,47% |
+| F1 nhị phân mức câu lệnh, mọi hàm | 71,57% | 61,24% / 45,48% | 54,14% | 43,44% / 47,94% | — |
+| F1 nhị phân mức hàm | 77,03% | 68,18% / 59,70% | 80,42% | 74,82% / 75,70% | — |
+
+Nhận xét:
+- Trọng số CVEFixes cho kết quả sát con số 74,47% của bài báo (75,20%), trọng số Vudenc thì không (62,83%). Vì vậy 74,47% nhiều khả năng là kết quả trên CVEFixes; bài báo không ghi rõ nên đây là suy luận.
+- **Mô hình công bố có 6 lớp**, không phải 3 lớp như đoạn chạy mẫu trong code gốc (`num_layers=3`) mà bản tự train đã theo. Đây là một khác biệt có thể giải thích phần chênh lệch; đang train lại với `--layers 6` để kiểm chứng.
+- Chưa loại trừ được việc test của bộ dữ liệu hiện tại (đăng 2024) trùng một phần với dữ liệu train của trọng số (2023). F1 mức hàm trên train là 98,4% (CVEFixes) và 99,1% (Vudenc), cao hơn hẳn trên test, nên phần lớn test có vẻ không nằm trong dữ liệu train của họ. Code gốc chọn mô hình theo test, nên con số test vẫn có thể lạc quan.

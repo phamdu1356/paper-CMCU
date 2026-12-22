@@ -1,0 +1,130 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+vudenc: train=11404 valid=1268 test=3169 labels=8 cw=[0.1310015618801117, 25.714759826660156, 22.802940368652344, 228.0294189453125, 6.528841972351074, 16.39112091064453, 24.53481101989746, 40.91292953491211]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6579.22it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+  ep1 step 1000/11404 loss=0.6732 t=1.3m
+[W1222 01:46:30.167824226 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 125829120 bytes (free: 112328704, total: 23659151360).
+  ep1 step 2000/11404 loss=0.6123 t=2.5m
+  ep1 step 3000/11404 loss=0.5606 t=3.7m
+  ep1 step 4000/11404 loss=0.5216 t=5.0m
+  ep1 step 5000/11404 loss=0.5055 t=6.2m
+  ep1 step 6000/11404 loss=0.4880 t=7.7m
+  ep1 step 7000/11404 loss=0.4706 t=9.5m
+  ep1 step 8000/11404 loss=0.4593 t=11.4m
+  ep1 step 9000/11404 loss=0.4493 t=13.3m
+  ep1 step 10000/11404 loss=0.4431 t=15.1m
+  ep1 step 11000/11404 loss=0.4301 t=17.0m
+[W1222 02:02:05.742662011 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 308281344 bytes (free: 158466048, total: 23659151360).
+EPOCH 1 loss=0.4280 valid macroF1=0.4596 stmtF1=0.3838 funcF1=0.6509 t=18.4m
+  ep2 step 1000/11404 loss=0.2812 t=20.3m
+  ep2 step 2000/11404 loss=0.2764 t=22.2m
+  ep2 step 3000/11404 loss=0.2753 t=24.1m
+  ep2 step 4000/11404 loss=0.2717 t=26.0m
+  ep2 step 5000/11404 loss=0.2642 t=27.9m
+  ep2 step 6000/11404 loss=0.2574 t=29.8m
+  ep2 step 7000/11404 loss=0.2588 t=31.7m
+  ep2 step 8000/11404 loss=0.2596 t=33.5m
+[W1222 02:17:49.724456553 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 176160768 bytes (free: 108134400, total: 23659151360).
+  ep2 step 9000/11404 loss=0.2580 t=35.4m
+  ep2 step 10000/11404 loss=0.2577 t=37.3m
+  ep2 step 11000/11404 loss=0.2594 t=39.3m
+EPOCH 2 loss=0.2583 valid macroF1=0.5267 stmtF1=0.4446 funcF1=0.7140 t=40.7m
+  ep3 step 1000/11404 loss=0.1699 t=42.6m
+  ep3 step 2000/11404 loss=0.1863 t=44.5m
+  ep3 step 3000/11404 loss=0.1913 t=46.5m
+  ep3 step 4000/11404 loss=0.1871 t=48.4m
+  ep3 step 5000/11404 loss=0.1860 t=50.3m
+  ep3 step 6000/11404 loss=0.1838 t=52.2m
+  ep3 step 7000/11404 loss=0.1820 t=54.1m
+  ep3 step 8000/11404 loss=0.1805 t=56.1m
+  ep3 step 9000/11404 loss=0.1805 t=58.0m
+  ep3 step 10000/11404 loss=0.1752 t=59.9m
+  ep3 step 11000/11404 loss=0.1740 t=61.7m
+EPOCH 3 loss=0.1752 valid macroF1=0.4161 stmtF1=0.2664 funcF1=0.5903 t=63.1m
+  ep4 step 1000/11404 loss=0.1100 t=65.0m
+  ep4 step 2000/11404 loss=0.1160 t=66.9m
+  ep4 step 3000/11404 loss=0.1186 t=68.8m
+  ep4 step 4000/11404 loss=0.1157 t=70.7m
+  ep4 step 5000/11404 loss=0.1185 t=72.6m
+  ep4 step 6000/11404 loss=0.1231 t=74.4m
+  ep4 step 7000/11404 loss=0.1248 t=76.4m
+  ep4 step 8000/11404 loss=0.1258 t=78.3m
+  ep4 step 9000/11404 loss=0.1240 t=80.2m
+  ep4 step 10000/11404 loss=0.1264 t=82.1m
+  ep4 step 11000/11404 loss=0.1254 t=83.9m
+EPOCH 4 loss=0.1249 valid macroF1=0.4393 stmtF1=0.3322 funcF1=0.6917 t=85.3m
+  ep5 step 1000/11404 loss=0.0841 t=87.2m
+  ep5 step 2000/11404 loss=0.0806 t=89.0m
+  ep5 step 3000/11404 loss=0.0858 t=90.9m
+  ep5 step 4000/11404 loss=0.0883 t=92.7m
+  ep5 step 5000/11404 loss=0.0918 t=94.6m
+  ep5 step 6000/11404 loss=0.0935 t=96.5m
+  ep5 step 7000/11404 loss=0.0963 t=98.3m
+  ep5 step 8000/11404 loss=0.0980 t=100.2m
+  ep5 step 9000/11404 loss=0.0980 t=102.0m
+  ep5 step 10000/11404 loss=0.0984 t=103.8m
+  ep5 step 11000/11404 loss=0.0986 t=105.7m
+EPOCH 5 loss=0.0993 valid macroF1=0.5403 stmtF1=0.3916 funcF1=0.7175 t=107.1m
+  ep6 step 1000/11404 loss=0.0540 t=109.0m
+  ep6 step 2000/11404 loss=0.0545 t=110.9m
+  ep6 step 3000/11404 loss=0.0587 t=112.7m
+  ep6 step 4000/11404 loss=0.0631 t=114.6m
+  ep6 step 5000/11404 loss=0.0651 t=116.5m
+  ep6 step 6000/11404 loss=0.0730 t=118.4m
+  ep6 step 7000/11404 loss=0.0738 t=120.2m
+  ep6 step 8000/11404 loss=0.0762 t=122.2m
+  ep6 step 9000/11404 loss=0.0754 t=124.1m
+  ep6 step 10000/11404 loss=0.0750 t=125.9m
+  ep6 step 11000/11404 loss=0.0747 t=127.8m
+EPOCH 6 loss=0.0748 valid macroF1=0.5294 stmtF1=0.3961 funcF1=0.7452 t=129.3m
+  ep7 step 1000/11404 loss=0.0657 t=131.2m
+  ep7 step 2000/11404 loss=0.0578 t=133.0m
+  ep7 step 3000/11404 loss=0.0591 t=134.8m
+  ep7 step 4000/11404 loss=0.0586 t=136.7m
+  ep7 step 5000/11404 loss=0.0610 t=138.5m
+  ep7 step 6000/11404 loss=0.0595 t=140.4m
+  ep7 step 7000/11404 loss=0.0623 t=142.3m
+  ep7 step 8000/11404 loss=0.0633 t=144.2m
+  ep7 step 9000/11404 loss=0.0659 t=146.0m
+  ep7 step 10000/11404 loss=0.0669 t=147.9m
+  ep7 step 11000/11404 loss=0.0671 t=149.8m
+EPOCH 7 loss=0.0678 valid macroF1=0.5151 stmtF1=0.3638 funcF1=0.7608 t=151.1m
+  ep8 step 1000/11404 loss=0.0455 t=153.0m
+  ep8 step 2000/11404 loss=0.0473 t=154.9m
+  ep8 step 3000/11404 loss=0.0457 t=156.8m
+  ep8 step 4000/11404 loss=0.0451 t=158.6m
+  ep8 step 5000/11404 loss=0.0470 t=160.5m
+  ep8 step 6000/11404 loss=0.0493 t=162.4m
+  ep8 step 7000/11404 loss=0.0490 t=164.3m
+  ep8 step 8000/11404 loss=0.0490 t=166.2m
+  ep8 step 9000/11404 loss=0.0502 t=168.1m
+  ep8 step 10000/11404 loss=0.0506 t=170.0m
+  ep8 step 11000/11404 loss=0.0510 t=171.9m
+EPOCH 8 loss=0.0515 valid macroF1=0.5525 stmtF1=0.4316 funcF1=0.7692 t=173.3m
+  ep9 step 1000/11404 loss=0.0348 t=175.2m
+  ep9 step 2000/11404 loss=0.0413 t=177.0m
+  ep9 step 3000/11404 loss=0.0421 t=178.9m
+  ep9 step 4000/11404 loss=0.0425 t=180.9m
+  ep9 step 5000/11404 loss=0.0412 t=182.7m
+  ep9 step 6000/11404 loss=0.0447 t=184.7m
+  ep9 step 7000/11404 loss=0.0453 t=186.5m
+  ep9 step 8000/11404 loss=0.0434 t=188.4m
+  ep9 step 9000/11404 loss=0.0434 t=190.3m
+  ep9 step 10000/11404 loss=0.0457 t=192.2m
+  ep9 step 11000/11404 loss=0.0457 t=194.1m
+EPOCH 9 loss=0.0455 valid macroF1=0.5997 stmtF1=0.4800 funcF1=0.8043 t=195.5m
+  ep10 step 1000/11404 loss=0.0463 t=197.4m
+  ep10 step 2000/11404 loss=0.0401 t=199.3m
+  ep10 step 3000/11404 loss=0.0344 t=201.2m
+  ep10 step 4000/11404 loss=0.0358 t=203.0m
+  ep10 step 5000/11404 loss=0.0384 t=204.7m
+  ep10 step 6000/11404 loss=0.0403 t=206.4m
+  ep10 step 7000/11404 loss=0.0437 t=207.9m
+  ep10 step 8000/11404 loss=0.0435 t=209.2m
+  ep10 step 9000/11404 loss=0.0453 t=210.4m
+  ep10 step 10000/11404 loss=0.0467 t=211.7m
+  ep10 step 11000/11404 loss=0.0472 t=212.9m
+EPOCH 10 loss=0.0470 valid macroF1=0.5143 stmtF1=0.3877 funcF1=0.7529 t=213.9m
+max_hours reached, stopping
+RESULT {"paper": "DetectVul: A statement-level code vulnerability detection for Python (FGCS 2025)", "dataset": "DetectVul/Vudenc", "encoder": "sentence-transformers/all-mpnet-base-v2", "layers": 3, "lr": 1e-05, "accum": 4, "epochs_run": 10, "best_epoch_by_valid": 9, "test_at_best_valid_epoch": {"paper_protocol_macro": {"f1": 0.586965545182514, "precision": 0.5197232067863131, "recall": 0.7195104462043771, "n_statements": 10947}, "statement_binary_all_functions": {"f1": 0.47940768162887554, "precision": 0.3571182350913478, "recall": 0.729064039408867, "n_statements": 29871}, "function_binary": {"f1": 0.7569856054191363, "precision": 0.7209677419354839, "recall": 0.7967914438502673, "accuracy": 0.9094351530451247, "n_functions": 3169}}, "test_at_last_epoch": {"paper_protocol_macro": {"f1": 0.47180455100651786, "precision": 0.3842683105013452, "recall": 0.7413481705355979, "n_statements": 10947}, "statement_binary_all_functions": {"f1": 0.3710212201591512, "precision": 0.24268054651919324, "recall": 0.7874736101337086, "n_statements": 29871}, "function_binary": {"f1": 0.7174887892376681, "precision": 0.6177606177606177, "recall": 0.8556149732620321, "accuracy": 0.8807194698643105, "n_functions": 3169}}, "gpu": "NVIDIA L4", "total_minutes": 215.95482101837794}
+DONE

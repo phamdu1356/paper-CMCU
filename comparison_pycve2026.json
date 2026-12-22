@@ -119,6 +119,268 @@
    "CVE-2026-8838"
   ]
  },
+ "DetectVul / cvefixes": {
+  "all": {
+   "detected": "17/118",
+   "recall": 0.1440677966101695,
+   "fixed_flagged": "22/118",
+   "fpr": 0.1864406779661017,
+   "precision": 0.4358974358974359,
+   "f1": 0.21656050955414013,
+   "recall_minus_fpr": -0.0423728813559322,
+   "pairs_correct": "4/118",
+   "pairs_reversed": "9/118",
+   "auc": 0.4613616776788279,
+   "pair_ranking": 0.4152542372881356,
+   "auc_ci95": [
+    0.43137747773628266,
+    0.4910226946279805
+   ]
+  },
+  "statement": {
+   "precision": 0.136986301369863,
+   "recall": 0.03424657534246575,
+   "f1": 0.0547945205479452,
+   "n_vulnerable": 292
+  },
+  "without_train_overlap": {
+   "dropped": [
+    "CVE-2026-141556"
+   ],
+   "detected": "16/117",
+   "recall": 0.13675213675213677,
+   "fixed_flagged": "21/117",
+   "fpr": 0.1794871794871795,
+   "precision": 0.43243243243243246,
+   "f1": 0.20779220779220783,
+   "recall_minus_fpr": -0.04273504273504272,
+   "pairs_correct": "4/117",
+   "pairs_reversed": "9/117",
+   "auc": 0.4605157425670246,
+   "pair_ranking": 0.41025641025641024
+  },
+  "by_group": {
+   "Command_Injection": "1/4",
+   "Deserialization": "0/6",
+   "OS_Command_Injection": "0/8",
+   "code_injection": "1/15",
+   "cross-site_scripting": "3/17",
+   "path_traversal": "11/60",
+   "sql_injection": "1/8"
+  },
+  "detected_cves": [
+   "CVE-2025-55149",
+   "CVE-2026-105748",
+   "CVE-2026-11332",
+   "CVE-2026-114140",
+   "CVE-2026-115924",
+   "CVE-2026-141556",
+   "CVE-2026-27641",
+   "CVE-2026-34231",
+   "CVE-2026-42351",
+   "CVE-2026-44896",
+   "CVE-2026-48544",
+   "CVE-2026-54785",
+   "CVE-2026-55546",
+   "CVE-2026-66007",
+   "CVE-2026-73974",
+   "CVE-2026-7815",
+   "CVE-2026-81513"
+  ]
+ },
+ "DetectVul / vudenc": {
+  "all": {
+   "detected": "29/118",
+   "recall": 0.2457627118644068,
+   "fixed_flagged": "40/118",
+   "fpr": 0.3389830508474576,
+   "precision": 0.42028985507246375,
+   "f1": 0.3101604278074866,
+   "recall_minus_fpr": -0.09322033898305082,
+   "pairs_correct": "1/118",
+   "pairs_reversed": "12/118",
+   "auc": 0.43328066647515084,
+   "pair_ranking": 0.3559322033898305,
+   "auc_ci95": [
+    0.4014650962367136,
+    0.4633725940821603
+   ]
+  },
+  "statement": {
+   "precision": 0.10740740740740741,
+   "recall": 0.09931506849315068,
+   "f1": 0.10320284697508897,
+   "n_vulnerable": 292
+  },
+  "without_train_overlap": null,
+  "by_group": {
+   "Command_Injection": "1/4",
+   "Deserialization": "1/6",
+   "OS_Command_Injection": "5/8",
+   "code_injection": "1/15",
+   "cross-site_scripting": "4/17",
+   "path_traversal": "12/60",
+   "sql_injection": "5/8"
+  },
+  "detected_cves": [
+   "CVE-2025-11058",
+   "CVE-2025-54589",
+   "CVE-2025-67511",
+   "CVE-2025-67720",
+   "CVE-2025-69662",
+   "CVE-2026-105744",
+   "CVE-2026-105748",
+   "CVE-2026-112900",
+   "CVE-2026-115324",
+   "CVE-2026-11816",
+   "CVE-2026-141546",
+   "CVE-2026-21892",
+   "CVE-2026-26198",
+   "CVE-2026-27641",
+   "CVE-2026-29790",
+   "CVE-2026-30930",
+   "CVE-2026-33050",
+   "CVE-2026-34231",
+   "CVE-2026-34935",
+   "CVE-2026-42351",
+   "CVE-2026-42563",
+   "CVE-2026-44307",
+   "CVE-2026-44898",
+   "CVE-2026-54386",
+   "CVE-2026-59894",
+   "CVE-2026-71513",
+   "CVE-2026-77284",
+   "CVE-2026-77309",
+   "CVE-2026-96620"
+  ]
+ },
+ "DetectVul / cvefixes (trọng số tác giả)": {
+  "all": {
+   "detected": "3/118",
+   "recall": 0.025423728813559324,
+   "fixed_flagged": "7/118",
+   "fpr": 0.059322033898305086,
+   "precision": 0.3,
+   "f1": 0.04687500000000001,
+   "recall_minus_fpr": -0.03389830508474576,
+   "pairs_correct": "0/118",
+   "pairs_reversed": "4/118",
+   "auc": 0.44509480034472854,
+   "pair_ranking": 0.3940677966101695,
+   "auc_ci95": [
+    0.41058603849468545,
+    0.4849181269750072
+   ]
+  },
+  "statement": {
+   "precision": 0.058823529411764705,
+   "recall": 0.003424657534246575,
+   "f1": 0.006472491909385113,
+   "n_vulnerable": 292
+  },
+  "without_train_overlap": {
+   "dropped": [
+    "CVE-2026-141556"
+   ],
+   "detected": "3/117",
+   "recall": 0.02564102564102564,
+   "fixed_flagged": "7/117",
+   "fpr": 0.05982905982905983,
+   "precision": 0.3,
+   "f1": 0.047244094488188976,
+   "recall_minus_fpr": -0.03418803418803419,
+   "pairs_correct": "0/117",
+   "pairs_reversed": "4/117",
+   "auc": 0.44466359850975234,
+   "pair_ranking": 0.39316239316239315
+  },
+  "by_group": {
+   "Command_Injection": "0/4",
+   "Deserialization": "0/6",
+   "OS_Command_Injection": "0/8",
+   "code_injection": "0/15",
+   "cross-site_scripting": "0/17",
+   "path_traversal": "3/60",
+   "sql_injection": "0/8"
+  },
+  "detected_cves": [
+   "CVE-2026-105748",
+   "CVE-2026-40258",
+   "CVE-2026-66007"
+  ]
+ },
+ "DetectVul / vudenc (trọng số tác giả)": {
+  "all": {
+   "detected": "35/118",
+   "recall": 0.2966101694915254,
+   "fixed_flagged": "34/118",
+   "fpr": 0.288135593220339,
+   "precision": 0.5072463768115942,
+   "f1": 0.37433155080213903,
+   "recall_minus_fpr": 0.008474576271186418,
+   "pairs_correct": "8/118",
+   "pairs_reversed": "7/118",
+   "auc": 0.48710858948577995,
+   "pair_ranking": 0.5,
+   "auc_ci95": [
+    0.4484343579431198,
+    0.5226587187589773
+   ]
+  },
+  "statement": {
+   "precision": 0.12195121951219512,
+   "recall": 0.10273972602739725,
+   "f1": 0.11152416356877323,
+   "n_vulnerable": 292
+  },
+  "without_train_overlap": null,
+  "by_group": {
+   "Command_Injection": "1/4",
+   "Deserialization": "1/6",
+   "OS_Command_Injection": "3/8",
+   "code_injection": "4/15",
+   "cross-site_scripting": "3/17",
+   "path_traversal": "19/60",
+   "sql_injection": "4/8"
+  },
+  "detected_cves": [
+   "CVE-2025-54589",
+   "CVE-2025-55149",
+   "CVE-2025-55214",
+   "CVE-2025-61784",
+   "CVE-2025-64184",
+   "CVE-2025-66040",
+   "CVE-2025-67511",
+   "CVE-2025-67720",
+   "CVE-2025-69662",
+   "CVE-2025-8406",
+   "CVE-2026-105748",
+   "CVE-2026-114140",
+   "CVE-2026-115324",
+   "CVE-2026-115924",
+   "CVE-2026-21892",
+   "CVE-2026-25632",
+   "CVE-2026-27641",
+   "CVE-2026-27966",
+   "CVE-2026-28786",
+   "CVE-2026-29790",
+   "CVE-2026-30930",
+   "CVE-2026-33050",
+   "CVE-2026-42351",
+   "CVE-2026-42563",
+   "CVE-2026-44307",
+   "CVE-2026-48099",
+   "CVE-2026-48544",
+   "CVE-2026-55546",
+   "CVE-2026-59894",
+   "CVE-2026-66007",
+   "CVE-2026-73262",
+   "CVE-2026-77309",
+   "CVE-2026-8754",
+   "CVE-2026-8838",
+   "CVE-2026-96620"
+  ]
+ },
  "VUDENC (bất kỳ trong 7 model)": {
   "all": {
    "detected": "104/118",

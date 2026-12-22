@@ -1,0 +1,54 @@
+{
+  "paper": "DetectVul: A statement-level code vulnerability detection for Python (FGCS 2025)",
+  "dataset": "DetectVul/CVEFixes",
+  "encoder": "sentence-transformers/all-mpnet-base-v2",
+  "layers": 3,
+  "lr": 1e-05,
+  "accum": 4,
+  "epochs_run": 20,
+  "best_epoch_by_valid": 6,
+  "test_at_best_valid_epoch": {
+    "paper_protocol_macro": {
+      "f1": 0.6518342012188586,
+      "precision": 0.7202445244524452,
+      "recall": 0.6245615459451602,
+      "n_statements": 1264
+    },
+    "statement_binary_all_functions": {
+      "f1": 0.4547677261613692,
+      "precision": 0.3661417322834646,
+      "recall": 0.6,
+      "n_statements": 11003
+    },
+    "function_binary": {
+      "f1": 0.5970149253731343,
+      "precision": 0.5217391304347826,
+      "recall": 0.6976744186046512,
+      "accuracy": 0.9293193717277487,
+      "n_functions": 1146
+    }
+  },
+  "test_at_last_epoch": {
+    "paper_protocol_macro": {
+      "f1": 0.690892599858933,
+      "precision": 0.6637596321806848,
+      "recall": 0.7251599369164939,
+      "n_statements": 1264
+    },
+    "statement_binary_all_functions": {
+      "f1": 0.6189111747851003,
+      "precision": 0.5567010309278351,
+      "recall": 0.6967741935483871,
+      "n_statements": 11003
+    },
+    "function_binary": {
+      "f1": 0.7125,
+      "precision": 0.7702702702702703,
+      "recall": 0.6627906976744186,
+      "accuracy": 0.9598603839441536,
+      "n_functions": 1146
+    }
+  },
+  "gpu": "NVIDIA L4",
+  "total_minutes": 109.48201797008514
+}

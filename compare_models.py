@@ -68,9 +68,9 @@ def main(ds):
     if o := load("NewDataset/results/{}_pred_sast.json"):
         add("Bandit", o, lambda x: x["bandit"], None, detail=lambda x: " ".join(x["bandit"])); add("Semgrep", o, lambda x: x["semgrep"], None, detail=lambda x: " ".join(x["semgrep"]))
         add("Bandit hoặc Semgrep", o, lambda x: x["bandit"] or x["semgrep"], None, detail=lambda x: " ".join(x["bandit"] + x["semgrep"]))
-    for t in ("cvefixes", "vudenc"):
-        if o := load("DetectVul/results/{}_pred_detectvul_" + t + ".json"):
-            add(f"DetectVul / {t}", o, lambda x: any(q > 0 for f in x["functions"] for q in f["pred"]),
+    for t, sfx in (("cvefixes", ""), ("vudenc", ""), ("cvefixes", "_published"), ("vudenc", "_published")):
+        if o := load("DetectVul/results/{}_pred_detectvul_" + t + sfx + ".json"):
+            add(f"DetectVul / {t}" + (" (trọng số tác giả)" if sfx else ""), o, lambda x: any(q > 0 for f in x["functions"] for q in f["pred"]),
                 lambda x: max(q for f in x["functions"] for q in f["p_vul"]), t, statement_metrics(RECS, o),
                 lambda x: "; ".join(f"{f['name']}: {sum(p > 0 for p in f['pred'])}/{len(f['pred'])} câu lệnh" for f in x["functions"]))
     if o := load("VUDENC/results/{}_pred_vudenc.json"):

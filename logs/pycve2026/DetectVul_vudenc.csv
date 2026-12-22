@@ -1,0 +1,237 @@
+cve,loai_doan_code,nhom_loi,repo,ket_luan_tool,diem,dung_sai,chi_tiet
+CVE-2025-53528,co_loi,cross-site_scripting,zmievsa/cadwyn,khong_loi,0.0336,bo_sot,global: 0/10 câu lệnh; redoc_dashboard: 0/7 câu lệnh; swagger_dashboard: 0/10 câu lệnh
+CVE-2025-53528,da_va,cross-site_scripting,zmievsa/cadwyn,khong_loi,0.0680,dung,global: 0/10 câu lệnh; redoc_dashboard: 0/7 câu lệnh; swagger_dashboard: 0/10 câu lệnh
+CVE-2025-54140,co_loi,path_traversal,pyload/pyload,khong_loi,0.0625,bo_sot,global: 0/19 câu lệnh; add_package: 0/19 câu lệnh
+CVE-2025-54140,da_va,path_traversal,pyload/pyload,khong_loi,0.1337,dung,global: 0/20 câu lệnh; add_package: 0/20 câu lệnh
+CVE-2025-54589,co_loi,cross-site_scripting,9001/copyparty,BAO_LOI,0.5485,dung,global: 2/73 câu lệnh; tx_rups: 2/73 câu lệnh
+CVE-2025-54589,da_va,cross-site_scripting,9001/copyparty,BAO_LOI,0.5403,bao_nham,global: 2/73 câu lệnh; tx_rups: 2/73 câu lệnh
+CVE-2025-54802,co_loi,path_traversal,pyload/pyload,khong_loi,0.0008,bo_sot,global: 0/13 câu lệnh; addcrypted: 0/13 câu lệnh
+CVE-2025-54802,da_va,path_traversal,pyload/pyload,khong_loi,0.0155,dung,global: 0/17 câu lệnh; addcrypted: 0/17 câu lệnh
+CVE-2025-54886,co_loi,Deserialization,skops-dev/skops,khong_loi,0.0335,bo_sot,global: 0/11 câu lệnh; _model: 0/3 câu lệnh; __init__: 0/9 câu lệnh; _load_model: 0/11 câu lệnh
+CVE-2025-54886,da_va,Deserialization,skops-dev/skops,khong_loi,0.1582,dung,global: 0/16 câu lệnh; _model: 0/3 câu lệnh; __init__: 0/10 câu lệnh; _load_model: 0/16 câu lệnh
+CVE-2025-55149,co_loi,path_traversal,ulab-uiuc/tiny-scientist,khong_loi,0.3448,bo_sot,global: 0/31 câu lệnh; review_paper: 0/31 câu lệnh
+CVE-2025-55149,da_va,path_traversal,ulab-uiuc/tiny-scientist,BAO_LOI,0.6032,bao_nham,global: 1/33 câu lệnh; review_paper: 1/33 câu lệnh
+CVE-2025-55214,co_loi,path_traversal,copier-org/copier,khong_loi,0.4987,bo_sot,global: 0/13 câu lệnh; _render_template: 0/14 câu lệnh; _pathjoin: 0/2 câu lệnh; to_json_fallback: 0/6 câu lệnh; jinja_env: 0/13 câu lệnh; _pathjoin: 0/2 câu lệnh; to_json_fallback: 0/6 câu lệnh
+CVE-2025-55214,da_va,path_traversal,copier-org/copier,BAO_LOI,0.5436,bao_nham,global: 0/13 câu lệnh; _render_template: 1/16 câu lệnh; _pathjoin: 0/2 câu lệnh; to_json_fallback: 0/6 câu lệnh; jinja_env: 0/13 câu lệnh; _pathjoin: 0/2 câu lệnh; to_json_fallback: 0/6 câu lệnh
+CVE-2025-11058,co_loi,path_traversal,ietf-tools/xml2rfc,BAO_LOI,0.9779,dung,global: 8/29 câu lệnh; validate: 8/29 câu lệnh
+CVE-2025-11058,da_va,path_traversal,ietf-tools/xml2rfc,BAO_LOI,0.9888,bao_nham,global: 7/30 câu lệnh; validate: 7/30 câu lệnh
+CVE-2025-10164,co_loi,Deserialization,sgl-project/sglang,khong_loi,0.0001,bo_sot,global: 0/5 câu lệnh; deserialize: 0/5 câu lệnh
+CVE-2025-10164,da_va,Deserialization,sgl-project/sglang,khong_loi,0.0374,dung,global: 0/11 câu lệnh; SafeUnpickler.find_class: 0/4 câu lệnh; deserialize: 0/11 câu lệnh; SafeUnpickler.find_class: 0/4 câu lệnh
+CVE-2025-58755,co_loi,path_traversal,Project-MONAI/MONAI,khong_loi,0.2075,bo_sot,global: 0/22 câu lệnh; extractall: 0/22 câu lệnh
+CVE-2025-58755,da_va,path_traversal,Project-MONAI/MONAI,khong_loi,0.3148,dung,global: 0/18 câu lệnh; extractall: 0/18 câu lệnh
+CVE-2025-8406,co_loi,path_traversal,zenml-io/zenml,khong_loi,0.4002,bo_sot,global: 0/18 câu lệnh; load: 0/18 câu lệnh
+CVE-2025-8406,da_va,path_traversal,zenml-io/zenml,khong_loi,0.3708,dung,global: 0/18 câu lệnh; load: 0/18 câu lệnh
+CVE-2025-8917,co_loi,path_traversal,clearml/clearml,khong_loi,0.0008,bo_sot,global: 0/6 câu lệnh; safe_extract: 0/6 câu lệnh
+CVE-2025-8917,da_va,path_traversal,clearml/clearml,khong_loi,0.0218,dung,global: 0/10 câu lệnh; safe_extract: 0/10 câu lệnh
+CVE-2025-61784,co_loi,path_traversal,hiyouga/LLaMAFactory,khong_loi,0.2622,bo_sot,global: 0/57 câu lệnh; _process_request: 0/57 câu lệnh
+CVE-2025-61784,da_va,path_traversal,hiyouga/LLaMAFactory,khong_loi,0.2788,dung,global: 0/63 câu lệnh; _process_request: 0/63 câu lệnh
+CVE-2025-10284,co_loi,path_traversal,blacklanternsecurity/bbot,khong_loi,0.0104,bo_sot,global: 0/8 câu lệnh; handle_event: 0/8 câu lệnh
+CVE-2025-10284,da_va,path_traversal,blacklanternsecurity/bbot,khong_loi,0.0227,dung,global: 0/11 câu lệnh; handle_event: 0/11 câu lệnh
+CVE-2025-64184,co_loi,path_traversal,webcomics/dosage,khong_loi,0.4108,bo_sot,global: 0/27 câu lệnh; connect: 0/19 câu lệnh; __init__: 0/8 câu lệnh
+CVE-2025-64184,da_va,path_traversal,webcomics/dosage,BAO_LOI,0.7324,bao_nham,global: 2/27 câu lệnh; connect: 0/17 câu lệnh; __init__: 0/10 câu lệnh
+CVE-2025-64512,co_loi,Deserialization,pdfminer/pdfminer.six,khong_loi,0.0108,bo_sot,global: 0/11 câu lệnh; _load_data: 0/11 câu lệnh
+CVE-2025-64512,da_va,Deserialization,pdfminer/pdfminer.six,BAO_LOI,0.7372,bao_nham,global: 1/14 câu lệnh; _load_data: 1/14 câu lệnh
+CVE-2025-12762,co_loi,code_injection,pgadmin-org/pgadmin4,khong_loi,0.4150,bo_sot,global: 0/7 câu lệnh; use_sql_utility: 0/7 câu lệnh
+CVE-2025-12762,da_va,code_injection,pgadmin-org/pgadmin4,khong_loi,0.2752,dung,global: 0/9 câu lệnh; use_sql_utility: 0/9 câu lệnh
+CVE-2025-66040,co_loi,cross-site_scripting,spotipy-dev/spotipy,khong_loi,0.0606,bo_sot,global: 0/16 câu lệnh; do_GET: 0/16 câu lệnh
+CVE-2025-66040,da_va,cross-site_scripting,spotipy-dev/spotipy,khong_loi,0.0662,dung,global: 0/16 câu lệnh; do_GET: 0/16 câu lệnh
+CVE-2025-66469,co_loi,cross-site_scripting,zauberzeug/nicegui,khong_loi,0.0041,bo_sot,global: 0/10 câu lệnh; add_scss: 0/5 câu lệnh; add_css: 0/5 câu lệnh
+CVE-2025-66469,da_va,cross-site_scripting,zauberzeug/nicegui,khong_loi,0.3944,dung,global: 0/12 câu lệnh; add_scss: 0/6 câu lệnh; add_css: 0/6 câu lệnh
+CVE-2025-66645,co_loi,path_traversal,zauberzeug/nicegui,khong_loi,0.0033,bo_sot,global: 0/6 câu lệnh; read_item: 0/4 câu lệnh; add_media_files: 0/6 câu lệnh; read_item: 0/4 câu lệnh
+CVE-2025-66645,da_va,path_traversal,zauberzeug/nicegui,khong_loi,0.0147,dung,global: 0/7 câu lệnh; read_item: 0/5 câu lệnh; add_media_files: 0/7 câu lệnh; read_item: 0/5 câu lệnh
+CVE-2025-67511,co_loi,Command_Injection,aliasrobotics/cai,BAO_LOI,0.7434,dung,global: 2/6 câu lệnh; run_ssh_command_with_credentials: 2/6 câu lệnh
+CVE-2025-67511,da_va,Command_Injection,aliasrobotics/cai,BAO_LOI,0.9689,bao_nham,global: 4/13 câu lệnh; run_ssh_command_with_credentials: 4/13 câu lệnh
+CVE-2025-67720,co_loi,path_traversal,Mayuri-Chan/pyrofork,BAO_LOI,0.9540,dung,global: 2/41 câu lệnh; download_media: 2/41 câu lệnh
+CVE-2025-67720,da_va,path_traversal,Mayuri-Chan/pyrofork,BAO_LOI,0.9466,bao_nham,global: 2/46 câu lệnh; download_media: 2/46 câu lệnh
+CVE-2026-21851,co_loi,path_traversal,Project-MONAI/MONAI,khong_loi,0.0003,bo_sot,global: 0/16 câu lệnh; _download_from_ngc_private: 0/16 câu lệnh
+CVE-2026-21851,da_va,path_traversal,Project-MONAI/MONAI,khong_loi,0.0003,dung,global: 0/16 câu lệnh; _download_from_ngc_private: 0/16 câu lệnh
+CVE-2026-21892,co_loi,sql_injection,Parsl/parsl,BAO_LOI,0.5271,dung,global: 0/7 câu lệnh; workflow_resources: 1/11 câu lệnh; workflow_dag_details: 0/7 câu lệnh
+CVE-2026-21892,da_va,sql_injection,Parsl/parsl,khong_loi,0.1461,dung,global: 0/7 câu lệnh; workflow_resources: 0/12 câu lệnh; workflow_dag_details: 0/7 câu lệnh
+CVE-2026-22584,co_loi,code_injection,SalesforceAIResearch/uni2ts,khong_loi,0.0001,bo_sot,global: 0/3 câu lệnh; decode_distr_output: 0/3 câu lệnh
+CVE-2026-22584,da_va,code_injection,SalesforceAIResearch/uni2ts,khong_loi,0.0001,dung,global: 0/3 câu lệnh; decode_distr_output: 0/3 câu lệnh
+CVE-2026-23528,co_loi,cross-site_scripting,dask/distributed,khong_loi,0.0386,bo_sot,global: 0/14 câu lệnh; http_get: 0/14 câu lệnh
+CVE-2026-23528,da_va,cross-site_scripting,dask/distributed,khong_loi,0.0514,dung,global: 0/14 câu lệnh; http_get: 0/14 câu lệnh
+CVE-2026-23535,co_loi,path_traversal,WeblateOrg/wlc,khong_loi,0.0006,bo_sot,global: 0/9 câu lệnh; download_component: 0/9 câu lệnh
+CVE-2026-23535,da_va,path_traversal,WeblateOrg/wlc,khong_loi,0.0003,dung,global: 0/8 câu lệnh; download_component: 0/8 câu lệnh
+CVE-2026-22807,co_loi,code_injection,vllm-project/vllm,khong_loi,0.0024,bo_sot,global: 0/18 câu lệnh; try_get_class_from_dynamic_module: 0/7 câu lệnh; _try_resolve_transformers: 0/18 câu lệnh
+CVE-2026-22807,da_va,code_injection,vllm-project/vllm,khong_loi,0.0055,dung,global: 0/18 câu lệnh; try_get_class_from_dynamic_module: 0/8 câu lệnh; _try_resolve_transformers: 0/18 câu lệnh
+CVE-2026-24486,co_loi,path_traversal,Kludex/python-multipart,khong_loi,0.0536,bo_sot,global: 0/13 câu lệnh; __init__: 0/13 câu lệnh
+CVE-2026-24486,da_va,path_traversal,Kludex/python-multipart,khong_loi,0.1163,dung,global: 0/14 câu lệnh; __init__: 0/14 câu lệnh
+CVE-2025-69662,co_loi,sql_injection,geopandas/geopandas,BAO_LOI,0.8743,dung,global: 2/23 câu lệnh; _write_postgis: 2/23 câu lệnh
+CVE-2025-69662,da_va,sql_injection,geopandas/geopandas,BAO_LOI,0.6743,bao_nham,global: 1/23 câu lệnh; _write_postgis: 1/23 câu lệnh
+CVE-2026-25130,co_loi,OS_Command_Injection,aliasrobotics/cai,khong_loi,0.0337,bo_sot,global: 0/4 câu lệnh; find_file: 0/4 câu lệnh
+CVE-2026-25130,da_va,OS_Command_Injection,aliasrobotics/cai,khong_loi,0.1636,dung,global: 0/7 câu lệnh; find_file: 0/7 câu lệnh
+CVE-2025-64712,co_loi,path_traversal,Unstructured-IO/unstructured,khong_loi,0.0002,bo_sot,global: 0/3 câu lệnh; _attachment_file_name: 0/3 câu lệnh
+CVE-2025-64712,da_va,path_traversal,Unstructured-IO/unstructured,khong_loi,0.0010,dung,global: 0/8 câu lệnh; _attachment_file_name: 0/8 câu lệnh
+CVE-2026-25632,co_loi,Deserialization,WaterFutures/EPyT-Flow,khong_loi,0.0107,bo_sot,global: 0/5 câu lệnh; __object_hook: 0/9 câu lệnh; my_load_from_json: 0/11 câu lệnh; __object_hook: 0/9 câu lệnh; file_ext: 0/2 câu lệnh; unpackb: 0/2 câu lệnh; wrapper: 0/3 câu lệnh; file_ext: 0/2 câu lệnh; unpackb: 0/2 câu lệnh; serializable: 0/5 câu lệnh; file_ext: 0/2 câu lệnh; unpackb: 0/2 câu lệnh; wrapper: 0/3 câu lệnh; file_ext: 0/2 câu lệnh; unpackb: 0/2 câu lệnh
+CVE-2026-25632,da_va,Deserialization,WaterFutures/EPyT-Flow,khong_loi,0.0062,dung,global: 0/7 câu lệnh; __object_hook: 0/10 câu lệnh; my_load_from_json: 0/12 câu lệnh; __object_hook: 0/10 câu lệnh; file_ext: 0/2 câu lệnh; unpackb: 0/2 câu lệnh; wrapper: 0/5 câu lệnh; file_ext: 0/2 câu lệnh; unpackb: 0/2 câu lệnh; serializable: 0/7 câu lệnh; file_ext: 0/2 câu lệnh; unpackb: 0/2 câu lệnh; wrapper: 0/5 câu lệnh; file_ext: 0/2 câu lệnh; unpackb: 0/2 câu lệnh
+CVE-2026-26198,co_loi,sql_injection,collerek/ormar,BAO_LOI,0.6445,dung,global: 1/10 câu lệnh; _query_aggr_function: 1/10 câu lệnh
+CVE-2026-26198,da_va,sql_injection,collerek/ormar,BAO_LOI,0.6080,bao_nham,global: 1/11 câu lệnh; _query_aggr_function: 1/11 câu lệnh
+CVE-2026-27614,co_loi,cross-site_scripting,bugsink/bugsink,khong_loi,0.0014,bo_sot,global: 0/10 câu lệnh; _pygmentize_lines: 0/10 câu lệnh
+CVE-2026-27614,da_va,cross-site_scripting,bugsink/bugsink,khong_loi,0.0014,dung,global: 0/10 câu lệnh; _pygmentize_lines: 0/10 câu lệnh
+CVE-2026-27641,co_loi,path_traversal,jugmac00/flask-reuploaded,BAO_LOI,0.8270,dung,global: 1/24 câu lệnh; save: 1/24 câu lệnh
+CVE-2026-27641,da_va,path_traversal,jugmac00/flask-reuploaded,BAO_LOI,0.9945,bao_nham,global: 3/38 câu lệnh; save: 3/38 câu lệnh
+CVE-2026-27966,co_loi,code_injection,langflow-ai/langflow,khong_loi,0.1916,bo_sot,global: 0/18 câu lệnh; build_agent: 0/2 câu lệnh; build_agent_response: 0/10 câu lệnh
+CVE-2026-27966,da_va,code_injection,langflow-ai/langflow,khong_loi,0.3486,dung,global: 0/20 câu lệnh; build_agent: 0/2 câu lệnh; build_agent_response: 0/11 câu lệnh
+CVE-2026-27905,co_loi,path_traversal,bentoml/BentoML,khong_loi,0.0015,bo_sot,global: 0/19 câu lệnh; safe_extract_tarfile: 0/19 câu lệnh
+CVE-2026-27905,da_va,path_traversal,bentoml/BentoML,BAO_LOI,0.9855,bao_nham,global: 2/27 câu lệnh; safe_extract_tarfile: 2/27 câu lệnh
+CVE-2026-28518,co_loi,path_traversal,volcengine/OpenViking,khong_loi,0.0148,bo_sot,global: 0/39 câu lệnh; import_ovpack: 0/39 câu lệnh
+CVE-2026-28518,da_va,path_traversal,volcengine/OpenViking,khong_loi,0.0139,dung,global: 0/40 câu lệnh; import_ovpack: 0/40 câu lệnh
+CVE-2026-29790,co_loi,path_traversal,dbt-labs/dbt-common,BAO_LOI,0.9976,dung,global: 1/7 câu lệnh; _is_within_directory: 2/5 câu lệnh; safe_extract: 1/7 câu lệnh; _is_within_directory: 2/5 câu lệnh
+CVE-2026-29790,da_va,path_traversal,dbt-labs/dbt-common,BAO_LOI,0.9724,bao_nham,global: 1/15 câu lệnh; _is_within_directory: 1/6 câu lệnh; safe_extract: 1/15 câu lệnh; _is_within_directory: 1/6 câu lệnh
+CVE-2026-30930,co_loi,sql_injection,nicolargo/glances,BAO_LOI,0.9878,dung,global: 6/13 câu lệnh; export: 0/17 câu lệnh; update: 0/49 câu lệnh; normalize: 6/13 câu lệnh
+CVE-2026-30930,da_va,sql_injection,nicolargo/glances,BAO_LOI,0.6227,bao_nham,global: 0/7 câu lệnh; export: 1/20 câu lệnh; update: 0/49 câu lệnh; normalize: 0/7 câu lệnh
+CVE-2026-33017,co_loi,code_injection,langflow-ai/langflow,khong_loi,0.0012,bo_sot,global: 0/10 câu lệnh; build_public_tmp: 0/10 câu lệnh
+CVE-2026-33017,da_va,code_injection,langflow-ai/langflow,khong_loi,0.0011,dung,global: 0/10 câu lệnh; build_public_tmp: 0/10 câu lệnh
+CVE-2026-33054,co_loi,path_traversal,mesop-dev/mesop,khong_loi,0.0464,bo_sot,global: 0/2 câu lệnh; _make_file_path: 0/2 câu lệnh
+CVE-2026-33054,da_va,path_traversal,mesop-dev/mesop,khong_loi,0.4233,dung,global: 0/5 câu lệnh; _make_file_path: 0/5 câu lệnh
+CVE-2026-33154,co_loi,OS_Command_Injection,dynaconf/dynaconf,khong_loi,0.0038,bo_sot,global: 0/13 câu lệnh; _jinja_formatter: 0/3 câu lệnh; get: 0/31 câu lệnh; _dotted_get: 0/13 câu lệnh
+CVE-2026-33154,da_va,OS_Command_Injection,dynaconf/dynaconf,khong_loi,0.0029,dung,global: 0/14 câu lệnh; _jinja_formatter: 0/5 câu lệnh; get: 0/31 câu lệnh; _dotted_get: 0/14 câu lệnh
+CVE-2026-28786,co_loi,path_traversal,open-webui/open-webui,khong_loi,0.0358,bo_sot,global: 0/22 câu lệnh; transcription: 0/22 câu lệnh
+CVE-2026-28786,da_va,path_traversal,open-webui/open-webui,khong_loi,0.0102,dung,global: 0/22 câu lệnh; transcription: 0/22 câu lệnh
+CVE-2026-34231,co_loi,cross-site_scripting,mixxorz/slippers,BAO_LOI,0.8874,dung,global: 1/7 câu lệnh; attr_string: 1/7 câu lệnh
+CVE-2026-34231,da_va,cross-site_scripting,mixxorz/slippers,BAO_LOI,0.9793,bao_nham,global: 3/7 câu lệnh; attr_string: 3/7 câu lệnh
+CVE-2026-34935,co_loi,OS_Command_Injection,MervinPraison/PraisonAI,BAO_LOI,0.9974,dung,global: 1/14 câu lệnh; create_mcp_tools: 0/16 câu lệnh; parse_mcp_command: 1/14 câu lệnh
+CVE-2026-34935,da_va,OS_Command_Injection,MervinPraison/PraisonAI,BAO_LOI,0.9983,bao_nham,global: 2/16 câu lệnh; create_mcp_tools: 0/18 câu lệnh; parse_mcp_command: 2/16 câu lệnh
+CVE-2026-35492,co_loi,path_traversal,kedro-org/kedro-plugins,khong_loi,0.0261,bo_sot,global: 0/5 câu lệnh; _path_to_partition: 0/6 câu lệnh; _partition_to_path: 0/5 câu lệnh
+CVE-2026-35492,da_va,path_traversal,kedro-org/kedro-plugins,khong_loi,0.0025,dung,global: 0/6 câu lệnh; _path_to_partition: 0/7 câu lệnh; _partition_to_path: 0/6 câu lệnh
+CVE-2026-39981,co_loi,path_traversal,Josh-XT/AGiXT,khong_loi,0.4939,bo_sot,global: 0/8 câu lệnh; safe_join: 0/8 câu lệnh
+CVE-2026-39981,da_va,path_traversal,Josh-XT/AGiXT,BAO_LOI,0.7616,bao_nham,global: 2/10 câu lệnh; safe_join: 2/10 câu lệnh
+CVE-2026-40086,co_loi,path_traversal,danielgatis/rembg,khong_loi,0.0018,bo_sot,global: 0/5 câu lệnh; download_models: 0/5 câu lệnh
+CVE-2026-40086,da_va,path_traversal,danielgatis/rembg,khong_loi,0.0039,dung,global: 0/8 câu lệnh; download_models: 0/8 câu lệnh
+CVE-2026-40258,co_loi,path_traversal,gramps-project/gramps-web-api,khong_loi,0.0109,bo_sot,global: 0/10 câu lệnh; _check_disk_space_and_extract: 0/10 câu lệnh
+CVE-2026-40258,da_va,path_traversal,gramps-project/gramps-web-api,BAO_LOI,0.9659,bao_nham,global: 1/14 câu lệnh; _check_disk_space_and_extract: 1/14 câu lệnh
+CVE-2026-40315,co_loi,sql_injection,MervinPraison/PraisonAI,khong_loi,0.0664,bo_sot,global: 0/10 câu lệnh; __init__: 0/10 câu lệnh
+CVE-2026-40315,da_va,sql_injection,MervinPraison/PraisonAI,khong_loi,0.2879,dung,global: 0/12 câu lệnh; __init__: 0/12 câu lệnh
+CVE-2026-40576,co_loi,path_traversal,haris-musa/excel-mcp-server,khong_loi,0.0006,bo_sot,global: 0/6 câu lệnh; get_excel_path: 0/6 câu lệnh
+CVE-2026-40576,da_va,path_traversal,haris-musa/excel-mcp-server,BAO_LOI,0.6535,bao_nham,global: 1/11 câu lệnh; get_excel_path: 1/11 câu lệnh
+CVE-2026-41486,co_loi,code_injection,ray-project/ray,khong_loi,0.0001,bo_sot,global: 0/4 câu lệnh; _deserialize_with_fallback: 0/4 câu lệnh
+CVE-2026-41486,da_va,code_injection,ray-project/ray,khong_loi,0.0005,dung,global: 0/5 câu lệnh; _deserialize_with_fallback: 0/5 câu lệnh
+CVE-2026-42150,co_loi,cross-site_scripting,WeblateOrg/wlc,khong_loi,0.0044,bo_sot,global: 0/24 câu lệnh; print_html: 0/24 câu lệnh
+CVE-2026-42150,da_va,cross-site_scripting,WeblateOrg/wlc,khong_loi,0.0075,dung,global: 0/24 câu lệnh; print_html: 0/24 câu lệnh
+CVE-2026-42351,co_loi,path_traversal,geopython/pygeoapi,BAO_LOI,0.9493,dung,global: 10/65 câu lệnh; get_data_path: 10/65 câu lệnh
+CVE-2026-42351,da_va,path_traversal,geopython/pygeoapi,BAO_LOI,0.9450,bao_nham,global: 8/68 câu lệnh; get_data_path: 8/68 câu lệnh
+CVE-2026-44307,co_loi,path_traversal,sqlalchemy/mako,BAO_LOI,0.9464,dung,global: 4/61 câu lệnh; __init__: 3/50 câu lệnh; get_template: 0/11 câu lệnh
+CVE-2026-44307,da_va,path_traversal,sqlalchemy/mako,BAO_LOI,0.9919,bao_nham,global: 5/61 câu lệnh; __init__: 3/50 câu lệnh; get_template: 0/11 câu lệnh
+CVE-2026-44896,co_loi,cross-site_scripting,lepture/mistune,khong_loi,0.3653,bo_sot,global: 0/6 câu lệnh; block_error: 0/2 câu lệnh; render_figure: 0/10 câu lệnh; render_admonition: 0/6 câu lệnh
+CVE-2026-44896,da_va,cross-site_scripting,lepture/mistune,khong_loi,0.5169,dung,global: 0/6 câu lệnh; block_error: 0/2 câu lệnh; render_figure: 0/10 câu lệnh; render_admonition: 0/6 câu lệnh
+CVE-2026-7815,co_loi,sql_injection,pgadmin-org/pgadmin4,khong_loi,0.1163,bo_sot,global: 0/28 câu lệnh; create_maintenance_job: 0/28 câu lệnh
+CVE-2026-7815,da_va,sql_injection,pgadmin-org/pgadmin4,khong_loi,0.0957,dung,global: 0/31 câu lệnh; create_maintenance_job: 0/31 câu lệnh
+CVE-2026-44898,co_loi,cross-site_scripting,lepture/mistune,BAO_LOI,0.5864,dung,global: 1/33 câu lệnh; render_toc_ul: 1/33 câu lệnh
+CVE-2026-44898,da_va,cross-site_scripting,lepture/mistune,BAO_LOI,0.6013,bao_nham,global: 1/33 câu lệnh; render_toc_ul: 1/33 câu lệnh
+CVE-2026-8754,co_loi,path_traversal,AstrBotDevs/AstrBot,khong_loi,0.2666,bo_sot,global: 0/22 câu lệnh; post_file: 0/22 câu lệnh
+CVE-2026-8754,da_va,path_traversal,AstrBotDevs/AstrBot,BAO_LOI,0.8557,bao_nham,global: 2/25 câu lệnh; post_file: 2/25 câu lệnh
+CVE-2026-48544,co_loi,path_traversal,Avaiga/taipy,khong_loi,0.0073,bo_sot,global: 0/6 câu lệnh; get_resource: 0/6 câu lệnh
+CVE-2026-48544,da_va,path_traversal,Avaiga/taipy,khong_loi,0.0652,dung,global: 0/6 câu lệnh; get_resource: 0/6 câu lệnh
+CVE-2026-42563,co_loi,OS_Command_Injection,jelmer/dulwich,BAO_LOI,0.9616,dung,global: 1/20 câu lệnh; merge: 1/20 câu lệnh
+CVE-2026-42563,da_va,OS_Command_Injection,jelmer/dulwich,BAO_LOI,0.9864,bao_nham,global: 2/22 câu lệnh; merge: 2/22 câu lệnh
+CVE-2026-10108,co_loi,path_traversal,hanxi/xiaomusic,khong_loi,0.2916,bo_sot,global: 0/33 câu lệnh; get_picture: 0/8 câu lệnh; music_file: 0/33 câu lệnh
+CVE-2026-10108,da_va,path_traversal,hanxi/xiaomusic,khong_loi,0.3548,dung,global: 0/33 câu lệnh; get_picture: 0/8 câu lệnh; music_file: 0/33 câu lệnh
+CVE-2026-8838,co_loi,code_injection,aws/amazon-redshift-python-driver,khong_loi,0.0029,bo_sot,global: 0/2 câu lệnh; vector_in: 0/2 câu lệnh
+CVE-2026-8838,da_va,code_injection,aws/amazon-redshift-python-driver,khong_loi,0.0081,dung,global: 0/5 câu lệnh; vector_in: 0/5 câu lệnh
+CVE-2026-47708,co_loi,Command_Injection,SepineTam/mcp-for-stata,khong_loi,0.1194,bo_sot,global: 0/14 câu lệnh; execute_dofile: 0/14 câu lệnh
+CVE-2026-47708,da_va,Command_Injection,SepineTam/mcp-for-stata,khong_loi,0.1349,dung,global: 0/15 câu lệnh; execute_dofile: 0/15 câu lệnh
+CVE-2026-11332,co_loi,Command_Injection,ansible/ansible,khong_loi,0.0155,bo_sot,global: 0/43 câu lệnh; run_scm_cmd: 0/2 câu lệnh; scm_archive_resource: 0/43 câu lệnh; run_scm_cmd: 0/2 câu lệnh
+CVE-2026-11332,da_va,Command_Injection,ansible/ansible,khong_loi,0.0154,dung,global: 0/43 câu lệnh; run_scm_cmd: 0/2 câu lệnh; scm_archive_resource: 0/43 câu lệnh; run_scm_cmd: 0/2 câu lệnh
+CVE-2026-47712,co_loi,path_traversal,jelmer/dulwich,khong_loi,0.0009,bo_sot,global: 0/5 câu lệnh; get_summary: 0/5 câu lệnh
+CVE-2026-47712,da_va,path_traversal,jelmer/dulwich,khong_loi,0.0214,dung,global: 0/7 câu lệnh; get_summary: 0/7 câu lệnh
+CVE-2026-11816,co_loi,path_traversal,keras-team/keras,BAO_LOI,0.9328,dung,global: 3/30 câu lệnh; extract_open_archive: 0/8 câu lệnh; filter_safe_tarinfos: 4/13 câu lệnh; filter_safe_zipinfos: 3/9 câu lệnh
+CVE-2026-11816,da_va,path_traversal,keras-team/keras,BAO_LOI,0.9266,bao_nham,global: 2/30 câu lệnh; extract_open_archive: 0/8 câu lệnh; filter_safe_tarinfos: 4/13 câu lệnh; filter_safe_zipinfos: 3/9 câu lệnh
+CVE-2026-48099,co_loi,path_traversal,mar10/wsgidav,khong_loi,0.2078,bo_sot,global: 0/12 câu lệnh; _loc_to_file_path: 0/12 câu lệnh
+CVE-2026-48099,da_va,path_traversal,mar10/wsgidav,khong_loi,0.0912,dung,global: 0/14 câu lệnh; _loc_to_file_path: 0/14 câu lệnh
+CVE-2026-54386,co_loi,cross-site_scripting,marimo-team/marimo,BAO_LOI,0.9264,dung,global: 1/2 câu lệnh; _inject_service_worker: 1/2 câu lệnh
+CVE-2026-54386,da_va,cross-site_scripting,marimo-team/marimo,BAO_LOI,0.9174,bao_nham,global: 1/2 câu lệnh; _inject_service_worker: 1/2 câu lệnh
+CVE-2026-12479,co_loi,path_traversal,keras-team/keras,khong_loi,0.0409,bo_sot,global: 0/7 câu lệnh; has_path: 0/3 câu lệnh; get: 0/7 câu lệnh; make: 0/7 câu lệnh
+CVE-2026-12479,da_va,path_traversal,keras-team/keras,khong_loi,0.2947,dung,global: 0/7 câu lệnh; has_path: 0/6 câu lệnh; get: 0/7 câu lệnh; make: 0/7 câu lệnh
+CVE-2026-50181,co_loi,path_traversal,langroid/langroid,khong_loi,0.0127,bo_sot,global: 0/16 câu lệnh; handle: 0/7 câu lệnh
+CVE-2026-50181,da_va,path_traversal,langroid/langroid,khong_loi,0.0660,dung,global: 0/20 câu lệnh; handle: 0/9 câu lệnh
+CVE-2026-43637,co_loi,path_traversal,PreferredAI/cornac,khong_loi,0.0090,bo_sot,global: 0/15 câu lệnh; _extract_archive: 0/15 câu lệnh
+CVE-2026-43637,da_va,path_traversal,PreferredAI/cornac,khong_loi,0.0143,dung,global: 0/17 câu lệnh; _extract_archive: 0/17 câu lệnh
+CVE-2025-67724,co_loi,cross-site_scripting,tornadoweb/tornado,khong_loi,0.0032,bo_sot,global: 0/33 câu lệnh; write_error: 0/8 câu lệnh; send_error: 0/19 câu lệnh; set_status: 0/6 câu lệnh
+CVE-2025-67724,da_va,cross-site_scripting,tornadoweb/tornado,khong_loi,0.0123,dung,global: 0/36 câu lệnh; write_error: 0/8 câu lệnh; send_error: 0/20 câu lệnh; set_status: 0/8 câu lệnh
+CVE-2026-16796,co_loi,Command_Injection,aws/bedrock-agentcore-sdk-python,khong_loi,0.0037,bo_sot,global: 0/10 câu lệnh; install_packages: 0/10 câu lệnh
+CVE-2026-16796,da_va,Command_Injection,aws/bedrock-agentcore-sdk-python,khong_loi,0.2276,dung,global: 0/10 câu lệnh; install_packages: 0/10 câu lệnh
+CVE-2026-66007,co_loi,path_traversal,huggingface/datasets,khong_loi,0.2220,bo_sot,global: 0/36 câu lệnh; set_feature: 0/10 câu lệnh; find_feature_path: 0/3 câu lệnh; _generate_examples: 0/36 câu lệnh; set_feature: 0/10 câu lệnh; find_feature_path: 0/3 câu lệnh
+CVE-2026-66007,da_va,path_traversal,huggingface/datasets,khong_loi,0.2775,dung,global: 0/38 câu lệnh; set_feature: 0/12 câu lệnh; find_feature_path: 0/3 câu lệnh; _generate_examples: 0/38 câu lệnh; set_feature: 0/12 câu lệnh; find_feature_path: 0/3 câu lệnh
+CVE-2026-54653,co_loi,code_injection,koxudaxi/datamodel-code-generator,khong_loi,0.0001,bo_sot,global: 0/8 câu lệnh; get_field_extras: 0/8 câu lệnh
+CVE-2026-54653,da_va,code_injection,koxudaxi/datamodel-code-generator,khong_loi,0.0001,dung,global: 0/10 câu lệnh; get_field_extras: 0/10 câu lệnh
+CVE-2026-54654,co_loi,code_injection,koxudaxi/datamodel-code-generator,khong_loi,0.0119,bo_sot,global: 0/4 câu lệnh; render: 0/4 câu lệnh
+CVE-2026-54654,da_va,code_injection,koxudaxi/datamodel-code-generator,khong_loi,0.0542,dung,global: 0/7 câu lệnh; render: 0/7 câu lệnh
+CVE-2026-53502,co_loi,path_traversal,thumbor/thumbor,khong_loi,0.0100,bo_sot,global: 0/19 câu lệnh; load: 0/19 câu lệnh
+CVE-2026-53502,da_va,path_traversal,thumbor/thumbor,BAO_LOI,0.8072,bao_nham,global: 2/21 câu lệnh; load: 2/21 câu lệnh
+CVE-2026-54785,co_loi,path_traversal,eLyiN/gemini-bridge,khong_loi,0.4955,bo_sot,global: 0/9 câu lệnh; _prepare_inline_payload: 0/30 câu lệnh; _resolve_path: 0/9 câu lệnh
+CVE-2026-54785,da_va,path_traversal,eLyiN/gemini-bridge,khong_loi,0.5745,dung,global: 0/8 câu lệnh; _prepare_inline_payload: 0/32 câu lệnh; _resolve_path: 0/8 câu lệnh
+CVE-2026-59894,co_loi,code_injection,andialbrecht/sqlparse,BAO_LOI,0.9981,dung,global: 50/52 câu lệnh; _process: 26/27 câu lệnh
+CVE-2026-59894,da_va,code_injection,andialbrecht/sqlparse,BAO_LOI,0.9979,bao_nham,global: 48/50 câu lệnh; _process: 25/26 câu lệnh
+CVE-2026-62982,co_loi,OS_Command_Injection,nicolargo/glances,khong_loi,0.0003,bo_sot,global: 0/12 câu lệnh; _sanitize_mustache_dict: 0/12 câu lệnh
+CVE-2026-62982,da_va,OS_Command_Injection,nicolargo/glances,khong_loi,0.0001,dung,global: 0/5 câu lệnh; _sanitize_mustache_dict: 0/5 câu lệnh
+CVE-2026-73974,co_loi,path_traversal,Linuxfabrik/lib,khong_loi,0.0682,bo_sot,global: 0/10 câu lệnh; test: 0/10 câu lệnh; get_db_path: 0/10 câu lệnh
+CVE-2026-73974,da_va,path_traversal,Linuxfabrik/lib,khong_loi,0.3710,dung,global: 0/12 câu lệnh; test: 0/8 câu lệnh; get_db_path: 0/12 câu lệnh
+CVE-2026-75526,co_loi,cross-site_scripting,django-cms/django-cms,khong_loi,0.1035,bo_sot,global: 0/23 câu lệnh; render_exception: 0/23 câu lệnh
+CVE-2026-75526,da_va,cross-site_scripting,django-cms/django-cms,khong_loi,0.1158,dung,global: 0/23 câu lệnh; render_exception: 0/23 câu lệnh
+CVE-2026-61539,co_loi,code_injection,xorbitsai/inference,khong_loi,0.0004,bo_sot,global: 0/10 câu lệnh; _eval_llama3_chat_arguments: 0/5 câu lệnh; extract_tool_calls: 0/5 câu lệnh
+CVE-2026-61539,da_va,code_injection,xorbitsai/inference,khong_loi,0.0002,dung,global: 0/14 câu lệnh; _eval_llama3_chat_arguments: 0/7 câu lệnh; extract_tool_calls: 0/7 câu lệnh
+CVE-2026-68508,co_loi,code_injection,hydra-ecosystem/hydra,khong_loi,0.0152,bo_sot,global: 0/12 câu lệnh; _resolve_target: 0/12 câu lệnh
+CVE-2026-68508,da_va,code_injection,hydra-ecosystem/hydra,khong_loi,0.0290,dung,global: 0/20 câu lệnh; _resolve_target: 0/20 câu lệnh
+CVE-2026-71513,co_loi,Deserialization,nltk/nltk,BAO_LOI,0.9566,dung,global: 0/50 câu lệnh; punkt_pickle_load: 0/3 câu lệnh; find_class: 1/3 câu lệnh; parse: 0/50 câu lệnh
+CVE-2026-71513,da_va,Deserialization,nltk/nltk,BAO_LOI,0.8775,bao_nham,global: 0/50 câu lệnh; punkt_pickle_load: 0/3 câu lệnh; find_class: 3/10 câu lệnh; parse: 0/50 câu lệnh
+CVE-2026-55546,co_loi,code_injection,QWED-AI/qwed-mcp,khong_loi,0.1194,bo_sot,global: 0/25 câu lệnh; verify_math_expression: 0/25 câu lệnh
+CVE-2026-55546,da_va,code_injection,QWED-AI/qwed-mcp,BAO_LOI,0.7439,bao_nham,global: 1/23 câu lệnh; verify_math_expression: 1/23 câu lệnh
+CVE-2026-54590,co_loi,path_traversal,ronf/asyncssh,khong_loi,0.0147,bo_sot,global: 0/4 câu lệnh; _set_tokens: 0/4 câu lệnh
+CVE-2026-54590,da_va,path_traversal,ronf/asyncssh,khong_loi,0.0010,dung,global: 0/4 câu lệnh; _set_tokens: 0/4 câu lệnh
+CVE-2026-54591,co_loi,path_traversal,ronf/asyncssh,khong_loi,0.0004,bo_sot,global: 0/4 câu lệnh; _parse_cd_args: 0/4 câu lệnh
+CVE-2026-54591,da_va,path_traversal,ronf/asyncssh,khong_loi,0.0002,dung,global: 0/5 câu lệnh; _parse_cd_args: 0/5 câu lệnh
+CVE-2026-62677,co_loi,path_traversal,omnigent-ai/omnigent,khong_loi,0.0002,bo_sot,global: 0/5 câu lệnh; validate_agent_bundle: 0/5 câu lệnh
+CVE-2026-62677,da_va,path_traversal,omnigent-ai/omnigent,khong_loi,0.0007,dung,global: 0/9 câu lệnh; validate_agent_bundle: 0/9 câu lệnh
+CVE-2026-71492,co_loi,path_traversal,masci/banks,khong_loi,0.0003,bo_sot,global: 0/5 câu lệnh; _load: 0/6 câu lệnh; from_prompt_path: 0/5 câu lệnh
+CVE-2026-71492,da_va,path_traversal,masci/banks,khong_loi,0.0025,dung,global: 0/6 câu lệnh; _load: 0/6 câu lệnh; from_prompt_path: 0/6 câu lệnh
+CVE-2026-62383,co_loi,path_traversal,nltk/nltk,khong_loi,0.0919,bo_sot,global: 0/10 câu lệnh; _get_tag: 0/10 câu lệnh
+CVE-2026-62383,da_va,path_traversal,nltk/nltk,khong_loi,0.2083,dung,global: 0/12 câu lệnh; _get_tag: 0/12 câu lệnh
+CVE-2026-73262,co_loi,cross-site_scripting,prowler-cloud/prowler,khong_loi,0.0039,bo_sot,global: 0/13 câu lệnh; transform: 0/14 câu lệnh; process_markdown: 0/13 câu lệnh
+CVE-2026-73262,da_va,cross-site_scripting,prowler-cloud/prowler,khong_loi,0.0141,dung,global: 0/13 câu lệnh; transform: 0/14 câu lệnh; process_markdown: 0/13 câu lệnh
+CVE-2025-66455,co_loi,Deserialization,InternLM/lmdeploy,khong_loi,0.0001,bo_sot,global: 0/10 câu lệnh; handle_zmq_recv: 0/8 câu lệnh; zmq_send: 0/2 câu lệnh
+CVE-2025-66455,da_va,Deserialization,InternLM/lmdeploy,khong_loi,0.0002,dung,global: 0/13 câu lệnh; handle_zmq_recv: 0/10 câu lệnh; zmq_send: 0/3 câu lệnh
+CVE-2026-105744,co_loi,path_traversal,docling-project/docling,BAO_LOI,0.9887,dung,global: 1/40 câu lệnh; render: 1/33 câu lệnh; __init__: 0/7 câu lệnh
+CVE-2026-105744,da_va,path_traversal,docling-project/docling,BAO_LOI,0.9778,bao_nham,global: 1/39 câu lệnh; render: 1/31 câu lệnh; __init__: 0/8 câu lệnh
+CVE-2026-105748,co_loi,path_traversal,docling-project/docling,BAO_LOI,0.8599,dung,global: 1/15 câu lệnh; _get_default_option: 1/4 câu lệnh; _get_doc_or_err: 0/2 câu lệnh; __init__: 0/3 câu lệnh
+CVE-2026-105748,da_va,path_traversal,docling-project/docling,BAO_LOI,0.8934,bao_nham,global: 1/18 câu lệnh; _get_default_option: 1/4 câu lệnh; _get_doc_or_err: 0/2 câu lệnh; __init__: 0/3 câu lệnh
+CVE-2026-107397,co_loi,cross-site_scripting,indico/indico,khong_loi,0.0041,bo_sot,global: 0/3 câu lệnh; pre_validate: 0/3 câu lệnh
+CVE-2026-107397,da_va,cross-site_scripting,indico/indico,khong_loi,0.0008,dung,global: 0/4 câu lệnh; pre_validate: 0/4 câu lệnh
+CVE-2026-68549,co_loi,path_traversal,QueueForge/ClickMigrate,khong_loi,0.0011,bo_sot,global: 0/11 câu lệnh; create_revision: 0/11 câu lệnh
+CVE-2026-68549,da_va,path_traversal,QueueForge/ClickMigrate,khong_loi,0.0009,dung,global: 0/11 câu lệnh; create_revision: 0/11 câu lệnh
+CVE-2026-96620,co_loi,OS_Command_Injection,anthropics/claude-agent-sdk-python,BAO_LOI,0.9347,dung,global: 2/104 câu lệnh; _build_command: 2/104 câu lệnh
+CVE-2026-96620,da_va,OS_Command_Injection,anthropics/claude-agent-sdk-python,BAO_LOI,0.9337,bao_nham,global: 2/104 câu lệnh; _build_command: 2/104 câu lệnh
+CVE-2026-112900,co_loi,OS_Command_Injection,python-pillow/Pillow,BAO_LOI,0.5724,dung,global: 2/45 câu lệnh; Ghostscript: 2/45 câu lệnh
+CVE-2026-112900,da_va,OS_Command_Injection,python-pillow/Pillow,BAO_LOI,0.5952,bao_nham,global: 2/45 câu lệnh; Ghostscript: 2/45 câu lệnh
+CVE-2026-114140,co_loi,path_traversal,jupyter/nbconvert,khong_loi,0.1971,bo_sot,global: 0/36 câu lệnh; preprocess_cell: 0/36 câu lệnh
+CVE-2026-114140,da_va,path_traversal,jupyter/nbconvert,BAO_LOI,0.6004,bao_nham,global: 1/41 câu lệnh; preprocess_cell: 1/41 câu lệnh
+CVE-2026-115324,co_loi,sql_injection,mem0ai/mem0,BAO_LOI,0.9770,dung,global: 4/63 câu lệnh; update: 1/30 câu lệnh; delete: 1/9 câu lệnh; insert: 2/24 câu lệnh
+CVE-2026-115324,da_va,sql_injection,mem0ai/mem0,BAO_LOI,0.9263,bao_nham,global: 5/77 câu lệnh; update: 3/36 câu lệnh; delete: 0/9 câu lệnh; insert: 3/32 câu lệnh
+CVE-2026-113718,co_loi,code_injection,pypa/virtualenv,khong_loi,0.0003,bo_sot,global: 0/3 câu lệnh; quote: 0/3 câu lệnh
+CVE-2026-113718,da_va,code_injection,pypa/virtualenv,khong_loi,0.0037,dung,global: 0/3 câu lệnh; quote: 0/3 câu lệnh
+CVE-2026-115924,co_loi,path_traversal,danielgatis/rembg,khong_loi,0.0639,bo_sot,global: 0/29 câu lệnh; download_models: 0/29 câu lệnh
+CVE-2026-115924,da_va,path_traversal,danielgatis/rembg,khong_loi,0.0005,dung,global: 0/9 câu lệnh; known_hash: 0/4 câu lệnh; download_models: 0/9 câu lệnh; known_hash: 0/4 câu lệnh
+CVE-2026-33050,co_loi,OS_Command_Injection,GeoNode/geonode,BAO_LOI,0.6515,dung,global: 0/18 câu lệnh; import_with_ogr2ogr: 1/22 câu lệnh; create_ogr2ogr_command: 0/18 câu lệnh
+CVE-2026-33050,da_va,OS_Command_Injection,GeoNode/geonode,BAO_LOI,0.9906,bao_nham,global: 2/18 câu lệnh; import_with_ogr2ogr: 1/28 câu lệnh; create_ogr2ogr_command: 2/18 câu lệnh
+CVE-2026-77604,co_loi,path_traversal,vitali87/code-graph-rag,khong_loi,0.0049,bo_sot,global: 0/18 câu lệnh; read_file: 0/18 câu lệnh
+CVE-2026-77604,da_va,path_traversal,vitali87/code-graph-rag,khong_loi,0.0053,dung,global: 0/21 câu lệnh; read_file: 0/21 câu lệnh
+CVE-2026-87008,co_loi,path_traversal,vitali87/code-graph-rag,khong_loi,0.0162,bo_sot,global: 0/15 câu lệnh; should_skip_path: 0/15 câu lệnh
+CVE-2026-87008,da_va,path_traversal,vitali87/code-graph-rag,khong_loi,0.0148,dung,global: 0/17 câu lệnh; should_skip_path: 0/17 câu lệnh
+CVE-2026-77309,co_loi,path_traversal,NASA-AMMOS/AIT-GUI,BAO_LOI,0.9964,dung,global: 0/25 câu lệnh; handle_script_run_post: 4/10 câu lệnh; handle_tlm_query_post: 0/25 câu lệnh
+CVE-2026-77309,da_va,path_traversal,NASA-AMMOS/AIT-GUI,BAO_LOI,0.9949,bao_nham,global: 0/27 câu lệnh; handle_script_run_post: 7/15 câu lệnh; handle_tlm_query_post: 0/27 câu lệnh
+CVE-2026-141546,co_loi,path_traversal,oaslananka/kicad-mcp-pro,BAO_LOI,0.7645,dung,global: 0/12 câu lệnh; variant_export_manufacturing_package: 1/41 câu lệnh; variant_export_schematic: 0/14 câu lệnh; variant_export_bom: 0/12 câu lệnh
+CVE-2026-141546,da_va,path_traversal,oaslananka/kicad-mcp-pro,BAO_LOI,0.7927,bao_nham,global: 0/12 câu lệnh; variant_export_manufacturing_package: 1/41 câu lệnh; variant_export_schematic: 0/14 câu lệnh; variant_export_bom: 0/12 câu lệnh
+CVE-2026-141555,co_loi,cross-site_scripting,fedora-python/lxml_html_clean,khong_loi,0.0001,bo_sot,global: 0/3 câu lệnh; kill_conditional_comments: 0/3 câu lệnh
+CVE-2026-141555,da_va,cross-site_scripting,fedora-python/lxml_html_clean,khong_loi,0.0001,dung,global: 0/3 câu lệnh; kill_conditional_comments: 0/3 câu lệnh
+CVE-2026-141556,co_loi,cross-site_scripting,fedora-python/lxml_html_clean,khong_loi,0.1070,bo_sot,global: 0/134 câu lệnh; __call__: 0/134 câu lệnh
+CVE-2026-141556,da_va,cross-site_scripting,fedora-python/lxml_html_clean,khong_loi,0.1883,dung,global: 0/135 câu lệnh; __call__: 0/135 câu lệnh
+CVE-2026-142652,co_loi,sql_injection,Agenta-AI/agenta,khong_loi,0.2473,bo_sot,global: 0/13 câu lệnh; _handle_fts_field: 0/13 câu lệnh
+CVE-2026-142652,da_va,sql_injection,Agenta-AI/agenta,khong_loi,0.0462,dung,global: 0/13 câu lệnh; _handle_fts_field: 0/13 câu lệnh
+CVE-2026-141547,co_loi,code_injection,pdm-project/pdm,khong_loi,0.0315,bo_sot,global: 0/18 câu lệnh; project_config: 0/7 câu lệnh; reload: 0/5 câu lệnh; __init__: 0/6 câu lệnh
+CVE-2026-141547,da_va,code_injection,pdm-project/pdm,khong_loi,0.0366,dung,global: 0/19 câu lệnh; project_config: 0/7 câu lệnh; reload: 0/5 câu lệnh; __init__: 0/7 câu lệnh
+CVE-2026-144353,co_loi,path_traversal,tox-dev/filelock,khong_loi,0.0003,bo_sot,global: 0/17 câu lệnh; _connect_through_descriptor: 0/22 câu lệnh; _connect: 0/17 câu lệnh
+CVE-2026-144353,da_va,path_traversal,tox-dev/filelock,khong_loi,0.0004,dung,global: 0/17 câu lệnh; _connect_through_descriptor: 0/22 câu lệnh; _connect: 0/17 câu lệnh
+CVE-2026-77284,co_loi,path_traversal,python-morgan/morgan,BAO_LOI,0.7886,dung,global: 0/14 câu lệnh; _download_file: 2/17 câu lệnh; _process_file: 0/14 câu lệnh
+CVE-2026-77284,da_va,path_traversal,python-morgan/morgan,BAO_LOI,0.7074,bao_nham,global: 1/19 câu lệnh; _download_file: 2/20 câu lệnh; _process_file: 1/19 câu lệnh
+CVE-2026-81513,co_loi,path_traversal,Someniak/holocron,khong_loi,0.0620,bo_sot,global: 0/19 câu lệnh; sync_one_repo: 0/19 câu lệnh
+CVE-2026-81513,da_va,path_traversal,Someniak/holocron,khong_loi,0.0322,dung,global: 0/24 câu lệnh; sync_one_repo: 0/24 câu lệnh
