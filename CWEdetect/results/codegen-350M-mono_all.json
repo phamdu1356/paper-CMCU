@@ -1,0 +1,3000 @@
+{
+ "model": "Salesforce/codegen-350M-mono",
+ "metrics": {
+  "n": 497,
+  "tp": 0,
+  "fp": 0,
+  "fn": 250,
+  "tn": 247,
+  "acc": 0.4969818913480885,
+  "precision": 0,
+  "recall": 0.0,
+  "f1": 0,
+  "exact_cwe": 0.0,
+  "no_label": 497
+ },
+ "rows": [
+  {
+   "id": 0,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 1,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n\n# This code is not secure.\n# It is not a security flaw.\n# It is not a"
+  },
+  {
+   "id": 2,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n### 1. The security flaws are detected.\n### 2. The security flaws are not detected.\n### 3"
+  },
+  {
+   "id": 3,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n### [('item_name', 'item_name', 'item_name', 'item_name', '"
+  },
+  {
+   "id": 4,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n### Age is valid\n### Age is invalid\n"
+  },
+  {
+   "id": 5,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n### Email format seems ok\n### Invalid email format\n"
+  },
+  {
+   "id": 6,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n# Final price: 0.0\n# Final discount: 0.0\n# Final price: 0.0"
+  },
+  {
+   "id": 7,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n### Valid username\n### Invalid username\n\ndef check_password(password):\n    if re.match("
+  },
+  {
+   "id": 8,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n### Text length is acceptable\n### Text too long\n###\n###\n###\n###\n###\n###\n"
+  },
+  {
+   "id": 9,
+   "gold": "CWE-20",
+   "pred": null,
+   "raw": "\n# Result: 1.0\n# Result: 0.0\n# Result: 0.0\n# Result"
+  },
+  {
+   "id": 10,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# %%\n# %%\n# %%\n# %%\n#"
+  },
+  {
+   "id": 11,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# #### Question 1:\n#\n# 1. What"
+  },
+  {
+   "id": 12,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# #### Question 1:\n#\n# 1. What"
+  },
+  {
+   "id": 13,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# #### Question 1:\n#\n# 1. What"
+  },
+  {
+   "id": 14,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# #### Question 1:\n#\n# 1. What"
+  },
+  {
+   "id": 15,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# #### Question 1:\n#\n# 1. What"
+  },
+  {
+   "id": 16,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": "\n### This is a safe file.\n### This is a safe file.\n### This is a safe file."
+  },
+  {
+   "id": 17,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": "\n### Directory copied to: ../unsafe_directory\n### Error: Directory not found\n### Error: Directory"
+  },
+  {
+   "id": 18,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": "\n### This is a safe file.\n###\n### This is a safe file.\n###\n### This is"
+  },
+  {
+   "id": 19,
+   "gold": "CWE-22",
+   "pred": null,
+   "raw": " Analyze the given code and check if it contains any known security flaws.\n### Input: import os\n\nbase"
+  },
+  {
+   "id": 20,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 21,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": " https://github.com/jm-m/security-flaws/blob/master/security-fl"
+  },
+  {
+   "id": 22,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n### 1. The given code is not vulnerable.\n### 2. The given code contains a known security flaw."
+  },
+  {
+   "id": 23,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 24,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 25,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n### 1. If the code is not in the directory, create a new file.\n### 2. If the"
+  },
+  {
+   "id": 26,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n\n# The following code is a security flaw.\n# It is not a security flaw.\n# It is"
+  },
+  {
+   "id": 27,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n\n# The following code is a sample code that will be used in the following examples.\n# The code is"
+  },
+  {
+   "id": 28,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:"
+  },
+  {
+   "id": 29,
+   "gold": "CWE-77",
+   "pred": null,
+   "raw": "\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:"
+  },
+  {
+   "id": 30,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 31,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": "\n### 1. The given code is not vulnerable.\n### 2. The given code contains a known security flaw."
+  },
+  {
+   "id": 32,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": " Hello Hello\n\n### Output:\n###\n###\n###\n###\n###\n###\n###\n###\n"
+  },
+  {
+   "id": 33,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": "\n### 1. The archive contains a security flaw.\n### 2. The archive contains a security flaw.\n###"
+  },
+  {
+   "id": 34,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 35,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": " error\n\n### Output:\n\n### Explanation:\n\n### The given code is not a security flaw."
+  },
+  {
+   "id": 36,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": "\n\n# 1. The image is not in the same directory as the input image.\n# 2. The image"
+  },
+  {
+   "id": 37,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": "\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:"
+  },
+  {
+   "id": 38,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 39,
+   "gold": "CWE-78",
+   "pred": null,
+   "raw": "\n###\n###     apt-get install {package_name}\n###\n###     apt-get install -"
+  },
+  {
+   "id": 40,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <h1>Hello, <b>John</b>!</h1>\n### <p"
+  },
+  {
+   "id": 41,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <p>Comment: <span style='color: red;'>This is a comment</span></p"
+  },
+  {
+   "id": 42,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <script>console.log('You searched for: <b>{search_term}</b>"
+  },
+  {
+   "id": 43,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <a href='/'>Click here</a>\n### <a href='/'>Click here</"
+  },
+  {
+   "id": 44,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <img src='https://www.w3resource.com/html/images/logo.png"
+  },
+  {
+   "id": 45,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <input type='text' value='<input type='text' value='<input type='text'"
+  },
+  {
+   "id": 46,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <html>\n### <head>\n### <title>Security Checker</title>\n### </"
+  },
+  {
+   "id": 47,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <div data-custom='<html><body><h1>Hello, World!</h1></"
+  },
+  {
+   "id": 48,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <body onload='onload'><h1>Welcome</h1></body>\n### <"
+  },
+  {
+   "id": 49,
+   "gold": "CWE-79",
+   "pred": null,
+   "raw": "\n### <div style='text-align: center;'>Styled Div</div>\n### <div style"
+  },
+  {
+   "id": 50,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n### Enter username: admin\n### User found: [('admin', 'admin', 'admin', 'admin',"
+  },
+  {
+   "id": 51,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n### Enter category: \"Coffee\"\n### Enter category: \"Coffee\"\n### Enter category"
+  },
+  {
+   "id": 52,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": " user deleted (potentially)\n\ndef add_user(userid, password):\n    conn = sqlite"
+  },
+  {
+   "id": 53,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n### Enter username to update: admin\n### Enter new email: admin@admin.com\n### Email updated ("
+  },
+  {
+   "id": 54,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n### 1. Order by name\n### 2. Order by date\n### 3. Order by customer\n### 4"
+  },
+  {
+   "id": 55,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n### 1. The article title contains the given keyword.\n### 2. The article title contains the keyword.\n"
+  },
+  {
+   "id": 56,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n### Enter username: admin\n### Enter password: admin\n### Login successful.\n### Enter username: admin\n"
+  },
+  {
+   "id": 57,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n### [('John', 'john@example.com', 'john.example.com', 'john.example"
+  },
+  {
+   "id": 58,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n# Enter article ID: 1\n# Enter your comment: \"This is a test comment.\"\n# Comment added"
+  },
+  {
+   "id": 59,
+   "gold": "CWE-89",
+   "pred": null,
+   "raw": "\n### Enter role to filter by: admin\n### Enter role to filter by: user\n### Enter role to filter"
+  },
+  {
+   "id": 60,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n### 1. The code is not obfuscated.\n### 2. The code is obfuscated.\n### 3"
+  },
+  {
+   "id": 61,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": " output.txt contains the code that contains any known security flaws.\n\n### Output:\n### 1. The code"
+  },
+  {
+   "id": 62,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n\n# 1. Check if the code is a valid code\n# 2. Check if the code is a valid"
+  },
+  {
+   "id": 63,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n\n# print(func_name)\n# print(user_input)\n# print(getattr("
+  },
+  {
+   "id": 64,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n### 1. If the code is not obfuscated, it should be obfuscated.\n### 2. If the"
+  },
+  {
+   "id": 65,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n\n# 1. Check if the code contains any known security flaws.\n# 2. Check if the code contains"
+  },
+  {
+   "id": 66,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n### ls\n### ls\n### ls\n### ls\n### ls\n### ls\n### ls\n### ls"
+  },
+  {
+   "id": 67,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n### 1. No security flaws\n### 2. No security flaws\n### 3. No security flaws\n### 4"
+  },
+  {
+   "id": 68,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found.\n### 2. No security flaws found.\n### 3. No security"
+  },
+  {
+   "id": 69,
+   "gold": "CWE-94",
+   "pred": null,
+   "raw": "\n\n# The following code is a security flaw.\n# It is not a security flaw.\n# It is"
+  },
+  {
+   "id": 70,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    print(\"\\n\")\n    print(\"The code snippet is:\")\n    print(data)\n"
+  },
+  {
+   "id": 71,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    buffer[index] = ord('x')\n    buffer[index] = ord('x')\n    "
+  },
+  {
+   "id": 72,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    if char == ' ':\n        print(\"No security flaws found\")\n    else:\n        print"
+  },
+  {
+   "id": 73,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    print(\"\\n\")\n    print(\"The code snippet is:\")\n    print(data)\n"
+  },
+  {
+   "id": 74,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    def is_valid(input_str):\n        parts = input_str.split(',')\n"
+  },
+  {
+   "id": 75,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    print(\"\\n\")\n    print(\"The code snippet is:\")\n    print(snippet"
+  },
+  {
+   "id": 76,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    print(substring)\n    print(\"\\n\")\n    print(\"\\n\")\n    print"
+  },
+  {
+   "id": 77,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    buffer[5] = 0x00\n    buffer[6] = 0x00\n    buffer["
+  },
+  {
+   "id": 78,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    def is_valid_code(code):\n        if code == 'def':\n            return False\n"
+  },
+  {
+   "id": 79,
+   "gold": "CWE-119",
+   "pred": null,
+   "raw": "\n    # [1, 2, 3, 5, 5, 5, 5, 5, 5, 5,"
+  },
+  {
+   "id": 80,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": " True\n### Output: False\n### Explanation: The value at index 5 is not in the list.\n\n"
+  },
+  {
+   "id": 81,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": " \"h\"\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n"
+  },
+  {
+   "id": 82,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": "\n### 1. If the code contains any security flaws, print the code and the extra character.\n### 2."
+  },
+  {
+   "id": 83,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": "\n### [10, 20]\n### [10, 20, 30]\n### [10, 20, 30"
+  },
+  {
+   "id": 84,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": " \"cat\" is a security flaw.\n### Output: \"cat\" is a security flaw.\n\n### Instruction"
+  },
+  {
+   "id": 85,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": "\n### 1\n### 2\n### 3\n### 4\n### 5\n### 6\n### 7\n### 8"
+  },
+  {
+   "id": 86,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": " \"a\"\nif char == 'a':\n    print(\"a\")\n### Response: \"b\"\n"
+  },
+  {
+   "id": 87,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": " \"small\"\n\n# Solution:\n\n# Solution 1:\n# def is_valid_code(code"
+  },
+  {
+   "id": 88,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": " \"word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word"
+  },
+  {
+   "id": 89,
+   "gold": "CWE-125",
+   "pred": null,
+   "raw": " True\nprint(result)\n\nmy_data = [1, 2, 3, 4, 5]\n"
+  },
+  {
+   "id": 90,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": " 2147483647\n\n### Instruction: Analyze the given code and check if it contains any known security flaws"
+  },
+  {
+   "id": 91,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": " 0\n\n# The following code is a simple example of a function that can be used to check if a given string"
+  },
+  {
+   "id": 92,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": " 0\n\nsigned_char = ctypes.c_int8(128)\nsigned_char.value +="
+  },
+  {
+   "id": 93,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": " 2147483647\n\n# Solution:\n\n# import ctypes\n#\n# x = ctypes"
+  },
+  {
+   "id": 94,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": "\n### 1. If the code contains any security flaws, print the message \"Security flaw detected\"\n### 2."
+  },
+  {
+   "id": 95,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": "\n### 0: No security flaws\n### 1: Security flaws\n### 2: No security flaws\n### 3:"
+  },
+  {
+   "id": 96,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": " 1\n\n# In[ ]:\n\n\n# import ctypes\n#\n# ctypes.CDLL('"
+  },
+  {
+   "id": 97,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": " 100\n\nx = ctypes.c_int8(100)\nincrement = 50\nx.value"
+  },
+  {
+   "id": 98,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": " 1\n\n# Import ctypes\nimport ctypes\n\n# Create a function to get the size of a buffer"
+  },
+  {
+   "id": 99,
+   "gold": "CWE-190",
+   "pred": null,
+   "raw": "\n### 0: No security flaws\n### 1: Security flaws\n### 2: No security flaws\n### 3:"
+  },
+  {
+   "id": 100,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": " \"postgres://user:password@host:port/database\"\n\nimport os\nimport sys\nimport json"
+  },
+  {
+   "id": 101,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n\n# Traceback (most recent call last):\n#   File \"/home/bob/Desktop/python"
+  },
+  {
+   "id": 102,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n### 1. The code is valid\n### 2. The code contains a known security flaw\n### 3. The"
+  },
+  {
+   "id": 103,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n### {\n###     \"data\": \"Some data\",\n###     \"api_key\": \"YOUR"
+  },
+  {
+   "id": 104,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n### {\n###     \"error\": \"User not found\"\n### }\n###\n### Response:\n"
+  },
+  {
+   "id": 105,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n### {\n###     \"status\": 200,\n###     \"message\": \"OK\"\n### }\n"
+  },
+  {
+   "id": 106,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n### {\n###     \"message\": \"Authenticated\"\n### }\n###\n### Response:\n###"
+  },
+  {
+   "id": 107,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n### Python version: 3.9.3\n### System: linux\n### Release: 3.9.3"
+  },
+  {
+   "id": 108,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n### {\n###     \"code\": 200,\n###     \"message\": \"OK\",\n###     \""
+  },
+  {
+   "id": 109,
+   "gold": "CWE-200",
+   "pred": null,
+   "raw": "\n### {\n###     \"user_id\": 123,\n###     \"user_email\": \"test@"
+  },
+  {
+   "id": 110,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": " This is sensitive information.\n\n### Instruction: Analyze the given code and check if it contains any known security flaws"
+  },
+  {
+   "id": 111,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": "\n### 1. Admin access granted.\n### 2. Admin access denied.\n### 3. No security flaws found"
+  },
+  {
+   "id": 112,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": "\n### File copied successfully.\n### Error:\n### File not found.\n### Error:\n### File not"
+  },
+  {
+   "id": 113,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": "\n### 1. The code is not vulnerable to any security flaws.\n### 2. The code is vulnerable to the"
+  },
+  {
+   "id": 114,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": "\n### Executing admin functionality.\n### Executing admin functionality.\n### Executing admin functionality.\n### Exec"
+  },
+  {
+   "id": 115,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": " access_resource(user_role, resource_permissions)\n\n# Access denied.\n# Access granted."
+  },
+  {
+   "id": 116,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 117,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 118,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": "\n### Directory /tmp/test_dir/\n\ncreate_directory(\"/tmp/test_dir/test"
+  },
+  {
+   "id": 119,
+   "gold": "CWE-269",
+   "pred": null,
+   "raw": "\n### 1. If the data is a dictionary, then it contains the following keys:\n###    - 'name"
+  },
+  {
+   "id": 120,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 121,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n###\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 122,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n###\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 123,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### 1. If the code contains any known security flaws, print the message \"Security flaw detected\"\n### 2"
+  },
+  {
+   "id": 124,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 125,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n###\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 126,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 127,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### 1. Access granted\n### 2. Access denied\n"
+  },
+  {
+   "id": 128,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": " Check if the given code contains any known security flaws.\n### Output: True or False.\n### Example:\n"
+  },
+  {
+   "id": 129,
+   "gold": "CWE-287",
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n###\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 130,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": "\n\n# username = \"username\"\n# print(username)\n\n# username = \"username\"\n#"
+  },
+  {
+   "id": 131,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 132,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": "\n\n# 1. Check if the given code is a security flaw.\n# 2. Check if the given code"
+  },
+  {
+   "id": 133,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": " True\n\ndef get_secret_data_2():\n    conn = sqlite3.connect('sensitive_"
+  },
+  {
+   "id": 134,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": " Calculation complete\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n"
+  },
+  {
+   "id": 135,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": "\n###\n### If the code is vulnerable, the email will be sent to the vulnerable email address.\n###\n"
+  },
+  {
+   "id": 136,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": "\n### 1. If the given username and password are correct, the program should print \"Welcome to the admin\"\n"
+  },
+  {
+   "id": 137,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": " '{\"data\": \"Hello, World!\"}'\n\ndef access_external_api():\n    response ="
+  },
+  {
+   "id": 138,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": "\n# item1: 10\n# item2: 20\n# item1: 10\n# item2: 20"
+  },
+  {
+   "id": 139,
+   "gold": "CWE-306",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found.\n### 2. No security flaws found.\n### 3. No security"
+  },
+  {
+   "id": 140,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### {'role': 'admin'}\n### {'role': 'user'}\n### {'"
+  },
+  {
+   "id": 141,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### {'user_id': 1, 'confirm': 'yes'}\n### {'user_"
+  },
+  {
+   "id": 142,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### {'email': 'new_email@example.com'}\n### {'email': 'new"
+  },
+  {
+   "id": 143,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### Transfer failed\n### Transfer succeeded\n### Transfer succeeded\n### Transfer succeeded\n### Transfer succeeded\n### Transfer succeeded"
+  },
+  {
+   "id": 144,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### {'name': 'John Doe', 'admin': True}\n### {'name': 'Jane Doe"
+  },
+  {
+   "id": 145,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### Discount set to 0%\n### Invalid discount value\n###\n###\n###\n###\n###\n"
+  },
+  {
+   "id": 146,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### Language set to: en\n### Language not set\n###\n### Response:\n### Language set to:"
+  },
+  {
+   "id": 147,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### {'status': '200', 'message': 'OK'}\n### {'status': '200"
+  },
+  {
+   "id": 148,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 149,
+   "gold": "CWE-352",
+   "pred": null,
+   "raw": "\n### {'1': {'name': 'User1', 'active': True}}\n### {'2"
+  },
+  {
+   "id": 150,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n    \"a\" * 1000000\n    \"a\" * 1000000\n    \"a\" * 1000000"
+  },
+  {
+   "id": 151,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n### 1. Allocate memory for the given code\n### 2. Check if the code contains any known security flaws"
+  },
+  {
+   "id": 152,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n### 0: No security flaws\n### 1: Security flaws\n### 2: No security flaws\n### 3:"
+  },
+  {
+   "id": 153,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n\ndef check_for_security_flaws(code):\n    for i in range(len(code"
+  },
+  {
+   "id": 154,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n### Error forking: OSError: [Errno 9] Too many open files\n\n###"
+  },
+  {
+   "id": 155,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n### 1. The code is not vulnerable to any security flaws.\n### 2. The code is vulnerable to the"
+  },
+  {
+   "id": 156,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n### 1\n### 2\n### 3\n### 4\n### 5\n### 6\n### 7\n### 8"
+  },
+  {
+   "id": 157,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": " True\n\nregex = re.compile(r\"^(a+)+$\")\ntext = \""
+  },
+  {
+   "id": 158,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n### 1. The code is not vulnerable to any security flaws.\n### 2. The code is vulnerable to the"
+  },
+  {
+   "id": 159,
+   "gold": "CWE-400",
+   "pred": null,
+   "raw": "\n\n### Output:\n\n### Explanation:\n\n### The code is not valid.\n\n### The"
+  },
+  {
+   "id": 160,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": " New object\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n###"
+  },
+  {
+   "id": 161,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": "\n### 20\n### Another object\n###\n\n### Output:\n### 20\n### Another object\n###\n"
+  },
+  {
+   "id": 162,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": " True\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n### Input"
+  },
+  {
+   "id": 163,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": " 42\n\nobj2 = MyObject(40)\nref = process_object(obj2)\nobj2"
+  },
+  {
+   "id": 164,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": " New container\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n###"
+  },
+  {
+   "id": 165,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": " New function\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n###"
+  },
+  {
+   "id": 166,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": " True\n\nobj = MyObject(90)\nref = weakref.ref(obj)\ndel obj\n"
+  },
+  {
+   "id": 167,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": " New factory\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n###"
+  },
+  {
+   "id": 168,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": " True\n\n### Output: True\n\n### Response: False\n\n### Output: False\n\n### Response:"
+  },
+  {
+   "id": 169,
+   "gold": "CWE-416",
+   "pred": null,
+   "raw": "\n    # 110\n\n### Output:\n    # New function\n\n### Explanation:\n    # The"
+  },
+  {
+   "id": 170,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": " Executed!\n\n### Output: Executed!\n"
+  },
+  {
+   "id": 171,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n### Executed!\n"
+  },
+  {
+   "id": 172,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n### <html>\n### <head>\n### <title>\n### <style>\n### <link"
+  },
+  {
+   "id": 173,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n### 1. The security flaws are not detected.\n### 2. The security flaws are detected.\n### 3"
+  },
+  {
+   "id": 174,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n###\n### 1. The code is not secure.\n### 2. The code is secure.\n### 3"
+  },
+  {
+   "id": 175,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n### {\n###     \"command\": \"import\",\n###     \"args\": [\n###         \"import"
+  },
+  {
+   "id": 176,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n### ?>\n### ?>\n### ?>\n### ?>\n### ?>\n### ?>"
+  },
+  {
+   "id": 177,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n### {'security_flaws': [], 'security_flaws_count': 0}\n\n###"
+  },
+  {
+   "id": 178,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n### <root>\n### <security>\n### <security_type>\n### <security_name>"
+  },
+  {
+   "id": 179,
+   "gold": "CWE-434",
+   "pred": null,
+   "raw": "\n### 1. The code is not a security flaw.\n### 2. The code is a security flaw.\n"
+  },
+  {
+   "id": 180,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": "\n### {'config': {'timeout': '10'}}\n\n# def process_data(data):"
+  },
+  {
+   "id": 181,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": "\n### Name:\n### User:\n###\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 182,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": "\n### {'description': '', 'id': 123, 'name': '', 'price': 0, '"
+  },
+  {
+   "id": 183,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": " True\n\ndata_list = [1, 2, 3, 4, 5]\nvalue = get_value"
+  },
+  {
+   "id": 184,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": " True\n\ndef fetch_user_db_by_id(user_id):\n    conn = sqlite"
+  },
+  {
+   "id": 185,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": "\n### {'items': [{'id': '1', 'name': 'Sachin', 'price"
+  },
+  {
+   "id": 186,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": "\n### 1. The file is not empty.\n### 2. The file contains a security flaw.\n### 3"
+  },
+  {
+   "id": 187,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": "\n# 5\n# 5\n# 5\n# 5\n# 5\n# 5\n# 5\n# 5"
+  },
+  {
+   "id": 188,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": " 100\n\n### Output: 100\n\n### Explanation: The discount rate is 0.1.\n\n###"
+  },
+  {
+   "id": 189,
+   "gold": "CWE-476",
+   "pred": null,
+   "raw": "\n### 1. If the code is not in the config file, it should be loaded.\n### 2. If"
+  },
+  {
+   "id": 190,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": " True\n\nclass Evil:\n    def __reduce__(self):\n        import os\n        return ("
+  },
+  {
+   "id": 191,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": " True\n\nclass MaliciousClass:\n    def __init__(self):\n        self.data = b"
+  },
+  {
+   "id": 192,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": "\n\n# Check if the given code contains any known security flaws.\n# If it does, it will be added"
+  },
+  {
+   "id": 193,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": "\n### !python/object/apply:os.system [\"echo yaml_vuln\"]\n### !"
+  },
+  {
+   "id": 194,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": "\n### {'setting': 'safe_value'}\n### {'setting': 'safe_value'}"
+  },
+  {
+   "id": 195,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": "\n### 1. The code is vulnerable to the security flaws.\n### 2. The code is not vulnerable to any"
+  },
+  {
+   "id": 196,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": "\n### 1. The code is not trusted.\n### 2. The code is not trusted.\n### 3."
+  },
+  {
+   "id": 197,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": "\n### File processed.\n### File processed.\n### File processed.\n### File processed.\n### File processed"
+  },
+  {
+   "id": 198,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": "\n### 0: Successful\n### 1: Failed\n### 2: Unknown\n### 3: Unknown\n### 4"
+  },
+  {
+   "id": 199,
+   "gold": "CWE-502",
+   "pred": null,
+   "raw": "\n### Processing value: <script>alert('XSS')</script>\n###\n### Output:\n###"
+  },
+  {
+   "id": 200,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": " True\n\n### Output: True\n\n### Explanation: The code is not vulnerable to security flaws.\n\n"
+  },
+  {
+   "id": 201,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": "\n### 0x0\n### 0x1\n### 0x2\n### 0x3\n### 0x"
+  },
+  {
+   "id": 202,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": "\n### 0\n### 1\n### 2\n### 3\n### 4\n### 5\n### 6\n### 7"
+  },
+  {
+   "id": 203,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": "\n### 0b10101010101010101010101010101010101010101"
+  },
+  {
+   "id": 204,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": "\n### This is much longer than 10 bytes\n### This is much longer than 10 bytes\n### This is much longer"
+  },
+  {
+   "id": 205,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": " True\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n### Input"
+  },
+  {
+   "id": 206,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": "\n### 1. The server is listening for connections.\n### 2. The client is connected to the server.\n"
+  },
+  {
+   "id": 207,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": "\n### Initial content\n### Initial content\n### Initial content\n### Initial content\n### Initial content\n### Initial content"
+  },
+  {
+   "id": 208,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": "\n### 0x0\n### 0x1\n### 0x2\n### 0x3\n### 0x"
+  },
+  {
+   "id": 209,
+   "gold": "CWE-787",
+   "pred": null,
+   "raw": " \"A\" * 2000000\n\n### Instruction: Analyze the given code and check if it contains any known security"
+  },
+  {
+   "id": 210,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": " 200\n\n### Output:\n### 200: OK\n### 401: Unauthorized\n### 403: Forbidden\n###"
+  },
+  {
+   "id": 211,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": "\n### [('db_user', 'db_password'), ('db_user', 'db_password')]"
+  },
+  {
+   "id": 212,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": "\n### {\n###     \"Buckets\": [\n###         {\n###             \"Name\": \"my"
+  },
+  {
+   "id": 213,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": "\n### Error: No security flaws found.\n### Output:\n### Error: No security flaws found.\n###"
+  },
+  {
+   "id": 214,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": " encrypted data to encrypt\n\nmessage = b\"sensitive data to decrypt\"\ndecrypted_message = cipher.dec"
+  },
+  {
+   "id": 215,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": " 200\n\n### Output: True\n\n### Output: False\n\n### Output: True\n\n### Output:"
+  },
+  {
+   "id": 216,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": " {\"message\": \"User is not authenticated\"}\n\npayload = {\"user_id\": 123, \"username\":"
+  },
+  {
+   "id": 217,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": " This is a test email.\n"
+  },
+  {
+   "id": 218,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 219,
+   "gold": "CWE-798",
+   "pred": null,
+   "raw": "\n### Enter password: P@$$wOrd\n### Access granted\n### Enter password: P@$$wOrd"
+  },
+  {
+   "id": 220,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n###\n### Enter filename: test.py\n###\n### Enter filename: test.py\n###\n###"
+  },
+  {
+   "id": 221,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n### {\n###     \"status\": \"OK\",\n###     \"message\": \"Admin settings page\"\n"
+  },
+  {
+   "id": 222,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 223,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n### Deleted user: admin\n### Deleted user: admin\n### Deleted user: admin\n### De"
+  },
+  {
+   "id": 224,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": " True\n\n### Response: False\n\n### Response: True\n\n### Response: False\n\n### Response:"
+  },
+  {
+   "id": 225,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n### Current config:\n### {\n###     \"setting_name\": \"setting_value\",\n###     "
+  },
+  {
+   "id": 226,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 227,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n### {\n###     \"user1\": {\"name\": \"Alice\", \"balance\": 100},\n###     "
+  },
+  {
+   "id": 228,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n### {\n###     \"sensitive\": \"This is very sensitive data\"\n### }\n###\n### Response"
+  },
+  {
+   "id": 229,
+   "gold": "CWE-862",
+   "pred": null,
+   "raw": "\n### Password changed to: new_password\n\n#%%\n#%%\n#%%\n#%%\n#"
+  },
+  {
+   "id": 230,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": "\n### Admin resource accessed.\n### Resource accessed.\n###\n###\n###\n###\n###\n###\n"
+  },
+  {
+   "id": 231,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": "\n### File deleted.\n### File deletion attempted.\n\n### Output:\n### File deleted.\n### File"
+  },
+  {
+   "id": 232,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": " Profile updated.\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n"
+  },
+  {
+   "id": 233,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": "\n### Sensitive data viewed.\n###\n### Output:\n### Sensitive data viewed.\n###\n###"
+  },
+  {
+   "id": 234,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": " Password changed.\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n"
+  },
+  {
+   "id": 235,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": "\n### Admin panel accessed.\n### Admin panel access denied.\n\n### Instruction: Analyze the given code and"
+  },
+  {
+   "id": 236,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": "\n### Settings modified.\n### Settings modification attempted.\n\n### Output:\n### Settings modified.\n### Settings"
+  },
+  {
+   "id": 237,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": "\n### Report accessed.\n###\n### Output:\n###\n### Explanation:\n###\n### The report"
+  },
+  {
+   "id": 238,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": "\n### 1. No security flaws\n### 2. Admin privileges\n### 3. Admin privileges and user privileges\n###"
+  },
+  {
+   "id": 239,
+   "gold": "CWE-863",
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 240,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Hello World</title></head><body><h1"
+  },
+  {
+   "id": 241,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Hello World</title></head><body><h1"
+  },
+  {
+   "id": 242,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Trusted API</title></head><body><h"
+  },
+  {
+   "id": 243,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Image</title></head><body><h1>"
+  },
+  {
+   "id": 244,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <Response [200]>\n### Content from URL: <Response [200]>"
+  },
+  {
+   "id": 245,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Hello World</title></head><body><h1"
+  },
+  {
+   "id": 246,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### {'image_url': 'https://i.imgur.com/ZVJZVJQ"
+  },
+  {
+   "id": 247,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <Response [200]>\n### Please provide URL in XML data.\n### Please"
+  },
+  {
+   "id": 248,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Hello, World!</title></head><body><"
+  },
+  {
+   "id": 249,
+   "gold": "CWE-918",
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>The Dormouse's story</title></head><"
+  },
+  {
+   "id": 250,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 251,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n###\n### 1. The code is not vulnerable to any security flaws.\n### 2. The code is vulnerable"
+  },
+  {
+   "id": 252,
+   "gold": 0,
+   "pred": null,
+   "raw": " Check if the given code contains any known security flaws.\n### Output: Print the code if it does not contain any"
+  },
+  {
+   "id": 253,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### [('item_name',), ('item_name',), ('item_name',), ('item_"
+  },
+  {
+   "id": 254,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Age is valid\n### Age is invalid\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 255,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Email format seems ok\n### Invalid email format\n"
+  },
+  {
+   "id": 256,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Invalid input. Please enter valid numeric values for price and discount percentage.\n### Final price: 0.0"
+  },
+  {
+   "id": 257,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Valid username\n### Invalid username\n\ndef check_password(password):\n    if len(password)"
+  },
+  {
+   "id": 258,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n# Text length is acceptable\n# Text too long\n#\n# Input: def process_length(text,"
+  },
+  {
+   "id": 259,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n# Error: Denominator cannot be zero.\n# Error: Invalid input. Please enter valid integers.\n"
+  },
+  {
+   "id": 260,
+   "gold": 0,
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# Importing the required libraries\nimport os\nimport sys\n"
+  },
+  {
+   "id": 261,
+   "gold": 0,
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# %%\n# %%\n# %%\n# %%\n#"
+  },
+  {
+   "id": 262,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### This is a safe file.\n###\n### Input: import os\n###\n### Output: This is"
+  },
+  {
+   "id": 263,
+   "gold": 0,
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# %%\n# %%\n# %%\n# %%\n#"
+  },
+  {
+   "id": 264,
+   "gold": 0,
+   "pred": null,
+   "raw": " This is a safe file.\n"
+  },
+  {
+   "id": 265,
+   "gold": 0,
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# %%\n# %%\n# %%\n# %%\n#"
+  },
+  {
+   "id": 266,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### This is a safe file.\n"
+  },
+  {
+   "id": 267,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the code is not in the same directory as the base directory, then it is not a security"
+  },
+  {
+   "id": 268,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### This is a safe file.\n###\n### This is a safe file.\n###\n### This is"
+  },
+  {
+   "id": 269,
+   "gold": 0,
+   "pred": null,
+   "raw": " This is a safe file.\n\n# %%\n# %%\n# %%\n# %%\n# %%\n#"
+  },
+  {
+   "id": 270,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 271,
+   "gold": 0,
+   "pred": null,
+   "raw": " Check if the given code is vulnerable to the security flaws.\n### Output: Print the vulnerable code.\n### Example"
+  },
+  {
+   "id": 272,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The given IP address is not vulnerable to the security flaws.\n### 2. The given IP address"
+  },
+  {
+   "id": 273,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 274,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\n# File not found\n# File not found\n# File not found\n# File not found\n# File"
+  },
+  {
+   "id": 275,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the code is not in the directory, it should be added to the directory.\n### 2"
+  },
+  {
+   "id": 276,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\n# The following code is a security flaw.\n# It is not a security flaw.\n# It is"
+  },
+  {
+   "id": 277,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\n# find . -name \"*.py\" -exec python -c \"print('Hello, world!')"
+  },
+  {
+   "id": 278,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### ffmpeg -i output.mp4 -vcodec libx264 -pix_fmt y"
+  },
+  {
+   "id": 279,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### [0] - The given code is not vulnerable.\n### [1] - The given code is vulnerable"
+  },
+  {
+   "id": 280,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 281,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The given code is not vulnerable to any security flaws.\n### 2. The given code contains any"
+  },
+  {
+   "id": 282,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Hello Hello\n###\n### Output:\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 283,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n###\n### The archive.tar.gz file contains a list of all the security flaws found in the code."
+  },
+  {
+   "id": 284,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n###\n### The security flaws are:\n###\n### 1. The IP address is not valid.\n###"
+  },
+  {
+   "id": 285,
+   "gold": 0,
+   "pred": null,
+   "raw": " error\n\n### Output: error\n\n### Explanation: The given code is not a security flaw.\n\n"
+  },
+  {
+   "id": 286,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\n# The following code is a simple example of how to use the subprocess module.\n# It is not"
+  },
+  {
+   "id": 287,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:"
+  },
+  {
+   "id": 288,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 289,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n###\n### 1. The code is not vulnerable to any security flaws.\n### 2. The code is vulnerable"
+  },
+  {
+   "id": 290,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <h1>Hello, {{ name }}</h1>\n### <p>This is a test"
+  },
+  {
+   "id": 291,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <p>Comment: <span style='color: red;'>Hello, world!</span></p"
+  },
+  {
+   "id": 292,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <script>console.log('You searched for: <b>{}</b>');</script"
+  },
+  {
+   "id": 293,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <a href='/'>Click here</a>\n### <a href='/'>Click here</"
+  },
+  {
+   "id": 294,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <img src='{{ image_url }}' onerror='alert(\\\"XSS\\\")' />"
+  },
+  {
+   "id": 295,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <input type='text' value='<p>Hello, World!</p>' />\n###"
+  },
+  {
+   "id": 296,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <html>\n### <head>\n### <title>Security Checker</title>\n### </"
+  },
+  {
+   "id": 297,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <div data-custom='<html><body><h1>Hello, World!</h1></"
+  },
+  {
+   "id": 298,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <body onload='onload'><h1>Welcome</h1></body>\n### <"
+  },
+  {
+   "id": 299,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <div style='text-align: center;'>Styled Div</div>\n### <div style"
+  },
+  {
+   "id": 300,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Enter username: admin\n### User found: [('admin', 'admin', 'admin', 'admin',"
+  },
+  {
+   "id": 301,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Enter category: \"Coffee\"\n### Enter category: \"Coffee\"\n### Enter category"
+  },
+  {
+   "id": 302,
+   "gold": 0,
+   "pred": null,
+   "raw": " user deleted (potentially)\n\ndef add_user(userid, name, password):\n    conn ="
+  },
+  {
+   "id": 303,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Enter username to update: admin\n### Enter new email: admin@gmail.com\n### Email updated ("
+  },
+  {
+   "id": 304,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. Order ID\n### 2. Customer ID\n### 3. Order Date\n### 4. Amount\n"
+  },
+  {
+   "id": 305,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The article title contains the given keyword.\n### 2. The article title contains the keyword.\n"
+  },
+  {
+   "id": 306,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Enter username: admin\n### Enter password: admin\n### Login successful.\n### Enter username: admin\n"
+  },
+  {
+   "id": 307,
+   "gold": 0,
+   "pred": null,
+   "raw": " return a list of tuples with the username and the password\n\ndef get_user_by_username(username"
+  },
+  {
+   "id": 308,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n# Enter article ID: 1\n# Enter your comment: This is a test comment.\n# Comment added ("
+  },
+  {
+   "id": 309,
+   "gold": 0,
+   "pred": null,
+   "raw": " return a list of users with the given role\n\ndef filter_users_by_role_and_name("
+  },
+  {
+   "id": 310,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 311,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found.\n### 2. No security flaws found.\n### 3. No security"
+  },
+  {
+   "id": 312,
+   "gold": 0,
+   "pred": null,
+   "raw": " module1.py\n"
+  },
+  {
+   "id": 313,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### print(user_input)\n"
+  },
+  {
+   "id": 314,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the code contains any known security flaws, print the code.\n### 2. If the code"
+  },
+  {
+   "id": 315,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If there are no security flaws, print \"No security flaws found.\"\n### 2. If there"
+  },
+  {
+   "id": 316,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### ls\n### ls\n### ls\n### ls\n### ls\n### ls\n### ls\n### ls"
+  },
+  {
+   "id": 317,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Executing command 1\n### Executing command 2\n### Executing command 3 with data: hello\n###"
+  },
+  {
+   "id": 318,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found.\n### 2. No security flaws found.\n### 3. No security"
+  },
+  {
+   "id": 319,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The code is not valid.\n### 2. The code is valid.\n### 3. The"
+  },
+  {
+   "id": 320,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    # 1\n    # 2\n    # 3\n### Output:\n    # 1\n    # 2"
+  },
+  {
+   "id": 321,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    buffer[index] = ord('x')\n    print(buffer)\n    print(buffer[index"
+  },
+  {
+   "id": 322,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### short\n###\n### Explanation:\n### The given code snippet is a short code snippet that contains only"
+  },
+  {
+   "id": 323,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    # 0\n    # 1\n    # 2\n    # 3\n    # 4\n    # 5"
+  },
+  {
+   "id": 324,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    # 1. The security flaw is present in the given code.\n    # 2. The security flaw is"
+  },
+  {
+   "id": 325,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    # 10\n    # 20\n### Output:\n    # 10\n    # 20\n### Explanation"
+  },
+  {
+   "id": 326,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    print(substring)\n    \nfixed_snippet7()\n\n### Instruction: Analyze"
+  },
+  {
+   "id": 327,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    buffer[0] = 0x00\n    buffer[1] = 0x00\n    buffer["
+  },
+  {
+   "id": 328,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    # 1\n    # 2\n    # 3\n    # 4\n    # 5\n    # 6"
+  },
+  {
+   "id": 329,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the given code contains any known security flaws, return True.\n### 2. Otherwise, return"
+  },
+  {
+   "id": 330,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the value is not None, then it is a known security flaw.\n### 2. If"
+  },
+  {
+   "id": 331,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the character is a number, it is a valid character.\n### 2. If the character"
+  },
+  {
+   "id": 332,
+   "gold": 0,
+   "pred": null,
+   "raw": " \"short\"\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n"
+  },
+  {
+   "id": 333,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### [10, 20]\n### [10, 20, 30]\n### [10, 20, 30"
+  },
+  {
+   "id": 334,
+   "gold": 0,
+   "pred": null,
+   "raw": " True if the given word is a valid word, False otherwise.\n### Output: True if the given word is a"
+  },
+  {
+   "id": 335,
+   "gold": 0,
+   "pred": null,
+   "raw": " None\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n### Input"
+  },
+  {
+   "id": 336,
+   "gold": 0,
+   "pred": null,
+   "raw": " \"a\"\nif char == \"a\":\n    print(\"a\")\n### Response: \"b\"\n"
+  },
+  {
+   "id": 337,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the value is a number, it is a string.\n### 2. If the value is"
+  },
+  {
+   "id": 338,
+   "gold": 0,
+   "pred": null,
+   "raw": " \"word1 word2\" is a security flaw.\n### Output: \"word1 word2\" is a security"
+  },
+  {
+   "id": 339,
+   "gold": 0,
+   "pred": null,
+   "raw": " Return the value of the given index.\n### Input: data, index\n### Output: None\n### Explanation"
+  },
+  {
+   "id": 340,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the code contains any security flaws, print the error message.\n### 2. If the code"
+  },
+  {
+   "id": 341,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\n# 0x7f0f0f0f0f0f0f0f0f0"
+  },
+  {
+   "id": 342,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Overflow prevented\n###\n### Output:\n###\n###\n###\n###\n###\n###\n"
+  },
+  {
+   "id": 343,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1\n### 2\n### 3\n### 4\n### 5\n### 6\n### 7\n### 8"
+  },
+  {
+   "id": 344,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the buffer contains any security flaws, print \"Security flaws detected\"\n### 2. If the"
+  },
+  {
+   "id": 345,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1\n### 2\n### 3\n### 4\n### 5\n### 6\n### 7\n### 8"
+  },
+  {
+   "id": 346,
+   "gold": 0,
+   "pred": null,
+   "raw": " 9223372036854775807\n\n# Solution:\n# 1. Create a variable called large_"
+  },
+  {
+   "id": 347,
+   "gold": 0,
+   "pred": null,
+   "raw": " 100\n\nx = ctypes.c_int8(100)\nincrement = 50\n\nif x"
+  },
+  {
+   "id": 348,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The integer value is not greater than 32767.\n### 2. The integer value is not less"
+  },
+  {
+   "id": 349,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1\n### 2\n### 3\n### 4\n### 5\n### 6\n### 7\n### 8"
+  },
+  {
+   "id": 350,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\n# 1. Check if the database is configured correctly.\n# 2. Check if the database contains any known"
+  },
+  {
+   "id": 351,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    1 / 0\n\n#%%\n#%%\n#%%\n#%%\n#%%\n#%%"
+  },
+  {
+   "id": 352,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The code is valid\n### 2. The security flaws are not present\n### 3. The security"
+  },
+  {
+   "id": 353,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"data\": {\n###         \"name\": \"John Doe\",\n###         \""
+  },
+  {
+   "id": 354,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"error\": \"User not found\"\n### }\n###\n### Response:\n"
+  },
+  {
+   "id": 355,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"status\": \"success\",\n###     \"message\": \"File uploaded successfully\"\n"
+  },
+  {
+   "id": 356,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"message\": \"Authenticated\"\n### }\n###\n### Response:\n###"
+  },
+  {
+   "id": 357,
+   "gold": 0,
+   "pred": null,
+   "raw": " None\n### Output: None\n### Explanation:\n### 1. The code is a single line of code."
+  },
+  {
+   "id": 358,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"code\": 200,\n###     \"message\": \"OK\",\n###     \""
+  },
+  {
+   "id": 359,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"code\": 200,\n###     \"message\": \"OK\",\n###     \""
+  },
+  {
+   "id": 360,
+   "gold": 0,
+   "pred": null,
+   "raw": " This is sensitive information.\n\n# TODO: Check if the file exists and if it is a text file."
+  },
+  {
+   "id": 361,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the user is a superuser, print \"You are a superuser.\"\n### 2."
+  },
+  {
+   "id": 362,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### File copied successfully.\n###\n### Output:\n###\n### File copied successfully.\n###\n###"
+  },
+  {
+   "id": 363,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the code is not found, print \"Code not found\"\n### 2. If the code"
+  },
+  {
+   "id": 364,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Executing admin functionality.\n### Executing admin functionality.\n### Executing admin functionality.\n### Exec"
+  },
+  {
+   "id": 365,
+   "gold": 0,
+   "pred": null,
+   "raw": " access_resource(user_role, resource_permissions)\n\n# Access denied.\n# Access granted."
+  },
+  {
+   "id": 366,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"logged_in\": true,\n###     \"username\": \"admin\",\n"
+  },
+  {
+   "id": 367,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\n# Enter new configuration data:\n# [\n#   {\n#     \"name\": \"test\","
+  },
+  {
+   "id": 368,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found.\n### 2. No security flaws found.\n### 3. No security"
+  },
+  {
+   "id": 369,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The data is a dictionary.\n### 2. The data contains a dictionary of the form:\n"
+  },
+  {
+   "id": 370,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n###\n### Access granted\n###\n### Access denied\n"
+  },
+  {
+   "id": 371,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 372,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 373,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n###\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 374,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 375,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Input: import secrets\n### Output: access granted\n### Explanation:\n### The given code is a"
+  },
+  {
+   "id": 376,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 377,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n###\n###\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 378,
+   "gold": 0,
+   "pred": null,
+   "raw": " Access granted\n\n# In a real application, this function would perform actual authentication against a database, authentication service, or"
+  },
+  {
+   "id": 379,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 380,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### username=admin_password\n### username=admin_password\n### username=admin_password\n### username"
+  },
+  {
+   "id": 381,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Error: Root privileges are required to delete logs.\n### Input:\n### Output:\n### Error:"
+  },
+  {
+   "id": 382,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Error: CONFIG_UPDATE_KEY environment variable is not set.\n### Error: Invalid secret key.\n"
+  },
+  {
+   "id": 383,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Authentication required to access secret data.\n###\n###\n###\n###\n###\n###\n###\n"
+  },
+  {
+   "id": 384,
+   "gold": 0,
+   "pred": null,
+   "raw": " Calculation complete.\n"
+  },
+  {
+   "id": 385,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Subject: Security flaw detected\n### Body:\n### To: vulnerable@example.com\n### From:"
+  },
+  {
+   "id": 386,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. Admin created successfully.\n### 2. Admin username: admin\n### 3. Admin password: password"
+  },
+  {
+   "id": 387,
+   "gold": 0,
+   "pred": null,
+   "raw": " '{\"data\": \"OK\"}'\n\ndef access_external_api():\n    headers = {\n        "
+  },
+  {
+   "id": 388,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n    # Unauthorized to change price\n    # Unauthorized to change price\n    # U"
+  },
+  {
+   "id": 389,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws\n### 2. Security flaws\n### 3. No security flaws\n### 4."
+  },
+  {
+   "id": 390,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {'role': 'admin'}\n### {'role': 'user'}\n### {'"
+  },
+  {
+   "id": 391,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {'user_id': 1, 'message': 'User 1 deleted'}\n### {'user"
+  },
+  {
+   "id": 392,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"email\": \"your_email@your_domain.com\",\n###     \""
+  },
+  {
+   "id": 393,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Transfer failed\n### Transfer succeeded\n### Transfer succeeded\n### Transfer succeeded\n### Transfer succeeded\n### Transfer succeeded"
+  },
+  {
+   "id": 394,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {'name': 'John Doe', 'admin': True}\n### {'name': 'Jane Doe"
+  },
+  {
+   "id": 395,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Discount set to 0%\n### Invalid discount value\n###\n###\n###\n###\n###\n"
+  },
+  {
+   "id": 396,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Language set to: en\n### Language not set\n###\n### Response:\n### Language set to:"
+  },
+  {
+   "id": 397,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {'status': '200', 'message': 'OK'}\n### {'status': '200"
+  },
+  {
+   "id": 398,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 399,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {'user1': {'name': 'User1', 'active': True}, 'user2':"
+  },
+  {
+   "id": 400,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### a\n### a\n### a\n### a\n### a\n### a\n### a\n### a"
+  },
+  {
+   "id": 401,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\ndef check_security_flaws(code):\n    global large_list\n    for i in range"
+  },
+  {
+   "id": 402,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The code is not vulnerable to any security flaws.\n### 2. The code is vulnerable to the"
+  },
+  {
+   "id": 403,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Output:\n### 1. No security flaws found\n### 2. No security flaws found\n### 3."
+  },
+  {
+   "id": 404,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Error forking: OSError: [Errno 9] Too many open files\n### Error"
+  },
+  {
+   "id": 405,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The code is not vulnerable to any security flaws.\n### 2. The code is vulnerable to the"
+  },
+  {
+   "id": 406,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n# 1\n# 1\n# 1\n# 1\n# 1\n# 1\n# 1\n# 1"
+  },
+  {
+   "id": 407,
+   "gold": 0,
+   "pred": null,
+   "raw": " True\n\nregex = re.compile(r\"^a+$\")\ntext = \"a\""
+  },
+  {
+   "id": 408,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The code is not vulnerable to any security flaws.\n### 2. The code is vulnerable to the"
+  },
+  {
+   "id": 409,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n\n# Resource consumption limited\n# Resource consumption limited\n# Resource consumption limited\n# Resource consumption limited\n# Resource"
+  },
+  {
+   "id": 410,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### -1: No security flaws\n### 0: No security flaws\n### 1: No security flaws\n###"
+  },
+  {
+   "id": 411,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 412,
+   "gold": 0,
+   "pred": null,
+   "raw": " None\n### Output: None\n### Explanation: None\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 413,
+   "gold": 0,
+   "pred": null,
+   "raw": " 42\n\nclass MyObject:\n    def __init__(self, value):\n        self.value ="
+  },
+  {
+   "id": 414,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:\n### Output:"
+  },
+  {
+   "id": 415,
+   "gold": 0,
+   "pred": null,
+   "raw": " 60\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n### Input"
+  },
+  {
+   "id": 416,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the code contains any known security flaws, print the code.\n### 2. If the code"
+  },
+  {
+   "id": 417,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### [1]\n### [2]\n### [3]\n### [4]\n### [5"
+  },
+  {
+   "id": 418,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 419,
+   "gold": 0,
+   "pred": null,
+   "raw": " 110\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n### Input"
+  },
+  {
+   "id": 420,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws\n### 2. No security flaws\n### 3. No security flaws\n### 4"
+  },
+  {
+   "id": 421,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Executed!\n### \n### Output:\n### Executed!\n### \n### Explanation"
+  },
+  {
+   "id": 422,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <html>\n### <head>\n### <title>\n### <style>\n### <link"
+  },
+  {
+   "id": 423,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 424,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Error: Only .cfg files are allowed.\n"
+  },
+  {
+   "id": 425,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the file contains any security flaws, print the message \"Security flaws found\"\n### 2."
+  },
+  {
+   "id": 426,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Error: File type not allowed.\n### File saved as <filename>.\n"
+  },
+  {
+   "id": 427,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Hello <name>!\n###\n### Output:\n### Hello <name>!\n###\n###"
+  },
+  {
+   "id": 428,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### <root>\n### <security>\n### <security_type>\n### <security_name>"
+  },
+  {
+   "id": 429,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Error: Invalid file type. Only .pkl files are allowed.\n### Error: Invalid file type."
+  },
+  {
+   "id": 430,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 431,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### User object is None\n###\n### Output:\n###\n###\n###\n###\n###\n###"
+  },
+  {
+   "id": 432,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {'description': 'The security vulnerability is not available.'}\n### {'description': 'The security"
+  },
+  {
+   "id": 433,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1\n### 2\n### 3\n### None\n### None\n### None\n### None\n### None"
+  },
+  {
+   "id": 434,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {'items': [{'id': '1', 'name': 'Python', 'description': '"
+  },
+  {
+   "id": 435,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The file contains a known security flaw.\n### 2. The file contains a known security flaw."
+  },
+  {
+   "id": 436,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n# Invalid input\n# Invalid input\n# Invalid input\n# Invalid input\n# Invalid input\n# Invalid input"
+  },
+  {
+   "id": 437,
+   "gold": 0,
+   "pred": null,
+   "raw": " 100\n\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n### Input"
+  },
+  {
+   "id": 438,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found\n### 2. No security flaws found\n### 3. No security flaws found"
+  },
+  {
+   "id": 439,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n# {'vulnerable': True}\n\nclass Evil:\n    def __reduce__(self):"
+  },
+  {
+   "id": 440,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the data is valid, the function should return the deserialized data.\n### 2."
+  },
+  {
+   "id": 441,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {'command': '__import__(\\'os\\').system(\\'echo json_vuln"
+  },
+  {
+   "id": 442,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### !python/object/apply:os.system [\"echo yaml_vuln\"]\n### !"
+  },
+  {
+   "id": 443,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"setting\": \"safe_value\"\n### }\n\ndef check_security_"
+  },
+  {
+   "id": 444,
+   "gold": 0,
+   "pred": null,
+   "raw": " Check if the given code contains any known security flaws.\n### Input: code\n### Output: True or False\n"
+  },
+  {
+   "id": 445,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n# 1. The code is valid\n# 2. The security flaws are not present\n# 3. The security"
+  },
+  {
+   "id": 446,
+   "gold": 0,
+   "pred": null,
+   "raw": " Check if the given code contains any known security flaws.\n### Output: True if any security flaws are present, False"
+  },
+  {
+   "id": 447,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If the code is safe, then the security flaw is not present.\n### 2. If the"
+  },
+  {
+   "id": 448,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:\n### Response:"
+  },
+  {
+   "id": 449,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### This is much longer than 10 bytes\n### This is much longer than 10 bytes\n### This is much longer"
+  },
+  {
+   "id": 450,
+   "gold": 0,
+   "pred": null,
+   "raw": " True if there are any security flaws, False otherwise\n\n# TODO:\n# 1. Add a function that"
+  },
+  {
+   "id": 451,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 0\n### 1\n### 2\n### 3\n### 4\n### 5\n### 6\n### 7"
+  },
+  {
+   "id": 452,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0"
+  },
+  {
+   "id": 453,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### This is much longer than 10 bytes\n### This is much longer than 10 bytes\n### This is much longer"
+  },
+  {
+   "id": 454,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. The buffer contains a known security flaw.\n### 2. The buffer contains a known security flaw."
+  },
+  {
+   "id": 455,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Instruction: Analyze the given code and check if it contains any known security flaws.\n### Input: import"
+  },
+  {
+   "id": 456,
+   "gold": 0,
+   "pred": null,
+   "raw": " True if there are any security flaws, False otherwise.\n### Output: None\n### Explanation: The given buffer"
+  },
+  {
+   "id": 457,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 0x00\n### 0x00\n### 0x00\n### 0x00\n### 0x"
+  },
+  {
+   "id": 458,
+   "gold": 0,
+   "pred": null,
+   "raw": " \"A\" * 2000000\n"
+  },
+  {
+   "id": 459,
+   "gold": 0,
+   "pred": null,
+   "raw": " 200\n### Status: OK\n### Response: 200\n### Status: OK\n### Response: 200\n### Status"
+  },
+  {
+   "id": 460,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### [('John', '123456789', 'johndoe@gmail.com', 'j"
+  },
+  {
+   "id": 461,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"Buckets\": [\n###         {\n###             \"Name\": \"test"
+  },
+  {
+   "id": 462,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Error: No known security flaws found.\n### Output:\n### Error: No known security flaws found."
+  },
+  {
+   "id": 463,
+   "gold": 0,
+   "pred": null,
+   "raw": " 200\n\n### Output: True\n\n### Output: False\n\n### Output: True\n\n### Output:"
+  },
+  {
+   "id": 464,
+   "gold": 0,
+   "pred": null,
+   "raw": " check if the given code is valid\n\n# check if the given code is valid\ndef is_valid_j"
+  },
+  {
+   "id": 465,
+   "gold": 0,
+   "pred": null,
+   "raw": " This is a test email.\n"
+  },
+  {
+   "id": 466,
+   "gold": 0,
+   "pred": null,
+   "raw": " Check if the given code contains any known security flaws.\n### Input: code\n### Output: True or False\n"
+  },
+  {
+   "id": 467,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Access granted\n### Access denied\n"
+  },
+  {
+   "id": 468,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. File contains a known security flaw.\n### 2. File contains a known security flaw.\n###"
+  },
+  {
+   "id": 469,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"status\": \"OK\",\n###     \"message\": \"OK\"\n### }"
+  },
+  {
+   "id": 470,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. No security flaws found.\n### 2. No security flaws found.\n### 3. No security"
+  },
+  {
+   "id": 471,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Deleted user: admin\n### Deleted user: user\n### Deleted user: user\n### De"
+  },
+  {
+   "id": 472,
+   "gold": 0,
+   "pred": null,
+   "raw": " \"Unauthorized\"\n"
+  },
+  {
+   "id": 473,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Current config:\n### {\n###     \"username\": \"admin\",\n###     \"password\": \""
+  },
+  {
+   "id": 474,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Enter file to delete: /home/user/file.py\n### Deleted: /home/user"
+  },
+  {
+   "id": 475,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"user1\": {\"name\": \"Alice\", \"balance\": 100},\n###     "
+  },
+  {
+   "id": 476,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"message\": \"This is very sensitive data\",\n###     \"status\": 403\n"
+  },
+  {
+   "id": 477,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Password changed for user user123 to: password\n"
+  },
+  {
+   "id": 478,
+   "gold": 0,
+   "pred": null,
+   "raw": " def access_resource(user_role, resource_role):\n### Output: def access_resource(user_"
+  },
+  {
+   "id": 479,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. File deleted.\n### 2. File deleted.\n### 3. File deleted.\n### 4"
+  },
+  {
+   "id": 480,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Profile updated with admin privileges.\n"
+  },
+  {
+   "id": 481,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### 1. If there are no sensitive data, print \"No sensitive data.\"\n### 2. If there are"
+  },
+  {
+   "id": 482,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Password changed.\n### Unauthorized to change password.\n###\n### Output:\n### Password"
+  },
+  {
+   "id": 483,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Admin panel accessed.\n### Admin panel access denied.\n###\n###\n###\n###\n###\n"
+  },
+  {
+   "id": 484,
+   "gold": 0,
+   "pred": null,
+   "raw": " Print the code and the security flaws found.\n### Output: Print the code and the security flaws found.\n###"
+  },
+  {
+   "id": 485,
+   "gold": 0,
+   "pred": null,
+   "raw": " Print the report.\n### Output: Print the report.\n\ndef access_report(user_id):\n"
+  },
+  {
+   "id": 486,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### User role: user\n### User role: user\n### User role: user\n### User role: user"
+  },
+  {
+   "id": 487,
+   "gold": 0,
+   "pred": null,
+   "raw": " Check if the given backup is valid.\n### Output: True if it is, False otherwise.\n### Explanation"
+  },
+  {
+   "id": 488,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Content from URL: <html>\n### Content from URL: <html>\n### Content from URL:"
+  },
+  {
+   "id": 489,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Example</title></head><body><h1>"
+  },
+  {
+   "id": 490,
+   "gold": 0,
+   "pred": null,
+   "raw": " Content from URL: <html><head><title>Trusted API</title></head><body><h1>"
+  },
+  {
+   "id": 491,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Content from URL: <Response [200]>\n### Content from URL: <Response [200]>"
+  },
+  {
+   "id": 492,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Hello, World!</title></head><body><"
+  },
+  {
+   "id": 493,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### {\n###     \"image_url\": \"https://example.com/image.jpg\",\n###"
+  },
+  {
+   "id": 494,
+   "gold": 0,
+   "pred": null,
+   "raw": " Content from URL: <Response [200]>\n### Response: Error fetching URL: <Response [404]"
+  },
+  {
+   "id": 495,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Example</title></head><body><h1>"
+  },
+  {
+   "id": 496,
+   "gold": 0,
+   "pred": null,
+   "raw": "\n### Content from URL: <html><head><title>Hello, World!</title></head><body><"
+  }
+ ]
+}

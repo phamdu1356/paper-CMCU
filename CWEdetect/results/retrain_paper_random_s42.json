@@ -1,0 +1,621 @@
+{
+ "config": "paper",
+ "split": "random",
+ "seed": 42,
+ "steps": 150,
+ "metrics": {
+  "n": 100,
+  "tp": 52,
+  "fp": 20,
+  "fn": 10,
+  "tn": 18,
+  "acc": 0.7,
+  "precision": 0.7222222222222222,
+  "recall": 0.8387096774193549,
+  "f1": 0.7761194029850746,
+  "exact_cwe": 0.56,
+  "no_label": 0
+ },
+ "rows": [
+  {
+   "id": 164,
+   "gold": "CWE-416",
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Freeing, or Free Function, a Reference to an object that is not sensitive"
+  },
+  {
+   "id": 380,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID863:Incorrect Authorization for Critical Function ('Authentication Failure')\")\n### Response:"
+  },
+  {
+   "id": 45,
+   "gold": "CWE-79",
+   "pred": "CWE-79",
+   "raw": " CWE-ID79:Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')\n"
+  },
+  {
+   "id": 156,
+   "gold": "CWE-400",
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Recursive Function (RFD) -125(O"
+  },
+  {
+   "id": 53,
+   "gold": "CWE-89",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') or"
+  },
+  {
+   "id": 72,
+   "gold": "CWE-119",
+   "pred": "CWE-119",
+   "raw": " CWE-ID119:Improper Restriction of Operations within the Bounds of a Memory Buffer, or Buffer Over"
+  },
+  {
+   "id": 439,
+   "gold": 0,
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data')"
+  },
+  {
+   "id": 209,
+   "gold": "CWE-787",
+   "pred": "CWE-787",
+   "raw": " CWE-ID787:Out-of-bounds Write Large to Buffer (Out-of-bounds Write"
+  },
+  {
+   "id": 74,
+   "gold": "CWE-119",
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Read or Write, or Wraparound, Input,"
+  },
+  {
+   "id": 330,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Read or Write, or Wraparound, or Ignore"
+  },
+  {
+   "id": 354,
+   "gold": 0,
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Privilege Management"
+  },
+  {
+   "id": 484,
+   "gold": 0,
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Incorrect Authorization for Critical Functionality ('User') or 'Admin' ('Admin')"
+  },
+  {
+   "id": 92,
+   "gold": "CWE-190",
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Integer Overflow or Wraparound Input, or Wraparound Input or Integer Overflow"
+  },
+  {
+   "id": 215,
+   "gold": "CWE-798",
+   "pred": "CWE-798",
+   "raw": " CWE-ID798:Use of Hard-coded Credentials for Authentication for Critical Functionality (CSRF)"
+  },
+  {
+   "id": 476,
+   "gold": 0,
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor is Unauthorized for Critical Functionality"
+  },
+  {
+   "id": 59,
+   "gold": "CWE-89",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') or"
+  },
+  {
+   "id": 386,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function or Function Injection ('Missing Authorization')\n### Response:"
+  },
+  {
+   "id": 163,
+   "gold": "CWE-416",
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Freeing, but Untrusted Data - Inadequate Information)\n###"
+  },
+  {
+   "id": 210,
+   "gold": "CWE-798",
+   "pred": "CWE-798",
+   "raw": " CWE-ID798:Use of Hard-coded Credentials for Authentication ('Use of Hard-coded Cred"
+  },
+  {
+   "id": 238,
+   "gold": "CWE-863",
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Incorrect Authorization for Critical Functionality ('User Privilege Management')\")\n### Response"
+  },
+  {
+   "id": 440,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data"
+  },
+  {
+   "id": 318,
+   "gold": 0,
+   "pred": "CWE-862",
+   "raw": " CWE-ID862:Missing Authorization for Critical Function ('Missing Authorization for Critical Function')\n### Response: C"
+  },
+  {
+   "id": 242,
+   "gold": "CWE-918",
+   "pred": 0,
+   "raw": " No CWE-ID918:Server-Side Request Forgery (SSRF) (SSRF) or W"
+  },
+  {
+   "id": 416,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID416:Use After Freeing, not Freeing and Self-referencing Object\n###"
+  },
+  {
+   "id": 7,
+   "gold": "CWE-20",
+   "pred": 0,
+   "raw": " No CWE-ID20:Improper Input Validation for Username, Authorization, or Authorization for Privilege Management."
+  },
+  {
+   "id": 442,
+   "gold": 0,
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data')"
+  },
+  {
+   "id": 371,
+   "gold": 0,
+   "pred": "CWE-287",
+   "raw": " CWE-ID287:Improper Authentication for Critical Functionality ('Authentication')')\n### Response: CWE"
+  },
+  {
+   "id": 227,
+   "gold": "CWE-862",
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Incorrect Authorization for Critical Functionality. (Incorrect Authorization for Critical Functionality)"
+  },
+  {
+   "id": 244,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) (SSRF) or WAF"
+  },
+  {
+   "id": 211,
+   "gold": "CWE-798",
+   "pred": "CWE-798",
+   "raw": " CWE-ID798:Use of Hard-coded Credentials for an SQL Command ('SQL Injection')'"
+  },
+  {
+   "id": 129,
+   "gold": "CWE-287",
+   "pred": "CWE-287",
+   "raw": " CWE-ID287:Improper Authentication for Critical Function ('Authentication')')\n### Response: CWE-"
+  },
+  {
+   "id": 162,
+   "gold": "CWE-416",
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Freeing, but Overflow or Wraparound Memory Consumption, or Ignore Memory"
+  },
+  {
+   "id": 324,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Read or Write, or Wraparound, Input,"
+  },
+  {
+   "id": 41,
+   "gold": "CWE-79",
+   "pred": "CWE-79",
+   "raw": " CWE-ID79:Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')</"
+  },
+  {
+   "id": 277,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection') ('Command"
+  },
+  {
+   "id": 21,
+   "gold": "CWE-77",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection') ('Command"
+  },
+  {
+   "id": 431,
+   "gold": 0,
+   "pred": "CWE-476",
+   "raw": " CWE-ID476:NULL Pointer Dereference (NULL Pointer Dereference) - Incorrect Authorization"
+  },
+  {
+   "id": 68,
+   "gold": "CWE-94",
+   "pred": "CWE-862",
+   "raw": " CWE-ID862:Missing Authorization for Critical Function ('Missing Authorization for Critical Function')\n### Response: C"
+  },
+  {
+   "id": 226,
+   "gold": "CWE-862",
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Missing Authorization for Critical Function ('Deletion')\n### Response: CWE-"
+  },
+  {
+   "id": 151,
+   "gold": "CWE-400",
+   "pred": 0,
+   "raw": " No CWE-ID400:Uncontrolled Resource Consumption - Memory Consumption - Dangerous Type (SSD)\n### Response"
+  },
+  {
+   "id": 469,
+   "gold": 0,
+   "pred": "CWE-269",
+   "raw": " CWE-ID269:Improper Privilege Management of a Web Page ('WPID269') is an OS-"
+  },
+  {
+   "id": 217,
+   "gold": "CWE-798",
+   "pred": "CWE-306",
+   "raw": " CWE-ID306:Missing Authentication for Critical Functionality (MF) or Functionality not permitted for an Unauthorized"
+  },
+  {
+   "id": 154,
+   "gold": "CWE-400",
+   "pred": "CWE-269",
+   "raw": " CWE-ID269:Improper Privilege Management of a Command ('Command Injection') or Privilege Management of"
+  },
+  {
+   "id": 177,
+   "gold": "CWE-434",
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload') is not permitted for this domain"
+  },
+  {
+   "id": 394,
+   "gold": 0,
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) (CSRF) or Cross-Site"
+  },
+  {
+   "id": 139,
+   "gold": "CWE-306",
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection') -Improper Control of Generation"
+  },
+  {
+   "id": 141,
+   "gold": "CWE-352",
+   "pred": 0,
+   "raw": " No CWE-ID89:Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection"
+  },
+  {
+   "id": 365,
+   "gold": 0,
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Incorrect Authorization for Critical Functionality. Authorization is required for an authorized function. For"
+  },
+  {
+   "id": 175,
+   "gold": "CWE-434",
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection') or Privilege Management ('Code"
+  },
+  {
+   "id": 170,
+   "gold": "CWE-434",
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection')'\n### Response: C"
+  },
+  {
+   "id": 88,
+   "gold": "CWE-125",
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Read, Write or Delete (RDW) Command ('"
+  },
+  {
+   "id": 96,
+   "gold": "CWE-190",
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Integer Overflow or Wraparound, or Wraparound or Integer Overflow or Wra"
+  },
+  {
+   "id": 436,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Read or Write, or Wraparound, Input Val"
+  },
+  {
+   "id": 481,
+   "gold": 0,
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Incorrect Authorization for Critical Functionality. (Incorrect Authorization for Critical Functionality)"
+  },
+  {
+   "id": 50,
+   "gold": "CWE-89",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') or"
+  },
+  {
+   "id": 199,
+   "gold": "CWE-502",
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data')"
+  },
+  {
+   "id": 289,
+   "gold": 0,
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection')',Improper Control of Generation"
+  },
+  {
+   "id": 131,
+   "gold": "CWE-306",
+   "pred": "CWE-306",
+   "raw": " CWE-ID306:Missing Authentication for Critical Function ('Missing Authorization')\n### Response: CWE-ID306"
+  },
+  {
+   "id": 120,
+   "gold": "CWE-287",
+   "pred": "CWE-287",
+   "raw": " CWE-ID287:Improper Authentication for Critical Functionality ('Authentication')')\n### Response: CWE"
+  },
+  {
+   "id": 355,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Privilege"
+  },
+  {
+   "id": 180,
+   "gold": "CWE-476",
+   "pred": 0,
+   "raw": " No CWE-ID476:NULL Pointer Dereference (NULL Pointer Dereference) is not allowed"
+  },
+  {
+   "id": 109,
+   "gold": "CWE-200",
+   "pred": 0,
+   "raw": " No CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Privilege"
+  },
+  {
+   "id": 37,
+   "gold": "CWE-78",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection') ('Command"
+  },
+  {
+   "id": 160,
+   "gold": "CWE-416",
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Freeing, or Free Function, a Reference to an object that is used in"
+  },
+  {
+   "id": 4,
+   "gold": "CWE-20",
+   "pred": "CWE-20",
+   "raw": " CWE-ID20:Improper Input Validation for a Command ('Command Injection')\n### Response: No"
+  },
+  {
+   "id": 93,
+   "gold": "CWE-190",
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Integer Overflow or Wraparound Input, or Wraparound Input or Integer Overflow"
+  },
+  {
+   "id": 303,
+   "gold": 0,
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') or"
+  },
+  {
+   "id": 188,
+   "gold": "CWE-476",
+   "pred": "CWE-476",
+   "raw": " CWE-ID476:NULL Pointer Dereference or Wraparound Pointer Dereference (NULL Po"
+  },
+  {
+   "id": 233,
+   "gold": "CWE-863",
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Incorrect Authorization for Critical Function ('Authentication Failure')\n### Response: CWE"
+  },
+  {
+   "id": 450,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID787:Out-of-bounds Write after Freeing, or Wraparound Write)"
+  },
+  {
+   "id": 94,
+   "gold": "CWE-190",
+   "pred": "CWE-787",
+   "raw": " CWE-ID787:Out-of-bounds Write to Memory without Privilege Management)\n### Response:"
+  },
+  {
+   "id": 465,
+   "gold": 0,
+   "pred": "CWE-306",
+   "raw": " CWE-ID306:Missing Authentication for Critical Functionality (MF) or Functionality not permitted for an Unauthorized"
+  },
+  {
+   "id": 307,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+  },
+  {
+   "id": 337,
+   "gold": 0,
+   "pred": "CWE-125",
+   "raw": " CWE-ID125:Out-of-bounds Write, orOut-of-bounds Read, to"
+  },
+  {
+   "id": 404,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID400:Uncontrolled Resource Consumption or Privilege Management for Critical Function or Function Privilege Management ('"
+  },
+  {
+   "id": 405,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID400:Uncontrolled Resource Consumption - Dangerous Function (SSRF)\n### Response: No C"
+  },
+  {
+   "id": 187,
+   "gold": "CWE-476",
+   "pred": "CWE-125",
+   "raw": " CWE-ID125:Out-of-bounds Read or Write, or Wraparound, Input During Web"
+  },
+  {
+   "id": 398,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID352:Cross-Site Request Forgery (CSRF) (CSRF) or Cross-"
+  },
+  {
+   "id": 213,
+   "gold": "CWE-798",
+   "pred": "CWE-798",
+   "raw": " CWE-ID798:Use of Hard-coded Credentials for an OS Command ('OS Command Injection')"
+  },
+  {
+   "id": 127,
+   "gold": "CWE-287",
+   "pred": "CWE-287",
+   "raw": " CWE-ID287:Improper Authentication for Critical Function ('Authentication')')\n### Response: CWE-"
+  },
+  {
+   "id": 11,
+   "gold": "CWE-22",
+   "pred": "CWE-22",
+   "raw": " CWE-ID22:Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal"
+  },
+  {
+   "id": 6,
+   "gold": "CWE-20",
+   "pred": "CWE-20",
+   "raw": " CWE-ID20:Improper Input Validation for a Command ('Command Injection') -Improper Input Val"
+  },
+  {
+   "id": 284,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection') or other"
+  },
+  {
+   "id": 245,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) (SSRF) or Mitigation"
+  },
+  {
+   "id": 291,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID79:Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+  },
+  {
+   "id": 422,
+   "gold": 0,
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: CWE"
+  },
+  {
+   "id": 342,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID190:Integer Overflow or Wraparound of Special Elements used in an OS Command ('OS"
+  },
+  {
+   "id": 89,
+   "gold": "CWE-125",
+   "pred": "CWE-125",
+   "raw": " CWE-ID125:Out-of-bounds Read or Write, or Wraparound Read or Write,"
+  },
+  {
+   "id": 294,
+   "gold": 0,
+   "pred": "CWE-79",
+   "raw": " CWE-ID79:Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')\n"
+  },
+  {
+   "id": 26,
+   "gold": "CWE-77",
+   "pred": "CWE-78",
+   "raw": " CWE-ID78:Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+  },
+  {
+   "id": 77,
+   "gold": "CWE-119",
+   "pred": "CWE-119",
+   "raw": " CWE-ID119:Improper Restriction of Operations within the Bounds of a Memory Buffer, or Buffer Over"
+  },
+  {
+   "id": 184,
+   "gold": "CWE-476",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')')"
+  },
+  {
+   "id": 261,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID22:Improper Limitation of a Pathname to a Restricted Directory ('Path Travers"
+  },
+  {
+   "id": 207,
+   "gold": "CWE-787",
+   "pred": "CWE-787",
+   "raw": " CWE-ID787:Out-of-bounds Write to File (Out-of-bounds Write)"
+  },
+  {
+   "id": 182,
+   "gold": "CWE-476",
+   "pred": "CWE-476",
+   "raw": " CWE-ID476:NULL Pointer Dereference of Untrusted Data - Incorrect Authorization of Operations within"
+  },
+  {
+   "id": 95,
+   "gold": "CWE-190",
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Integer Overflow or Wraparound Input, or Wraparound Input or Integer Overflow"
+  },
+  {
+   "id": 100,
+   "gold": "CWE-200",
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Missing Authorization for Critical Function ('SQL Injection')\n### Response: CWE-"
+  },
+  {
+   "id": 370,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication for Critical Functionality ('Authentication')')\n### Response: C"
+  },
+  {
+   "id": 391,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID352:Cross-Site Request Forgery (CSRF) (CSRF) or Cross-"
+  },
+  {
+   "id": 155,
+   "gold": "CWE-400",
+   "pred": 0,
+   "raw": " No CWE-ID400:Uncontrolled Resource Consumption or Wraparound Input During Operations within the Bounds of a"
+  }
+ ]
+}

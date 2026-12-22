@@ -1,0 +1,18 @@
+{
+ "CVE-2025-62703": "duyệt tay: bản vá chỉ thêm dòng log cảnh báo, không sửa lỗi",
+ "CVE-2025-62593": "duyệt tay: thực chất là DNS rebinding/CSRF, không thuộc 7 nhóm",
+ "CVE-2025-67747": "duyệt tay: lỗi thiếu mục trong danh sách chặn của công cụ quét, đoạn code không có thao tác nguy hiểm",
+ "CVE-2025-71321": "duyệt tay: lỗi thiếu mục trong danh sách chặn của công cụ quét, đoạn code không có thao tác nguy hiểm",
+ "CVE-2026-22606": "duyệt tay: lỗi thiếu mục trong danh sách chặn của công cụ quét, đoạn code không có thao tác nguy hiểm",
+ "CVE-2026-12565": "duyệt tay: đoạn được sửa (giới hạn dung lượng, unpickler) không phải lỗi path traversal được mô tả",
+ "CVE-2026-44727": "duyệt tay: đoạn được sửa chỉ là khai báo cấu hình",
+ "CVE-2026-59153": "duyệt tay: diff chỉ đổi tên biến",
+ "CVE-2026-55786": "duyệt tay: thực chất là thiếu xác thực",
+ "CVE-2026-59216": "duyệt tay: thực chất là thiếu kiểm tra quyền sở hữu phiên",
+ "CVE-2025-59953": "duyệt tay: bản vá chỉ đổi địa chỉ lắng nghe, thao tác giải tuần tự nằm ở chỗ khác",
+ "CVE-2026-107377": "duyệt tay: cùng dự án với 2 CVE khác (repo đổi tên), vượt giới hạn 2 CVE mỗi dự án",
+ "CVE-2026-113722": "duyệt tay: đoạn được sửa không chứa thao tác gây lỗi",
+ "CVE-2025-55201": "cùng hàm Worker.jinja_env với CVE-2025-55214 (vá sau)",
+ "CVE-2026-41205": "cùng hàm Template.__init__ với CVE-2026-44307 (vá sau)",
+ "CVE-2026-62675": "cùng hàm validate_agent_bundle với CVE-2026-62677 (vá sau)"
+}

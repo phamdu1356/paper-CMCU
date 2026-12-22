@@ -1,0 +1,621 @@
+{
+ "config": "paper",
+ "split": "cluster",
+ "seed": 2,
+ "steps": 150,
+ "metrics": {
+  "n": 100,
+  "tp": 44,
+  "fp": 26,
+  "fn": 8,
+  "tn": 22,
+  "acc": 0.66,
+  "precision": 0.6285714285714286,
+  "recall": 0.8461538461538461,
+  "f1": 0.721311475409836,
+  "exact_cwe": 0.44,
+  "no_label": 0
+ },
+ "rows": [
+  {
+   "id": 295,
+   "gold": 0,
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 299,
+   "gold": 0,
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 296,
+   "gold": 0,
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 48,
+   "gold": "CWE-79",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 292,
+   "gold": 0,
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 293,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution"
+  },
+  {
+   "id": 45,
+   "gold": "CWE-79",
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 40,
+   "gold": "CWE-79",
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 291,
+   "gold": 0,
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 298,
+   "gold": 0,
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 44,
+   "gold": "CWE-79",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 41,
+   "gold": "CWE-79",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 49,
+   "gold": "CWE-79",
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 47,
+   "gold": "CWE-79",
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 42,
+   "gold": "CWE-79",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 294,
+   "gold": 0,
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 290,
+   "gold": 0,
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 297,
+   "gold": 0,
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No C"
+  },
+  {
+   "id": 43,
+   "gold": "CWE-79",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 46,
+   "gold": "CWE-79",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 7,
+   "gold": "CWE-20",
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function (SQL Injection)\n### Response: No CWE"
+  },
+  {
+   "id": 257,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function (SQL Injection)\n### Response: No CWE"
+  },
+  {
+   "id": 330,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds ReadIndexError:Index out of bounds\n### Response"
+  },
+  {
+   "id": 63,
+   "gold": "CWE-94",
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection')\n### Response: No C"
+  },
+  {
+   "id": 89,
+   "gold": "CWE-125",
+   "pred": "CWE-125",
+   "raw": " CWE-ID125:Out-of-bounds ReadIndexError:Index out of bounds\n### Response:"
+  },
+  {
+   "id": 430,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID502:Use of Hard-coded Credentials with an Unauthorized Actor (Unauthor"
+  },
+  {
+   "id": 180,
+   "gold": "CWE-476",
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Use of Hard-coded Credentials with an Unauthorized Actor (Unauthorized"
+  },
+  {
+   "id": 110,
+   "gold": "CWE-269",
+   "pred": "CWE-269",
+   "raw": " CWE-ID269:Improper Privilege Management of an OS Command ('OS Command Injection')\n### Response"
+  },
+  {
+   "id": 99,
+   "gold": "CWE-190",
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Integer Overflow or Wraparound Input - No CWE-ID190:Integer Over"
+  },
+  {
+   "id": 95,
+   "gold": "CWE-190",
+   "pred": 0,
+   "raw": " No CWE-ID190:Integer Overflow or Wraparound Control of Generation of Code ('Code Injection')"
+  },
+  {
+   "id": 490,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code In"
+  },
+  {
+   "id": 489,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code In"
+  },
+  {
+   "id": 62,
+   "gold": "CWE-94",
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection')\n### Response: No C"
+  },
+  {
+   "id": 487,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Functionality (SQL Injection)\n### Response: No C"
+  },
+  {
+   "id": 226,
+   "gold": "CWE-862",
+   "pred": "CWE-862",
+   "raw": " CWE-ID862:Missing Authorization for Critical Function: DeleteFile\n### Response: No CWE-ID"
+  },
+  {
+   "id": 410,
+   "gold": 0,
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Free Free Resource Consumption (RFEC)\n### Response: CWE-ID"
+  },
+  {
+   "id": 415,
+   "gold": 0,
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Free Memory Free (Runtime Control)\n### Response: CWE-ID416"
+  },
+  {
+   "id": 160,
+   "gold": "CWE-416",
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Free Freeze - Freezing objects may cause errors or bugs\n### Response:"
+  },
+  {
+   "id": 420,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No"
+  },
+  {
+   "id": 439,
+   "gold": 0,
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data with"
+  },
+  {
+   "id": 190,
+   "gold": "CWE-502",
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data with"
+  },
+  {
+   "id": 33,
+   "gold": "CWE-78",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 283,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 60,
+   "gold": "CWE-94",
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection')\n### Response: No C"
+  },
+  {
+   "id": 279,
+   "gold": 0,
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Missing Authorization for Critical Function ('Authentication Required')\n### Response: No CWE"
+  },
+  {
+   "id": 270,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 21,
+   "gold": "CWE-77",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 31,
+   "gold": "CWE-78",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 1,
+   "gold": "CWE-20",
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection')\n### Response: CWE"
+  },
+  {
+   "id": 275,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 280,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 37,
+   "gold": "CWE-78",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Injection of Special Elements used"
+  },
+  {
+   "id": 282,
+   "gold": 0,
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection')\n### Response: CWE"
+  },
+  {
+   "id": 29,
+   "gold": "CWE-77",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Injection of Special Elements used"
+  },
+  {
+   "id": 287,
+   "gold": 0,
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Injection of Special Elements used"
+  },
+  {
+   "id": 310,
+   "gold": 0,
+   "pred": "CWE-94",
+   "raw": " CWE-ID94:Improper Control of Generation of Code ('Code Injection')\n### Response: No C"
+  },
+  {
+   "id": 237,
+   "gold": "CWE-863",
+   "pred": "CWE-863",
+   "raw": " CWE-ID863:Incorrect Authorization of an Unauthorized Actor:Use of Hard-coded Credentials"
+  },
+  {
+   "id": 429,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Type Injection')\n### Response"
+  },
+  {
+   "id": 112,
+   "gold": "CWE-269",
+   "pred": "CWE-22",
+   "raw": " CWE-ID22:Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal"
+  },
+  {
+   "id": 362,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID22:Improper Limitation of a Pathname to a Restricted Directory ('Path Travers"
+  },
+  {
+   "id": 384,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function ('Calculation')\n### Response: No CWE-"
+  },
+  {
+   "id": 246,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Injection"
+  },
+  {
+   "id": 92,
+   "gold": "CWE-190",
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Integer Overflow or Wraparound Control (OWNC)\n### Response: No C"
+  },
+  {
+   "id": 372,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Command Injection')')\n### Response: No"
+  },
+  {
+   "id": 64,
+   "gold": "CWE-94",
+   "pred": 0,
+   "raw": " No CWE-ID94:Improper Control of Generation of Code ('Code Injection')\n### Response: C"
+  },
+  {
+   "id": 392,
+   "gold": 0,
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) - Part 2:Exposure of Sens"
+  },
+  {
+   "id": 141,
+   "gold": "CWE-352",
+   "pred": 0,
+   "raw": " No CWE-ID352:Cross-Site Request Forgery (CSRF) - CSRF Token Validation ("
+  },
+  {
+   "id": 391,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID352:Cross-Site Request Forgery (CSRF) - Forgery Detection (CSRF"
+  },
+  {
+   "id": 398,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID918:Server-Side Request Forgery (SSRF) - CSRF token validation failed"
+  },
+  {
+   "id": 148,
+   "gold": "CWE-352",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 142,
+   "gold": "CWE-352",
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) - Forgery Detection (CSRF)"
+  },
+  {
+   "id": 425,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Path Traversal')\n###"
+  },
+  {
+   "id": 397,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No"
+  },
+  {
+   "id": 147,
+   "gold": "CWE-352",
+   "pred": 0,
+   "raw": " No CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No"
+  },
+  {
+   "id": 266,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID22:Improper Limitation of a Pathname to a Restricted Directory ('Path Travers"
+  },
+  {
+   "id": 193,
+   "gold": "CWE-502",
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data with"
+  },
+  {
+   "id": 442,
+   "gold": 0,
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data with"
+  },
+  {
+   "id": 405,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID400:Uncontrolled Resource Consumption (CRRC)\n### Response: No CWE-ID"
+  },
+  {
+   "id": 381,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function ('Deletion of Sensitive Information')\n### Response"
+  },
+  {
+   "id": 189,
+   "gold": "CWE-476",
+   "pred": "CWE-434",
+   "raw": " CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: CWE"
+  },
+  {
+   "id": 438,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID434:Unrestricted Upload of File with Dangerous Type ('File Upload')\n### Response: No"
+  },
+  {
+   "id": 203,
+   "gold": "CWE-787",
+   "pred": "CWE-787",
+   "raw": " CWE-ID787:Out-of-bounds Writeback of Data (large buffers)\n### Response:"
+  },
+  {
+   "id": 451,
+   "gold": 0,
+   "pred": "CWE-787",
+   "raw": " CWE-ID787:Out-of-bounds Writeback of Data (overflow)\n### Response:"
+  },
+  {
+   "id": 202,
+   "gold": "CWE-787",
+   "pred": 0,
+   "raw": " No CWE-ID787:Out-of-bounds Write-ahead Pointer Dereference (RWDP"
+  },
+  {
+   "id": 452,
+   "gold": 0,
+   "pred": "CWE-787",
+   "raw": " CWE-ID787:Out-of-bounds Writeback of Data (if Buffer is Full)\n###"
+  },
+  {
+   "id": 201,
+   "gold": "CWE-787",
+   "pred": 0,
+   "raw": " No CWE-ID787:Out-of-bounds Write-Through Write-To Memory Buffer\n### Response"
+  },
+  {
+   "id": 210,
+   "gold": "CWE-798",
+   "pred": "CWE-798",
+   "raw": " CWE-ID798:Use of Hard-coded Credentials ('Use of Hard-coded Credentials')"
+  },
+  {
+   "id": 240,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 241,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 244,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) - Mitigation of Code Execution ("
+  },
+  {
+   "id": 491,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID918:Server-Side Request Forgery (SSRF) - Request Forgery Mechanization"
+  },
+  {
+   "id": 273,
+   "gold": 0,
+   "pred": "CWE-78",
+   "raw": " CWE-ID78:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 239,
+   "gold": "CWE-863",
+   "pred": "CWE-306",
+   "raw": " CWE-ID306:Missing Authentication for Critical Functionality (SQL Injection)\n### Response: CWE-"
+  },
+  {
+   "id": 27,
+   "gold": "CWE-77",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 154,
+   "gold": "CWE-400",
+   "pred": "CWE-400",
+   "raw": " CWE-ID400:Uncontrolled Resource Consumption (CRRC)\n### Response: No CWE-ID400"
+  },
+  {
+   "id": 328,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Read-Nth Element (RNE) access ("
+  },
+  {
+   "id": 78,
+   "gold": "CWE-119",
+   "pred": "CWE-125",
+   "raw": " CWE-ID125:Out-of-bounds ReadNthElement('', 0) access denied for read"
+  },
+  {
+   "id": 8,
+   "gold": "CWE-20",
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Read-Write Limitation of a Memory Buffer)\n"
+  },
+  {
+   "id": 39,
+   "gold": "CWE-78",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+  },
+  {
+   "id": 289,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+  }
+ ]
+}

@@ -1,0 +1,621 @@
+{
+ "config": "paper",
+ "split": "cluster",
+ "seed": 42,
+ "steps": 150,
+ "metrics": {
+  "n": 100,
+  "tp": 44,
+  "fp": 29,
+  "fn": 14,
+  "tn": 13,
+  "acc": 0.57,
+  "precision": 0.6027397260273972,
+  "recall": 0.7586206896551724,
+  "f1": 0.6717557251908397,
+  "exact_cwe": 0.3,
+  "no_label": 0
+ },
+ "rows": [
+  {
+   "id": 164,
+   "gold": "CWE-416",
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Free Memory to Destroy an Unused Memory Reference\n### Response: No CWE"
+  },
+  {
+   "id": 380,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function ('Authentication with Hard-coded Credentials')\n"
+  },
+  {
+   "id": 45,
+   "gold": "CWE-79",
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Privilege Management"
+  },
+  {
+   "id": 41,
+   "gold": "CWE-79",
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -Cross-Site Request Forgery ("
+  },
+  {
+   "id": 291,
+   "gold": 0,
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -Cross-Site Request Forgery ("
+  },
+  {
+   "id": 294,
+   "gold": 0,
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor (SSI)\n### Response"
+  },
+  {
+   "id": 296,
+   "gold": 0,
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -Cross-Site Request Forgery ("
+  },
+  {
+   "id": 297,
+   "gold": 0,
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -CSRF Authentication for an Unauthorized"
+  },
+  {
+   "id": 42,
+   "gold": "CWE-79",
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -CSRF Authentication for an Unauthorized"
+  },
+  {
+   "id": 292,
+   "gold": 0,
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -CSRF Authentication for an Unauthorized"
+  },
+  {
+   "id": 48,
+   "gold": "CWE-79",
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -Cross-Site Request Forgery ("
+  },
+  {
+   "id": 293,
+   "gold": 0,
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -Cross-Site Request Forgery ("
+  },
+  {
+   "id": 43,
+   "gold": "CWE-79",
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -Cross-Site Request Forgery ("
+  },
+  {
+   "id": 46,
+   "gold": "CWE-79",
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -Cross-Site Request Forgery ("
+  },
+  {
+   "id": 298,
+   "gold": 0,
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -Cross-Site Request Forgery ("
+  },
+  {
+   "id": 299,
+   "gold": 0,
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Privilege Management"
+  },
+  {
+   "id": 290,
+   "gold": 0,
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Authorization, Response"
+  },
+  {
+   "id": 295,
+   "gold": 0,
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor (SSI)\n### Response"
+  },
+  {
+   "id": 40,
+   "gold": "CWE-79",
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Authorization, Response"
+  },
+  {
+   "id": 49,
+   "gold": "CWE-79",
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Privilege Management"
+  },
+  {
+   "id": 47,
+   "gold": "CWE-79",
+   "pred": "CWE-352",
+   "raw": " CWE-ID352:Cross-Site Request Forgery (CSRF) -CSRF Authentication for an Unauthorized"
+  },
+  {
+   "id": 44,
+   "gold": "CWE-79",
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor (Unauthorized)\n"
+  },
+  {
+   "id": 156,
+   "gold": "CWE-400",
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Improper Control of Generation of Code ('Code Injection')\n### Response: No C"
+  },
+  {
+   "id": 406,
+   "gold": 0,
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Improper Restriction of Operations within the Bounds of a Memory Buffer (Memory Buffer Over"
+  },
+  {
+   "id": 53,
+   "gold": "CWE-89",
+   "pred": "CWE-306",
+   "raw": " CWE-ID306:Missing Authentication for Critical Function (Unauthorized to modify users)\n### Response:"
+  },
+  {
+   "id": 303,
+   "gold": 0,
+   "pred": "CWE-306",
+   "raw": " CWE-ID306:Missing Authentication for Critical Function (Unauthorized to modify users)\n### Response:"
+  },
+  {
+   "id": 72,
+   "gold": "CWE-119",
+   "pred": 0,
+   "raw": " No CWE-ID119:Improper Restriction of Operations within the Bounds of a Memory Buffer, beyond the"
+  },
+  {
+   "id": 76,
+   "gold": "CWE-119",
+   "pred": 0,
+   "raw": " No CWE-ID119:Improper Restriction of Operations within the Bounds of a Memory Buffer, beyond the"
+  },
+  {
+   "id": 75,
+   "gold": "CWE-119",
+   "pred": 0,
+   "raw": " No CWE-ID119:Improper Restriction of Operations within the Bounds of a Memory Buffer, including Le"
+  },
+  {
+   "id": 70,
+   "gold": "CWE-119",
+   "pred": 0,
+   "raw": " No CWE-ID119:Improper Restriction of Operations within the Bounds of a Memory Buffer, including Read"
+  },
+  {
+   "id": 73,
+   "gold": "CWE-119",
+   "pred": 0,
+   "raw": " No CWE-ID119:Improper Restriction of Operations within the Bounds of a Memory Buffer, including Le"
+  },
+  {
+   "id": 439,
+   "gold": 0,
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data with Dangerous Type ('Deserialization of Untr"
+  },
+  {
+   "id": 190,
+   "gold": "CWE-502",
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data with Dangerous Type ('Deserialization of Untr"
+  },
+  {
+   "id": 209,
+   "gold": "CWE-787",
+   "pred": "CWE-400",
+   "raw": " CWE-ID400:Uncontrolled Resource Consumption (CSRF)\n### Response: No CWE-ID200"
+  },
+  {
+   "id": 458,
+   "gold": 0,
+   "pred": "CWE-400",
+   "raw": " CWE-ID400:Uncontrolled Resource Consumption (CSRF)\n### Response: No CWE-ID200"
+  },
+  {
+   "id": 74,
+   "gold": "CWE-119",
+   "pred": "CWE-125",
+   "raw": " CWE-ID125:Improper Input Validation of a Command ('Command Injection')\n### Response: No"
+  },
+  {
+   "id": 324,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID119:Improper Restriction of Operations within the Bounds of a Memory Buffer, including Le"
+  },
+  {
+   "id": 330,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID125:Out-of-bounds Read, Write, or Index Out-of bounds Read"
+  },
+  {
+   "id": 354,
+   "gold": 0,
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication, Authorization, and"
+  },
+  {
+   "id": 104,
+   "gold": "CWE-200",
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication for Critical Functionality"
+  },
+  {
+   "id": 484,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID269:Improper Privilege Management of a User to a Restricted Group\")\n\nuser"
+  },
+  {
+   "id": 236,
+   "gold": "CWE-863",
+   "pred": "CWE-269",
+   "raw": " CWE-ID269:Improper Privilege Management of an Unauthorized Actor to an Unauthorized Actor (Una"
+  },
+  {
+   "id": 92,
+   "gold": "CWE-190",
+   "pred": "CWE-190",
+   "raw": " CWE-ID190:Integer Overflow or Wraparound of a Value to a Memory Address ('Integer Overflow"
+  },
+  {
+   "id": 215,
+   "gold": "CWE-798",
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor (Unauthorized)\n"
+  },
+  {
+   "id": 463,
+   "gold": 0,
+   "pred": "CWE-200",
+   "raw": " CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor (Unauthorized)\n"
+  },
+  {
+   "id": 476,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID352:Cross-Site Request Forgery (CSRF) -CSRF Authentication for an Un"
+  },
+  {
+   "id": 59,
+   "gold": "CWE-89",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')\n"
+  },
+  {
+   "id": 54,
+   "gold": "CWE-89",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')\n"
+  },
+  {
+   "id": 57,
+   "gold": "CWE-89",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')\n"
+  },
+  {
+   "id": 386,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function ('Authentication with Hard-coded Credentials')\n"
+  },
+  {
+   "id": 163,
+   "gold": "CWE-416",
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Free Memory to Delete an Unused Memory Reference\n### Response: No CWE"
+  },
+  {
+   "id": 210,
+   "gold": "CWE-798",
+   "pred": "CWE-306",
+   "raw": " CWE-ID306:Missing Authentication for Critical Function ('Authentication with a Hard-coded Credentials')\n"
+  },
+  {
+   "id": 238,
+   "gold": "CWE-863",
+   "pred": "CWE-269",
+   "raw": " CWE-ID269:Improper Privilege Management of an Unauthorized Actor to an Unauthorized Actor is Escaped"
+  },
+  {
+   "id": 440,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID502:Deserialization of Untrusted Data with Dangerous Type ('Deserialization of Unt"
+  },
+  {
+   "id": 318,
+   "gold": 0,
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')\n"
+  },
+  {
+   "id": 68,
+   "gold": "CWE-94",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')\n"
+  },
+  {
+   "id": 222,
+   "gold": "CWE-862",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')\n"
+  },
+  {
+   "id": 242,
+   "gold": "CWE-918",
+   "pred": 0,
+   "raw": " No CWE-ID918:Server-Side Request Forgery (SSRF) (SSRF) protection against"
+  },
+  {
+   "id": 416,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID416:Use After Free Memory to Free Memory\n### Response: No CWE-ID416"
+  },
+  {
+   "id": 7,
+   "gold": "CWE-20",
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function ('Authentication with a Hard-coded Credentials')"
+  },
+  {
+   "id": 257,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID306:Missing Authentication for Critical Function ('Authentication with a Hard-coded Credentials')"
+  },
+  {
+   "id": 442,
+   "gold": 0,
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data')"
+  },
+  {
+   "id": 193,
+   "gold": "CWE-502",
+   "pred": "CWE-502",
+   "raw": " CWE-ID502:Deserialization of Untrusted Data ('Deserialization of Untrusted Data with"
+  },
+  {
+   "id": 371,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Authentication') with a Hard-coded Cred"
+  },
+  {
+   "id": 227,
+   "gold": "CWE-862",
+   "pred": "CWE-306",
+   "raw": " CWE-ID306:Missing Authentication for Critical Function ('Authentication with Hard-coded Credentials')\n###"
+  },
+  {
+   "id": 244,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) -Cross-Site Request Forgery"
+  },
+  {
+   "id": 241,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) -Cross-Site Request Forgery"
+  },
+  {
+   "id": 240,
+   "gold": "CWE-918",
+   "pred": "CWE-918",
+   "raw": " CWE-ID918:Server-Side Request Forgery (SSRF) -Cross-Site Request Forgery"
+  },
+  {
+   "id": 491,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID918:Server-Side Request Forgery (SSRF) (SSRF) protection against"
+  },
+  {
+   "id": 211,
+   "gold": "CWE-798",
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')\n"
+  },
+  {
+   "id": 460,
+   "gold": 0,
+   "pred": "CWE-89",
+   "raw": " CWE-ID89:Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')\n"
+  },
+  {
+   "id": 129,
+   "gold": "CWE-287",
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Authentication') with an Unauthorized Actor ('U"
+  },
+  {
+   "id": 120,
+   "gold": "CWE-287",
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Authentication')\n### Response: No CWE"
+  },
+  {
+   "id": 121,
+   "gold": "CWE-287",
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Authentication') with an Unauthorized Actor ('U"
+  },
+  {
+   "id": 123,
+   "gold": "CWE-287",
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Command Injection')\n### Response: No C"
+  },
+  {
+   "id": 122,
+   "gold": "CWE-287",
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Authentication') with an Unauthorized Actor ('U"
+  },
+  {
+   "id": 126,
+   "gold": "CWE-287",
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Authentication') with an Unauthorized Actor ('U"
+  },
+  {
+   "id": 373,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a Command ('Authentication') with an Unauthorized Actor ('U"
+  },
+  {
+   "id": 125,
+   "gold": "CWE-287",
+   "pred": 0,
+   "raw": " No CWE-ID287:Improper Authentication of a URL ('Authentication of a URL with a CSRF Token"
+  },
+  {
+   "id": 162,
+   "gold": "CWE-416",
+   "pred": "CWE-416",
+   "raw": " CWE-ID416:Use After Free Memory to Delete an Unused Memory Reference\n### Response: No CWE"
+  },
+  {
+   "id": 277,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 21,
+   "gold": "CWE-77",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 37,
+   "gold": "CWE-78",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 31,
+   "gold": "CWE-78",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 280,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')',\n"
+  },
+  {
+   "id": 60,
+   "gold": "CWE-94",
+   "pred": "CWE-78",
+   "raw": " CWE-ID78:Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+  },
+  {
+   "id": 310,
+   "gold": 0,
+   "pred": "CWE-78",
+   "raw": " CWE-ID78:Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+  },
+  {
+   "id": 29,
+   "gold": "CWE-77",
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 1,
+   "gold": "CWE-20",
+   "pred": "CWE-78",
+   "raw": " CWE-ID78:Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+  },
+  {
+   "id": 283,
+   "gold": 0,
+   "pred": "CWE-78",
+   "raw": " CWE-ID78:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 270,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')',\n"
+  },
+  {
+   "id": 275,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 33,
+   "gold": "CWE-78",
+   "pred": "CWE-78",
+   "raw": " CWE-ID78:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 282,
+   "gold": 0,
+   "pred": "CWE-78",
+   "raw": " CWE-ID78:Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+  },
+  {
+   "id": 287,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 279,
+   "gold": 0,
+   "pred": "CWE-77",
+   "raw": " CWE-ID77:Improper Neutralization of Special Elements used in a Command ('Command Injection')\n###"
+  },
+  {
+   "id": 431,
+   "gold": 0,
+   "pred": "CWE-476",
+   "raw": " CWE-ID476:NULL Pointer Dereference (NULL Pointer Dereference)\n### Response:"
+  },
+  {
+   "id": 181,
+   "gold": "CWE-476",
+   "pred": "CWE-476",
+   "raw": " CWE-ID476:NULL Pointer Dereference (NULL Pointer Dereference)\n### Response:"
+  },
+  {
+   "id": 226,
+   "gold": "CWE-862",
+   "pred": "CWE-269",
+   "raw": " CWE-ID269:Improper Privilege Management of a File to Delete (File Deletion)\n###"
+  },
+  {
+   "id": 469,
+   "gold": 0,
+   "pred": 0,
+   "raw": " No CWE-ID200:Exposure of Sensitive Information to an Unauthorized Actor, including Authentication.\n###"
+  }
+ ]
+}

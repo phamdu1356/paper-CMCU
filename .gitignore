@@ -4,6 +4,8 @@
 !/LICENSE
 !/README.md
 !/colab_job.sh
+!/compare_models.py
+!/comparison_*.json
 
 # ---------- Bài 1: PySASTBench / LLMScanner ----------
 !/PySASTBench/
@@ -48,3 +50,12 @@ __pycache__/
 *.bin
 *.pt
 *.pth
+
+!/VUDENC/
+/VUDENC/upstream/
+/VUDENC/work/
+/VUDENC/w2v/
+!/CWEdetect/
+!/NewDataset/
+/NewDataset/work/
+!/logs/

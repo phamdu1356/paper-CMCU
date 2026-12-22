@@ -106,6 +106,20 @@ def evaluate(model, ds, device, num_labels):
     return r
 
 
+def predict_pysast(model, path, device):
+    """Dự đoán thô từng câu lệnh trên PySASTBench (file do convert_pysastbench.py tạo)."""
+    model.eval()
+    out = []
+    with torch.no_grad(), torch.autocast("cuda", dtype=torch.bfloat16):
+        for r in json.load(open(path)):
+            fs = []
+            for f in r["functions"]:
+                p = model(f["lines"][:1024], device).float().softmax(-1).cpu().numpy()
+                fs.append({"name": f["name"], "pred": p.argmax(-1).tolist(), "p_vul": [round(float(1 - x[0]), 5) for x in p]})
+            out.append({"cve": r["cve"], "kind": r["kind"], "functions": fs})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", choices=list(HF), required=True)
@@ -115,6 +129,7 @@ def main():
     ap.add_argument("--layers", type=int, default=3)
     ap.add_argument("--max_hours", type=float, default=99.0, help="dừng sau số giờ này (an toàn chi phí)")
     ap.add_argument("--out", default="out")
+    ap.add_argument("--pysast_json", default=None, help="DetectVul/data/pysastbench_statements.json")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--limit", type=int, default=0, help="chạy thử: chỉ dùng N mẫu mỗi split")
     a = ap.parse_args()
@@ -177,7 +192,11 @@ def main():
     last_test = evaluate(model, test, device, num_labels)
     model.load_state_dict(best_state)
     best_test = evaluate(model, test, device, num_labels)
-    torch.save(best_state, os.path.join(a.out, f"detectvul_{a.dataset}_best.pt"))
+    torch.save({k: t.half() if t.is_floating_point() else t for k, t in best_state.items()},
+               os.path.join(a.out, f"detectvul_{a.dataset}_best.pt"))
+    if a.pysast_json:
+        with open(os.path.join(a.out, f"pysastbench_pred_detectvul_{a.dataset}.json"), "w") as f:
+            json.dump(predict_pysast(model, a.pysast_json, device), f)
     result = {
         "paper": "DetectVul: A statement-level code vulnerability detection for Python (FGCS 2025)",
         "dataset": HF[a.dataset], "encoder": ENCODER, "layers": a.layers, "lr": a.lr, "accum": a.accum,

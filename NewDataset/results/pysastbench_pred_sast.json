@@ -1,0 +1,1474 @@
+[
+{
+"cve": "CVE-2021-3148",
+"kind": "vul",
+"bandit": [
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-41334",
+"kind": "vul",
+"bandit": [
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-41334",
+"kind": "fix",
+"bandit": [
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-27763",
+"kind": "vul",
+"bandit": [
+"B605"
+],
+"semgrep": [
+"dangerous-subprocess-use-tainted-env-args"
+]
+},
+{
+"cve": "CVE-2024-32025",
+"kind": "vul",
+"bandit": [
+"B602"
+],
+"semgrep": [
+"subprocess-shell-true"
+]
+},
+{
+"cve": "CVE-2024-32025",
+"kind": "fix",
+"bandit": [
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-32026",
+"kind": "vul",
+"bandit": [
+"B602"
+],
+"semgrep": [
+"subprocess-shell-true"
+]
+},
+{
+"cve": "CVE-2024-32026",
+"kind": "fix",
+"bandit": [
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-32027",
+"kind": "vul",
+"bandit": [
+"B602",
+"B602"
+],
+"semgrep": [
+"subprocess-shell-true",
+"subprocess-shell-true"
+]
+},
+{
+"cve": "CVE-2024-32027",
+"kind": "fix",
+"bandit": [
+"B603",
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-37061",
+"kind": "vul",
+"bandit": [
+"B607",
+"B603",
+"B607",
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-6345",
+"kind": "vul",
+"bandit": [
+"B605",
+"B605"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2012-4406",
+"kind": "vul",
+"bandit": [
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2012-4406",
+"kind": "fix",
+"bandit": [
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2017-10803",
+"kind": "vul",
+"bandit": [
+"B608",
+"B311",
+"B608"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2017-10803",
+"kind": "fix",
+"bandit": [
+"B608",
+"B311",
+"B608"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2021-39207",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-39207",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-50943",
+"kind": "vul",
+"bandit": [
+"B301",
+"B301"
+],
+"semgrep": [
+"avoid-pickle",
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2023-50943",
+"kind": "fix",
+"bandit": [
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2023-6730",
+"kind": "vul",
+"bandit": [
+"B107",
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2023-6730",
+"kind": "fix",
+"bandit": [
+"B107",
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2023-7018",
+"kind": "vul",
+"bandit": [
+"B107",
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2023-7018",
+"kind": "fix",
+"bandit": [
+"B107",
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2024-3568",
+"kind": "vul",
+"bandit": [
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2024-37058",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-37059",
+"kind": "vul",
+"bandit": [
+"B614",
+"B614"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-37060",
+"kind": "vul",
+"bandit": [
+"B403",
+"B301"
+],
+"semgrep": [
+"avoid-pickle"
+]
+},
+{
+"cve": "CVE-2017-16667",
+"kind": "vul",
+"bandit": [
+"B605"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2017-16667",
+"kind": "fix",
+"bandit": [
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-21386",
+"kind": "vul",
+"bandit": [
+"B605"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-21386",
+"kind": "fix",
+"bandit": [
+"B605"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-31607",
+"kind": "vul",
+"bandit": [
+"B605"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-31607",
+"kind": "fix",
+"bandit": [
+"B607",
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-43857",
+"kind": "vul",
+"bandit": [
+"B604"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-43857",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-24065",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-24065",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-24816",
+"kind": "vul",
+"bandit": [
+"B605",
+"B607",
+"B605",
+"B607",
+"B101",
+"B605"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-24816",
+"kind": "fix",
+"bandit": [
+"B605",
+"B607",
+"B605",
+"B607",
+"B101"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-4033",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-4033",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-40581",
+"kind": "vul",
+"bandit": [
+"B602"
+],
+"semgrep": [
+"subprocess-shell-true"
+]
+},
+{
+"cve": "CVE-2023-40581",
+"kind": "fix",
+"bandit": [
+"B604"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-22423",
+"kind": "vul",
+"bandit": [
+"B604"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2018-1000070",
+"kind": "vul",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2018-1000070",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2018-8097",
+"kind": "vul",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2018-8097",
+"kind": "fix",
+"bandit": [
+"B110",
+"B110"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-25283",
+"kind": "vul",
+"bandit": [
+"B701",
+"B701"
+],
+"semgrep": [
+"missing-autoescape-disabled",
+"missing-autoescape-disabled"
+]
+},
+{
+"cve": "CVE-2021-25283",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-2054",
+"kind": "vul",
+"bandit": [
+"B307",
+"B307",
+"B307"
+],
+"semgrep": [
+"eval-detected",
+"eval-detected",
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2022-2054",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-21797",
+"kind": "vul",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2022-21797",
+"kind": "fix",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2022-45907",
+"kind": "vul",
+"bandit": [
+"B307",
+"B307"
+],
+"semgrep": [
+"eval-detected",
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2022-45907",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-37274",
+"kind": "vul",
+"bandit": [
+"B607",
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-37274",
+"kind": "fix",
+"bandit": [
+"B607",
+"B603"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-38941",
+"kind": "vul",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2023-38941",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-38942",
+"kind": "vul",
+"bandit": [
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B307",
+"B613"
+],
+"semgrep": [
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected",
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2023-38942",
+"kind": "fix",
+"bandit": [
+"B613"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-6709",
+"kind": "vul",
+"bandit": [
+"B701"
+],
+"semgrep": [
+"missing-autoescape-disabled"
+]
+},
+{
+"cve": "CVE-2023-6709",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-6940",
+"kind": "vul",
+"bandit": [
+"B701"
+],
+"semgrep": [
+"missing-autoescape-disabled"
+]
+},
+{
+"cve": "CVE-2023-6940",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-11662",
+"kind": "vul",
+"bandit": [
+"B307",
+"B307"
+],
+"semgrep": [
+"eval-detected",
+"user-eval",
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2024-3098",
+"kind": "vul",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2024-32651",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-32651",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-3271",
+"kind": "vul",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2024-39877",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-39877",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-4181",
+"kind": "vul",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2024-4181",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-41950",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-41950",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5751",
+"kind": "vul",
+"bandit": [
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2024-8374",
+"kind": "vul",
+"bandit": [
+"B110",
+"B307"
+],
+"semgrep": [
+"eval-detected"
+]
+},
+{
+"cve": "CVE-2024-8374",
+"kind": "fix",
+"bandit": [
+"B110"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2016-10516",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2016-10516",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2018-1000559",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2018-1000559",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2018-15634",
+"kind": "vul",
+"bandit": [],
+"semgrep": [
+"raw-html-format"
+]
+},
+{
+"cve": "CVE-2018-15634",
+"kind": "fix",
+"bandit": [],
+"semgrep": [
+"raw-html-format"
+]
+},
+{
+"cve": "CVE-2018-15635",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2018-15635",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2020-11001",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2020-11001",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-25963",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-25963",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-26947",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-24710",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-24710",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-39348",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-39348",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-27494",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-27494",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-28836",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-28836",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-6568",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-6568",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-21520",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-21520",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-27132",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-27133",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-27306",
+"kind": "vul",
+"bandit": [
+"B101"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-27306",
+"kind": "fix",
+"bandit": [
+"B101"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-39863",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-39863",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-41656",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-41656",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-41675",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-41675",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-41810",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-41810",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5711",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5711",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-7008",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-7008",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2017-9416",
+"kind": "vul",
+"bandit": [
+"B110"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2017-9416",
+"kind": "fix",
+"bandit": [
+"B110"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-33203",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-33203",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-34363",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-34363",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-41127",
+"kind": "vul",
+"bandit": [
+"B202"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-41127",
+"kind": "fix",
+"bandit": [
+"B202"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-41185",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-41185",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-43775",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-43775",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-45452",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2021-45452",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-23522",
+"kind": "vul",
+"bandit": [
+"B605"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-35918",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-35918",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-35920",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-30620",
+"kind": "vul",
+"bandit": [
+"B113",
+"B110",
+"B113"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-30620",
+"kind": "fix",
+"bandit": [
+"B113",
+"B110",
+"B113"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-41040",
+"kind": "vul",
+"bandit": [
+"B101"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-41040",
+"kind": "fix",
+"bandit": [
+"B101"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-42819",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-42819",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-50264",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-50264",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-50265",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-50265",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-1561",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-1561",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-23334",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-23334",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-31462",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-31462",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-32023",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-32023",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-32024",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-32024",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-3573",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-39330",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-39330",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5187",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5547",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5547",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5548",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5548",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-5926",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-6781",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-6781",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2025-27519",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2025-27519",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2025-27787",
+"kind": "vul",
+"bandit": [
+"B110"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2019-1010259",
+"kind": "vul",
+"bandit": [
+"B105",
+"B105",
+"B105",
+"B105",
+"B608",
+"B608"
+],
+"semgrep": [
+"python-logger-credential-disclosure",
+"python-logger-credential-disclosure"
+]
+},
+{
+"cve": "CVE-2019-1010259",
+"kind": "fix",
+"bandit": [
+"B105",
+"B105",
+"B105",
+"B105",
+"B608",
+"B608"
+],
+"semgrep": [
+"python-logger-credential-disclosure",
+"python-logger-credential-disclosure",
+"python-logger-credential-disclosure"
+]
+},
+{
+"cve": "CVE-2020-11010",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2020-11010",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-28347",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-28347",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2022-34265",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-30557",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-30557",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-30558",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-30558",
+"kind": "fix",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2023-30605",
+"kind": "vul",
+"bandit": [],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-25722",
+"kind": "vul",
+"bandit": [
+"B608"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-25722",
+"kind": "fix",
+"bandit": [
+"B608"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-4890",
+"kind": "vul",
+"bandit": [
+"B101",
+"B608",
+"B608"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-7009",
+"kind": "vul",
+"bandit": [
+"B112"
+],
+"semgrep": []
+},
+{
+"cve": "CVE-2024-7009",
+"kind": "fix",
+"bandit": [
+"B112"
+],
+"semgrep": []
+}
+]
