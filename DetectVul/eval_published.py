@@ -10,6 +10,7 @@ import run_detectvul as R
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--out", default="out/published"); ap.add_argument("--pysast"); ap.add_argument("--pycve"); ap.add_argument("--revision", default=None)
+ap.add_argument("--synthetic"); ap.add_argument("--skip_test", action="store_true")
 ap.add_argument("--only", nargs="*", default=["cvefixes", "vudenc"])
 a = ap.parse_args(); os.makedirs(a.out, exist_ok=True); R.AMP = False
 root = snapshot_download("DetectVul/DetectVul", revision=a.revision, allow_patterns=["models/*"]); res = {"snapshot": os.path.basename(root)}
@@ -25,10 +26,10 @@ for name in a.only:
     r = {"labels": n, "layers": cfg["num_hidden_layers"], "missing": miss.missing_keys, "unexpected": miss.unexpected_keys,
          "vocab_size": vs, "len_tokenizer": len(m.tokenizer), "id_VAR_0": m.tokenizer.convert_tokens_to_ids("VAR_0")}
     print(name, r, flush=True)
-    for s in ("test", "train"):
+    for s in () if a.skip_test else ("test", "train"):
         r[s] = R.evaluate(m, ds[s], "cuda", n); print(name, s, {k: round(v["f1"], 4) for k, v in r[s].items()}, flush=True)
     m.eval(); res[name] = r
-    for tag, p in (("pysastbench", a.pysast), ("pycve2026", a.pycve)):
+    for tag, p in (("pysastbench", a.pysast), ("pycve2026", a.pycve), ("synthetic", a.synthetic)):
         if p: json.dump(R.predict_pysast(m, p, "cuda"), open(f"{a.out}/{tag}_pred_detectvul_{name}_published.json", "w"))
-    json.dump(res, open(f"{a.out}/results_published.json", "w"), indent=2)
+    if not a.skip_test: json.dump(res, open(f"{a.out}/results_published.json", "w"), indent=2)
 print("DONE")

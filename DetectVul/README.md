@@ -92,3 +92,19 @@ Nhận xét:
 - Trọng số CVEFixes cho kết quả sát con số 74,47% của bài báo (75,20%), trọng số Vudenc thì không (62,83%). Vì vậy 74,47% nhiều khả năng là kết quả trên CVEFixes; bài báo không ghi rõ nên đây là suy luận.
 - **Mô hình công bố có 6 lớp**, không phải 3 lớp như đoạn chạy mẫu trong code gốc (`num_layers=3`) mà bản tự train đã theo. Đây là một khác biệt có thể giải thích phần chênh lệch; đang train lại với `--layers 6` để kiểm chứng.
 - Chưa loại trừ được việc test của bộ dữ liệu hiện tại (đăng 2024) trùng một phần với dữ liệu train của trọng số (2023). F1 mức hàm trên train là 98,4% (CVEFixes) và 99,1% (Vudenc), cao hơn hẳn trên test, nên phần lớn test có vẻ không nằm trong dữ liệu train của họ. Code gốc chọn mô hình theo test, nên con số test vẫn có thể lạc quan.
+
+## Chấm trên PySASTBench và PyCVE-2026 (22/12/2026)
+
+Một mẫu bị coi là "lỗi" khi có ít nhất 1 câu lệnh bị báo. Chạy lại bảng: `python compare_models.py`; tập tổng hợp được chuyển bằng [convert_synthetic.py](convert_synthetic.py) (120 cặp, 6 nhóm CWE).
+
+| Mô hình | Tổng hợp: lỗi / báo nhầm bản vá / AUC | 108 CVE thực tế: lỗi / báo nhầm / AUC | PyCVE-2026: lỗi / báo nhầm / AUC |
+| :--- | ---: | ---: | ---: |
+| CVEFixes, trọng số tác giả | 44/120 · 47/120 · 0,455 | 9/108 · 8/83 · 0,473 | 3/118 · 7/118 · 0,445 |
+| Vudenc, trọng số tác giả | 87/120 · 91/120 · 0,515 | 23/108 · 22/83 · 0,471 | 35/118 · 34/118 · 0,487 |
+| CVEFixes, tự train 3 lớp | 44/120 · 59/120 · 0,417 | 18/108 · 21/83 · 0,456 | 17/118 · 22/118 · 0,461 |
+| Vudenc, tự train 3 lớp | 77/120 · 88/120 · 0,483 | 23/108 · 18/83 · 0,501 | 29/118 · 40/118 · 0,433 |
+| *Bandit (đối chiếu, tập tổng hợp)* | *111/120 · 79/120* | | |
+| *Semgrep (đối chiếu, tập tổng hợp)* | *99/120 · 46/120* | | |
+
+- Không mô hình nào phân biệt được code lỗi với bản đã vá: tỷ lệ báo trên bản vá xấp xỉ hoặc cao hơn trên bản lỗi, kể cả với trọng số tác giả đạt 75,20% trên test của họ.
+- Hạn chế: đây là cách chấm theo cả file/trích đoạn, nên một cảnh báo ở hàm không liên quan cũng tính là "lỗi". Các mô hình chỉ học 5 đến 7 loại lỗ hổng, không phủ hết mọi nhóm CWE trong hai bộ.

@@ -7,7 +7,7 @@ import json, random, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-DATA = {"pysastbench": "DetectVul/data/pysastbench_statements.json", "pycve2026": "NewDataset/data/pycve2026.json"}
+DATA = {"synthetic": "DetectVul/data/pysast_synthetic_statements.json", "pysastbench": "DetectVul/data/pysastbench_statements.json", "pycve2026": "NewDataset/data/pycve2026.json"}
 
 
 def auc(pos, neg):
@@ -84,7 +84,7 @@ def main(ds):
         add("CWEdetect (nguyên đoạn)", o, lambda x: x["excerpt"]["pred"], lambda x: x["excerpt"]["p_vul"], detail=lambda x: x["excerpt"]["raw"].strip().split("\n")[0][:120])
     out = {}
     for name, flag, sc, t, st in runs:
-        leak = {r["cve"] for r in RECS if t and r[f"in_train_{t}"]}
+        leak = {r["cve"] for r in RECS if t and r.get(f"in_train_{t}")}
         out[name] = {"all": file_metrics(KEY, flag, sc), "statement": st,
                      "without_train_overlap": {"dropped": sorted(leak), **file_metrics(KEY, flag, sc, leak, False)} if leak else None,
                      "by_group": {g: "{}/{}".format(sum(flag[r["cve"], "vul"] for r in RECS if r["kind"] == "vul" and r["group"] == g), sum(r["kind"] == "vul" and r["group"] == g for r in RECS)) for g in sorted({r["group"] for r in RECS})},
