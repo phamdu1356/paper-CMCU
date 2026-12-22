@@ -1,0 +1,16 @@
+START sq_vudenc_new 23:48:43
+END sq_vudenc_new rc=0 23:54:09
+START dv_cvefixes 23:54:09
+END dv_cvefixes rc=0 01:43:45
+START dvnew_cvefixes 01:43:45
+END dvnew_cvefixes rc=0 01:44:08
+START dv_vudenc 01:44:08
+END dv_vudenc rc=0 05:24:23
+START dvnew_vudenc 05:24:23
+END dvnew_vudenc rc=0 05:24:46
+START dva_cvefixes 05:24:46
+END dva_cvefixes rc=1 05:30:17
+START dva_vudenc 05:30:17
+END dva_vudenc rc=1 05:37:40
+DVA_FINISHED 05:37:40
+ALL_FINISHED

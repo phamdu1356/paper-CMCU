@@ -1,0 +1,10 @@
+Bandit thêm 91 tổng 206
+Semgrep thêm 67 tổng 153
+Codeql thêm 7 tổng 7
+27:if len(sys.argv) > 3 and not (tool == "Codeql" and ds == "realworld"):  # CODEQL_ALL
+28-    k, n = map(int, sys.argv[3].split("/")); jobs = jobs[k::n]
+semgrep pid 17747
+17745 python3 -u /content/sast/run_sast.py Bearer realworld
+17746 python3 -u /content/sast/run_sast.py Codeql synthetic
+17747 python3 -u /content/sast/run_sast.py Semgrep realworld 1/2
+55475 bash semgrep_rest.sh 17747

@@ -1,0 +1,17 @@
+START vudenc_eval_published 01:01:26
+END vudenc_eval_published rc=0 01:02:47
+START vudenc_scan_pysastbench 01:02:47
+END vudenc_scan_pysastbench rc=0 01:04:14
+START cwedetect_scan_vudenc_scan_pysastbench 01:04:14
+END cwedetect_scan_vudenc_scan_pysastbench rc=0 01:06:59
+START vudenc_scan_pycve2026 01:06:59
+END vudenc_scan_pycve2026 rc=0 01:09:15
+START cwedetect_scan_vudenc_scan_pycve2026 01:09:15
+END cwedetect_scan_vudenc_scan_pycve2026 rc=0 01:12:33
+START cwedetect_eval_published 01:12:33
+END cwedetect_eval_published rc=0 01:13:06
+START cwedetect_eval_base 01:13:06
+END cwedetect_eval_base rc=0 01:13:47
+GPU free 22 GB
+START vudenc_train100 05:37:50
+START cwedetect_train_paper_random_s42 05:42:50

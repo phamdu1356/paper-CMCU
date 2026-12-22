@@ -1,0 +1,21 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+vudenc: train=12672 valid=3169 test=3169 labels=8 cw=[0.1310015618801117, 25.714759826660156, 22.802940368652344, 228.0294189453125, 6.528841972351074, 16.39112091064453, 24.53481101989746, 40.91292953491211]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5395.81it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+  ep1 step 1000/12672 loss=0.6692 t=2.1m
+  ep1 step 2000/12672 loss=0.5679 t=4.1m
+  ep1 step 3000/12672 loss=0.5274 t=6.2m
+  ep1 step 4000/12672 loss=0.4983 t=8.2m
+  ep1 step 5000/12672 loss=0.4797 t=10.2m
+  ep1 step 6000/12672 loss=0.4707 t=12.3m
+  ep1 step 7000/12672 loss=0.4601 t=14.4m
+  ep1 step 8000/12672 loss=0.4561 t=16.5m
+  ep1 step 9000/12672 loss=0.4491 t=18.5m
+  ep1 step 10000/12672 loss=0.4394 t=20.4m
+  ep1 step 11000/12672 loss=0.4297 t=22.4m
+  ep1 step 12000/12672 loss=0.4209 t=25.2m
+EPOCH 1 loss=0.4145 valid macroF1=0.4776 stmtF1=0.3878 funcF1=0.6965 t=29.5m
+  ep2 step 1000/12672 loss=0.2622 t=32.6m
+  ep2 step 2000/12672 loss=0.2509 t=35.6m
+  ep2 step 3000/12672 loss=0.2565 t=38.6m
+  ep2 step 4000/12672 loss=0.2530 t=41.5m

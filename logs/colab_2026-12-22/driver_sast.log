@@ -1,0 +1,34 @@
+START download 01:10:58
+START setup 01:10:58
+END setup rc=0 01:13:51
+END download rc=0 01:51:21
+START syn_Dlint 01:51:21
+START syn_Bandit 01:51:21
+START syn_Semgrep 01:51:21
+START syn_Bearer 01:51:21
+START syn_DevSkim 01:51:21
+START syn_Pysa 01:51:21
+START syn_Codeql 01:51:21
+END syn_Bandit rc=0 01:52:41
+START rw_Bandit 01:52:41
+END syn_Dlint rc=0 01:52:52
+START rw_Dlint 01:52:52
+END syn_DevSkim rc=0 01:59:28
+START rw_DevSkim 01:59:28
+Terminated
+END syn_Pysa rc=143 02:01:53
+START rw_Pysa 02:01:53
+Terminated
+END syn_Semgrep rc=143 02:01:53
+START rw_Semgrep 02:01:53
+END syn_Codeql rc=0 02:16:46
+START rw_Codeql 02:16:46
+END rw_Codeql rc=0 02:43:02
+END syn_Bearer rc=0 03:14:24
+START rw_Bearer 03:14:24
+END rw_DevSkim rc=0 03:28:09
+/content/sast/driver_sast.sh: line 4: 42868 Killed                  "$@" > $D/logs/$s.txt 2>&1
+END rw_Bandit rc=137 04:47:38
+/content/sast/driver_sast.sh: line 4: 59977 Killed                  "$@" > $D/logs/$s.txt 2>&1
+END rw_Semgrep rc=137 04:47:38
+END rw_Dlint rc=0 05:05:23

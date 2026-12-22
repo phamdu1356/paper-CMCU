@@ -1,0 +1,83 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+vudenc: train=12672 valid=3169 test=3169 labels=8 cw=[0.1310015618801117, 25.714759826660156, 22.802940368652344, 228.0294189453125, 6.528841972351074, 16.39112091064453, 24.53481101989746, 40.91292953491211]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5219.34it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+  ep1 step 1000/12672 loss=0.6692 t=1.3m
+  ep1 step 2000/12672 loss=0.5679 t=2.5m
+  ep1 step 3000/12672 loss=0.5274 t=3.7m
+[W1222 05:35:00.056594826 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 251658240 bytes (free: 236060672, total: 23659151360).
+  ep1 step 4000/12672 loss=0.4983 t=5.0m
+  ep1 step 5000/12672 loss=0.4797 t=6.2m
+[W1222 05:37:09.682542703 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 255852544 bytes (free: 257032192, total: 23659151360).
+[W1222 05:37:38.093790959 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 350224384 bytes (free: 338821120, total: 23659151360).
+[W1222 05:37:38.684698715 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 176160768 bytes (free: 3276800, total: 23659151360).
+[W1222 05:37:38.684857773 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 176160768 bytes (free: 3276800, total: 23659151360).
+Traceback (most recent call last):
+  File "/content/run_detectvul.py", line 244, in <module>
+    main()
+    ~~~~^^
+  File "/content/run_detectvul.py", line 185, in main
+    logits = model(s["lines"], device)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/content/run_detectvul.py", line 69, in forward
+    cls = self.embs_model(input_ids=inp.input_ids, attention_mask=mask).last_hidden_state[:, 0]
+          ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/mpnet/modeling_mpnet.py", line 419, in forward
+    encoder_outputs = self.encoder(
+        embedding_output,
+    ...<3 lines>...
+        return_dict=return_dict,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/mpnet/modeling_mpnet.py", line 287, in forward
+    layer_outputs = layer_module(
+        hidden_states,
+    ...<3 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/mpnet/modeling_mpnet.py", line 248, in forward
+    self_attention_outputs = self.attention(
+        hidden_states,
+    ...<2 lines>...
+        output_attentions=output_attentions,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/mpnet/modeling_mpnet.py", line 191, in forward
+    self_outputs = self.attn(
+        hidden_states,
+    ...<2 lines>...
+        output_attentions=output_attentions,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/mpnet/modeling_mpnet.py", line 149, in forward
+    attention_scores = torch.matmul(q, k.transpose(-1, -2))
+  File "/usr/local/lib/python3.13/dist-packages/torch/_native/registry.py", line 958, in eager_router
+    return _fallback.call_boxed(keyset, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 168.00 MiB. GPU 0 has a total capacity of 22.03 GiB of which 3.12 MiB is free. Including non-PyTorch memory, this process has 22.02 GiB memory in use. Of the allocated memory 18.88 GiB is allocated by PyTorch, and 2.91 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

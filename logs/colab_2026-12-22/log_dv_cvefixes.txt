@@ -1,0 +1,109 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/4584 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 4584/4584 [00:00<00:00, 263307.17 examples/s]
+Generating test split:   0%|          | 0/1146 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1146/1146 [00:00<00:00, 205439.69 examples/s]
+cvefixes: train=4125 valid=459 test=1146 labels=6 cw=[0.16935695707798004, 75.80882263183594, 50.87171173095703, 85.91666412353516, 32.21875, 50.539215087890625]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7401.03it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+  ep1 step 1000/4125 loss=0.3217 t=1.4m
+  ep1 step 2000/4125 loss=0.2849 t=2.6m
+[W1221 23:56:56.135704496 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 171966464 bytes (free: 133300224, total: 23659151360).
+  ep1 step 3000/4125 loss=0.2727 t=3.8m
+  ep1 step 4000/4125 loss=0.2561 t=5.1m
+EPOCH 1 loss=0.2554 valid macroF1=0.3270 stmtF1=0.2295 funcF1=0.4762 t=5.3m
+  ep2 step 1000/4125 loss=0.1570 t=6.6m
+  ep2 step 2000/4125 loss=0.1444 t=7.8m
+  ep2 step 3000/4125 loss=0.1376 t=9.0m
+  ep2 step 4000/4125 loss=0.1383 t=10.3m
+EPOCH 2 loss=0.1359 valid macroF1=0.4438 stmtF1=0.3636 funcF1=0.6316 t=10.6m
+  ep3 step 1000/4125 loss=0.0819 t=11.8m
+  ep3 step 2000/4125 loss=0.0874 t=13.1m
+  ep3 step 3000/4125 loss=0.0939 t=14.3m
+  ep3 step 4000/4125 loss=0.0915 t=15.6m
+EPOCH 3 loss=0.0905 valid macroF1=0.6167 stmtF1=0.2857 funcF1=0.3967 t=15.9m
+  ep4 step 1000/4125 loss=0.0619 t=17.1m
+  ep4 step 2000/4125 loss=0.0633 t=18.4m
+  ep4 step 3000/4125 loss=0.0611 t=19.6m
+  ep4 step 4000/4125 loss=0.0662 t=20.9m
+EPOCH 4 loss=0.0671 valid macroF1=0.6923 stmtF1=0.5100 funcF1=0.5319 t=21.2m
+  ep5 step 1000/4125 loss=0.0449 t=22.4m
+  ep5 step 2000/4125 loss=0.0512 t=23.6m
+  ep5 step 3000/4125 loss=0.0476 t=24.8m
+  ep5 step 4000/4125 loss=0.0447 t=26.1m
+EPOCH 5 loss=0.0448 valid macroF1=0.6438 stmtF1=0.4623 funcF1=0.5897 t=26.4m
+  ep6 step 1000/4125 loss=0.0262 t=27.7m
+  ep6 step 2000/4125 loss=0.0375 t=28.9m
+  ep6 step 3000/4125 loss=0.0377 t=30.2m
+  ep6 step 4000/4125 loss=0.0380 t=31.5m
+EPOCH 6 loss=0.0398 valid macroF1=0.7355 stmtF1=0.6051 funcF1=0.6316 t=31.8m
+  ep7 step 1000/4125 loss=0.0319 t=33.0m
+  ep7 step 2000/4125 loss=0.0306 t=34.3m
+  ep7 step 3000/4125 loss=0.0312 t=35.6m
+  ep7 step 4000/4125 loss=0.0322 t=36.8m
+EPOCH 7 loss=0.0317 valid macroF1=0.7196 stmtF1=0.6378 funcF1=0.6571 t=37.1m
+  ep8 step 1000/4125 loss=0.0180 t=38.4m
+  ep8 step 2000/4125 loss=0.0277 t=39.7m
+  ep8 step 3000/4125 loss=0.0266 t=40.9m
+  ep8 step 4000/4125 loss=0.0277 t=42.2m
+EPOCH 8 loss=0.0281 valid macroF1=0.6704 stmtF1=0.3510 funcF1=0.4463 t=42.5m
+  ep9 step 1000/4125 loss=0.0152 t=43.8m
+  ep9 step 2000/4125 loss=0.0218 t=45.0m
+  ep9 step 3000/4125 loss=0.0213 t=46.3m
+  ep9 step 4000/4125 loss=0.0210 t=47.6m
+EPOCH 9 loss=0.0235 valid macroF1=0.6841 stmtF1=0.5043 funcF1=0.5301 t=47.9m
+  ep10 step 1000/4125 loss=0.0247 t=49.2m
+  ep10 step 2000/4125 loss=0.0195 t=50.4m
+  ep10 step 3000/4125 loss=0.0193 t=51.7m
+  ep10 step 4000/4125 loss=0.0206 t=52.9m
+EPOCH 10 loss=0.0205 valid macroF1=0.7342 stmtF1=0.6049 funcF1=0.6761 t=53.2m
+  ep11 step 1000/4125 loss=0.0187 t=54.5m
+  ep11 step 2000/4125 loss=0.0174 t=55.8m
+  ep11 step 3000/4125 loss=0.0151 t=57.0m
+  ep11 step 4000/4125 loss=0.0211 t=58.3m
+EPOCH 11 loss=0.0207 valid macroF1=0.7298 stmtF1=0.5938 funcF1=0.5970 t=58.6m
+  ep12 step 1000/4125 loss=0.0137 t=59.8m
+  ep12 step 2000/4125 loss=0.0120 t=61.1m
+  ep12 step 3000/4125 loss=0.0123 t=62.3m
+  ep12 step 4000/4125 loss=0.0144 t=63.6m
+EPOCH 12 loss=0.0143 valid macroF1=0.6713 stmtF1=0.4000 funcF1=0.4505 t=63.8m
+  ep13 step 1000/4125 loss=0.0106 t=65.1m
+  ep13 step 2000/4125 loss=0.0139 t=66.3m
+  ep13 step 3000/4125 loss=0.0146 t=67.8m
+  ep13 step 4000/4125 loss=0.0133 t=69.5m
+EPOCH 13 loss=0.0135 valid macroF1=0.6822 stmtF1=0.5421 funcF1=0.6000 t=69.9m
+  ep14 step 1000/4125 loss=0.0184 t=71.3m
+  ep14 step 2000/4125 loss=0.0172 t=72.7m
+  ep14 step 3000/4125 loss=0.0148 t=74.4m
+  ep14 step 4000/4125 loss=0.0187 t=75.9m
+EPOCH 14 loss=0.0187 valid macroF1=0.6451 stmtF1=0.4364 funcF1=0.5106 t=76.2m
+  ep15 step 1000/4125 loss=0.0140 t=77.7m
+  ep15 step 2000/4125 loss=0.0176 t=79.1m
+  ep15 step 3000/4125 loss=0.0148 t=80.4m
+  ep15 step 4000/4125 loss=0.0147 t=81.7m
+EPOCH 15 loss=0.0144 valid macroF1=0.7220 stmtF1=0.6448 funcF1=0.6769 t=82.0m
+  ep16 step 1000/4125 loss=0.0204 t=83.2m
+  ep16 step 2000/4125 loss=0.0170 t=84.4m
+  ep16 step 3000/4125 loss=0.0186 t=85.7m
+  ep16 step 4000/4125 loss=0.0179 t=86.9m
+EPOCH 16 loss=0.0176 valid macroF1=0.6603 stmtF1=0.4896 funcF1=0.6301 t=87.2m
+  ep17 step 1000/4125 loss=0.0185 t=88.4m
+  ep17 step 2000/4125 loss=0.0177 t=89.7m
+  ep17 step 3000/4125 loss=0.0171 t=91.0m
+  ep17 step 4000/4125 loss=0.0153 t=92.2m
+EPOCH 17 loss=0.0151 valid macroF1=0.6832 stmtF1=0.5842 funcF1=0.6377 t=92.5m
+  ep18 step 1000/4125 loss=0.0087 t=93.8m
+  ep18 step 2000/4125 loss=0.0081 t=95.1m
+  ep18 step 3000/4125 loss=0.0083 t=96.3m
+  ep18 step 4000/4125 loss=0.0091 t=97.6m
+EPOCH 18 loss=0.0090 valid macroF1=0.6790 stmtF1=0.6000 funcF1=0.6667 t=97.9m
+  ep19 step 1000/4125 loss=0.0028 t=99.2m
+  ep19 step 2000/4125 loss=0.0049 t=100.5m
+  ep19 step 3000/4125 loss=0.0087 t=101.7m
+  ep19 step 4000/4125 loss=0.0102 t=103.0m
+EPOCH 19 loss=0.0099 valid macroF1=0.7121 stmtF1=0.6452 funcF1=0.7059 t=103.3m
+  ep20 step 1000/4125 loss=0.0092 t=104.6m
+  ep20 step 2000/4125 loss=0.0095 t=105.8m
+  ep20 step 3000/4125 loss=0.0123 t=107.1m
+  ep20 step 4000/4125 loss=0.0114 t=108.3m
+EPOCH 20 loss=0.0111 valid macroF1=0.6865 stmtF1=0.6378 funcF1=0.6769 t=108.6m
+RESULT {"paper": "DetectVul: A statement-level code vulnerability detection for Python (FGCS 2025)", "dataset": "DetectVul/CVEFixes", "encoder": "sentence-transformers/all-mpnet-base-v2", "layers": 3, "lr": 1e-05, "accum": 4, "epochs_run": 20, "best_epoch_by_valid": 6, "test_at_best_valid_epoch": {"paper_protocol_macro": {"f1": 0.6518342012188586, "precision": 0.7202445244524452, "recall": 0.6245615459451602, "n_statements": 1264}, "statement_binary_all_functions": {"f1": 0.4547677261613692, "precision": 0.3661417322834646, "recall": 0.6, "n_statements": 11003}, "function_binary": {"f1": 0.5970149253731343, "precision": 0.5217391304347826, "recall": 0.6976744186046512, "accuracy": 0.9293193717277487, "n_functions": 1146}}, "test_at_last_epoch": {"paper_protocol_macro": {"f1": 0.690892599858933, "precision": 0.6637596321806848, "recall": 0.7251599369164939, "n_statements": 1264}, "statement_binary_all_functions": {"f1": 0.6189111747851003, "precision": 0.5567010309278351, "recall": 0.6967741935483871, "n_statements": 11003}, "function_binary": {"f1": 0.7125, "precision": 0.7702702702702703, "recall": 0.6627906976744186, "accuracy": 0.9598603839441536, "n_functions": 1146}}, "gpu": "NVIDIA L4", "total_minutes": 109.48201797008514}
+DONE

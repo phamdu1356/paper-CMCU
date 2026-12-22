@@ -1,0 +1,32 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+cvefixes: train=4584 valid=1146 test=1146 labels=6 cw=[0.16935695707798004, 75.80882263183594, 50.87171173095703, 85.91666412353516, 32.21875, 50.539215087890625]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5970.01it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+  ep1 step 1000/4584 loss=0.3542 t=1.4m
+  ep1 step 2000/4584 loss=0.2966 t=2.6m
+  ep1 step 3000/4584 loss=0.2717 t=3.8m
+  ep1 step 4000/4584 loss=0.2605 t=5.1m
+EPOCH 1 loss=0.2481 valid macroF1=0.4304 stmtF1=0.3571 funcF1=0.5352 t=6.2m
+  ep2 step 1000/4584 loss=0.1559 t=7.6m
+  ep2 step 2000/4584 loss=0.1364 t=8.8m
+  ep2 step 3000/4584 loss=0.1333 t=10.3m
+  ep2 step 4000/4584 loss=0.1360 t=11.6m
+EPOCH 2 loss=0.1332 valid macroF1=0.6162 stmtF1=0.3826 funcF1=0.5478 t=12.8m
+  ep3 step 1000/4584 loss=0.0772 t=14.6m
+  ep3 step 2000/4584 loss=0.0753 t=16.8m
+  ep3 step 3000/4584 loss=0.0776 t=18.9m
+  ep3 step 4000/4584 loss=0.0843 t=20.9m
+EPOCH 3 loss=0.0847 valid macroF1=0.6039 stmtF1=0.4828 funcF1=0.6705 t=22.8m
+  ep4 step 1000/4584 loss=0.0495 t=25.1m
+  ep4 step 2000/4584 loss=0.0522 t=27.2m
+  ep4 step 3000/4584 loss=0.0509 t=29.3m
+  ep4 step 4000/4584 loss=0.0519 t=31.2m
+EPOCH 4 loss=0.0540 valid macroF1=0.6556 stmtF1=0.4746 funcF1=0.5894 t=33.2m
+  ep5 step 1000/4584 loss=0.0385 t=35.6m
+  ep5 step 2000/4584 loss=0.0481 t=38.5m
+  ep5 step 3000/4584 loss=0.0431 t=41.2m
+  ep5 step 4000/4584 loss=0.0455 t=43.8m
+EPOCH 5 loss=0.0478 valid macroF1=0.6759 stmtF1=0.4258 funcF1=0.5394 t=46.4m
+  ep6 step 1000/4584 loss=0.0200 t=49.2m
+  ep6 step 2000/4584 loss=0.0260 t=52.0m
+  ep6 step 3000/4584 loss=0.0334 t=55.1m

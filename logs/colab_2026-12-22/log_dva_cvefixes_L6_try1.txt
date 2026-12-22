@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+cvefixes: train=4584 valid=1146 test=1146 labels=6 cw=[0.16935695707798004, 75.80882263183594, 50.87171173095703, 85.91666412353516, 32.21875, 50.539215087890625]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6423.08it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+  ep1 step 1000/4584 loss=0.3529 t=1.6m
+  ep1 step 2000/4584 loss=0.2955 t=2.9m
+  ep1 step 3000/4584 loss=0.2725 t=4.3m
+  ep1 step 4000/4584 loss=0.2629 t=5.7m
+EPOCH 1 loss=0.2508 valid macroF1=0.4915 stmtF1=0.3887 funcF1=0.5882 t=7.0m
+  ep2 step 1000/4584 loss=0.1479 t=9.0m
+  ep2 step 2000/4584 loss=0.2051 t=10.7m
+  ep2 step 3000/4584 loss=0.2217 t=12.4m
+  ep2 step 4000/4584 loss=0.2295 t=13.9m
+EPOCH 2 loss=0.2360 valid macroF1=0.3351 stmtF1=0.0803 funcF1=0.2051 t=15.2m
+  ep3 step 1000/4584 loss=0.2068 t=16.8m
+  ep3 step 2000/4584 loss=0.2110 t=18.2m
