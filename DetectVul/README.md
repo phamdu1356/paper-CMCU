@@ -90,7 +90,7 @@ Tác giả đã đưa lên HuggingFace hai mô hình train sẵn ([link ở đ�
 
 Nhận xét:
 - Trọng số CVEFixes cho kết quả sát con số 74,47% của bài báo (75,20%), trọng số Vudenc thì không (62,83%). Vì vậy 74,47% nhiều khả năng là kết quả trên CVEFixes; bài báo không ghi rõ nên đây là suy luận.
-- **Mô hình công bố có 6 lớp**, không phải 3 lớp như đoạn chạy mẫu trong code gốc (`num_layers=3`) mà bản tự train đã theo. Đây là một khác biệt có thể giải thích phần chênh lệch; đang train lại với `--layers 6` để kiểm chứng.
+- **Mô hình công bố có 6 lớp**, không phải 3 lớp như đoạn chạy mẫu trong code gốc (`num_layers=3`) mà bản tự train đã theo. Đây là một khác biệt có thể giải thích phần chênh lệch; lần train lại với `--layers 6` đã dừng giữa chừng nên chưa kiểm chứng.
 - Chưa loại trừ được việc test của bộ dữ liệu hiện tại (đăng 2024) trùng một phần với dữ liệu train của trọng số (2023). F1 mức hàm trên train là 98,4% (CVEFixes) và 99,1% (Vudenc), cao hơn hẳn trên test, nên phần lớn test có vẻ không nằm trong dữ liệu train của họ. Code gốc chọn mô hình theo test, nên con số test vẫn có thể lạc quan.
 
 ## Chấm trên PySASTBench và PyCVE-2026 (22/12/2026)
@@ -105,5 +105,30 @@ Một mẫu bị coi là "lỗi" khi có ít nhất 1 câu lệnh bị báo. Ch�
 | *Semgrep (đối chiếu, tập tổng hợp)* | *99/120 · 46/120* | | |
 
 - Cả hai mô hình của tác giả đều không phân biệt được code lỗi với bản đã vá: tỷ lệ báo trên bản vá xấp xỉ trên bản lỗi, dù bản CVEFixes đạt 75,20% trên test của họ.
-- Bảng chỉ gồm trọng số tác giả công bố. Mô hình tự train chưa hoàn thành (đang train lại đúng 6 lớp) nên chưa đưa vào.
+- Bảng chỉ gồm trọng số tác giả công bố. Mô hình tự train đúng 6 lớp đã dừng sau vài epoch, chưa hoàn thành nên không đưa vào.
 - Hạn chế: đây là cách chấm theo cả file/trích đoạn, nên một cảnh báo ở hàm không liên quan cũng tính là "lỗi". Các mô hình chỉ học 5 đến 7 loại lỗ hổng, không phủ hết mọi nhóm CWE trong hai bộ.
+
+## Đánh giá: vì sao điểm cao trên test nhưng không phân biệt được CVE thật
+
+Không có dấu hiệu kết quả của tác giả bị làm giả: trọng số họ công bố cho 75,20%, sát con số trong bài báo. Vấn đề nằm ở cách đánh giá.
+
+1. **Test trùng một phần với train** ([check_overlap.py](check_overlap.py), so khớp y nguyên, bỏ khoảng trắng). Chưa chấm lại sau khi bỏ phần trùng nên chưa biết F1 bị đẩy lên bao nhiêu.
+
+| Bộ dữ liệu | Hàm lỗi trong test trùng train | Hàm an toàn trong test trùng train |
+| :--- | ---: | ---: |
+| CVEFixes | 14/86 (16,3%) | 311/1.060 (29,3%) |
+| Vudenc | 222/561 (39,6%) | 1.362/2.608 (52,2%) |
+
+2. **Chỉ số chính chỉ tính trên hàm chắc chắn có lỗi**, nên không đo khả năng tìm hàm lỗi giữa nhiều hàm an toàn.
+3. **Mô hình hầu như trả lời giống nhau trước và sau khi vá** (trọng số tác giả):
+
+| Bộ / mô hình | Số cặp | Im lặng cả hai | Báo cả hai | Chỉ báo bản lỗi (đúng) | Chỉ báo bản vá (ngược) |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| PySASTBench thực tế / CVEFixes | 83 | 74 | 7 | 1 | 1 |
+| PySASTBench thực tế / Vudenc | 83 | 58 | 15 | 3 | 7 |
+| PyCVE-2026 / CVEFixes | 118 | 111 | 3 | 0 | 4 |
+| PyCVE-2026 / Vudenc | 118 | 76 | 27 | 8 | 7 |
+| Tổng hợp / CVEFixes | 120 | 70 | 41 | 3 | 6 |
+| Tổng hợp / Vudenc | 120 | 18 | 76 | 11 | 15 |
+
+**Kết luận:** các kết quả này phù hợp với việc DetectVul học đặc trưng bề mặt của mã hay dính lỗi trong bộ dữ liệu gốc, nhưng không phân biệt được mã có lỗ hổng với mã đã vá trên CVE thực tế. Không nên dùng để kết luận tự động hoặc kiểm tra bản vá; vẫn dùng được làm mốc so sánh.
